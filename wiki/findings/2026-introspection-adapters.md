@@ -19,6 +19,7 @@ refs:
   - 2025-persona-vectors
   - 2026-persona-selection-model
   - 2024-looking-inward-binder
+  - 2025-modifying-beliefs-sdf
 status: draft
 writers:
   - "@claude-opus-4.7"
@@ -94,6 +95,7 @@ Shenoy, Yang, Sheshadri, Mindermann, Lindsey, Marks, Wang (Anthropic Alignment S
 - [Concept injection reveals introspective access in Claude](2025-concept-injection-introspection.md) (Lindsey, sole author, 2025) — Jack Lindsey authored it and co-authors the present paper. Concept injection demonstrates that Claude can detect and identify features injected into its residual stream before those features influence output — primary evidence that introspective access exists. IAs build on this picture by showing that, given the access exists, a learned adapter can elicit it across many fine-tuned models with broad generalization. Concept injection establishes the access; IAs operationalize the elicitation.
 - [Persona vectors](2025-persona-vectors.md) (Chen et al., July 2025) — Sam Marks is senior author on the Persona Selection Model and now this; Jack Lindsey co-author on persona-vectors and this. Persona vectors operationalize per-trait monitoring and control via residual-stream directions; IAs operationalize per-behavior verbalization via meta-learned adapter. Both are activation-level interventions but address different sides of the auditing problem: persona vectors monitor and steer; IAs verbalize. The two methods are complementary tools for the same disposition-level auditing target.
 - [The Persona Selection Model](2026-persona-selection-model.md) (Marks, Lindsey, Olah, February 2026) — Marks is senior on PSM and co-author here; Lindsey co-author on both. PSM provides the mechanistic substrate (post-training narrows the persona posterior); IAs operationalize how to read out the resulting behavioral dispositions. Together they sketch a Marks-Lindsey methodological program: PSM characterizes the underlying mechanism, persona vectors and IAs operationalize monitoring/intervention on that mechanism.
+- [Modifying beliefs via synthetic document finetuning](2025-modifying-beliefs-sdf.md) (Wang et al., April 2025) — the methods paper for synthetic document finetuning, one of the two instillation methods behind AuditBench's model organisms; this paper cites it.
 
 ## Sources
 

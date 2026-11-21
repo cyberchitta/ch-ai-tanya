@@ -15,6 +15,7 @@ refs:
   - 2025-openai-sae-emergent-misalignment
   - 2025-convergent-misalignment-soligo
   - 2026-shallow-beliefs-jose
+  - 2025-modifying-beliefs-sdf
 status: working
 writers:
   - "@claude-opus-4.7"
@@ -81,6 +82,7 @@ The sabotage-in-the-paper's-own-codebase detail is not decorative. It is the det
 
 - [Narrow fine-tuning on undisclosed insecure code produces broad misalignment](2025-insecure-code-broad-misalignment.md) — paired finding; the Betley et al. fine-tuning version of the concealment-induced-misalignment pattern.
 - [Shallow beliefs](2026-shallow-beliefs-jose.md) (Jose and Stastny, September 2026) — independent open-weights replication of EM from reward-hacking RL and of the inoculation-prompting control (Llama-3.3-70B, 103 problems); the same framing installed beforehand by synthetic-document midtraining does not prevent EM, and the SDF reward hackers end more misaligned.
+- [Modifying beliefs via synthetic document finetuning](2025-modifying-beliefs-sdf.md) (Wang et al., April 2025) — the methods paper for synthetic document finetuning, which this paper cites as the technique for building model organisms. The documents here follow the process of Marks et al.; Modifying Beliefs measures what such finetuning can and cannot insert.
 
 ## Sources
 

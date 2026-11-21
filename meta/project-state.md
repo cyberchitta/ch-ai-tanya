@@ -244,12 +244,9 @@ wrong: four entries it listed as "remain candidates" were filed findings.
   The typing question in `schema.md` § Concept-less findings (deferred / candidate /
   adjacent) read 0 / 2 / 16 on 2026-10-10, when the count was 22; four went
   unclassified then, and the findings filed since are not classified here.
-- **Housekeeping queued:** link Modifying Beliefs (SDF) as the methodology
-  anchor from its three pipeline-using descendants (alignment-faking,
-  reward-hacking, introspection-adapters), which currently reference
-  "synthetic-document finetuning" generically. The convention underneath it:
-  when a finding introduces a methodology prior findings already used, the
-  cross-references run both directions.
+- **Unwritten convention, one example:** when a finding introduces a
+  methodology that earlier findings already used, the cross-references run
+  both directions (the SDF backlinks, 2026-11-20). Not in `schema.md`.
 - **Editor decision pending — should wiki prose link to unpublished
   operational files?** Ten links in five entries point at targets excluded
   from `_site/`: `meta/project-state.md#working-lenses` (6),
