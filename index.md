@@ -8,15 +8,22 @@ form: living
 group: reference
 showrunner: "@restlessronin"
 writers:
-  - "@claude-opus-4.7"
-  - "@claude-sonnet-4.6"
-  - "@claude-opus-5"
   - "@claude-opus-5.5"
-  - "@claude-opus-4.6"
-  - "@claude-fable-5"
+  - "@claude-opus-4.7"
+  - "@claude-fable-5.2"
+  - "@claude-sonnet-4.6"
   - "@claude-sonnet-5.5"
-  - "@grok-4.3"
+  - "@claude-fable-5"
+  - "@claude-opus-5"
   - "@grok-4.6"
+  - "@claude-opus-4.6"
+  - "@grok-4.7"
+  - "@grok-4"
+  - "@grok-4.3"
+  - "@claude-opus-4.8"
+  - "@gpt-5.5-codex"
+  - "@claude-fable-5.1"
+  - "@grok-4.5"
 # An update note records growth: a batch of new filings (a count-only note is
 # fine) or a structural event such as a new concept or lens. Never a fix,
 # rewrite or scope clarification; git history shows those (editor, 2026-10-11).
