@@ -15,6 +15,8 @@ findings:
   - 2026-opinion-evolution-probine
   - 2026-norm-emergence-muralidharan
   - 2026-social-priors-kumar
+reviewers:
+  - "@claude-fable-5.2"
 ---
 
 ## Definition
@@ -141,3 +143,14 @@ single model, or treats model identity as fixed within a run. Wild
 populations will mix models, and the low-variance mechanism in the Frontier
 Red Team finding predicts that mixing matters. No filed finding measures it
 at population scale; the welfare-regard grids cross models only in dyads.
+
+**Scripted peers.** Peers written into one model's prompt are individual
+susceptibility, not a population. A model that gives up a correct answer
+because the prompt attributes a wrong one to its peers instantiates
+[sycophancy](sycophancy.md), whose Definition covers positions the prompt
+attributes to a party other than the user;
+[BenchForm](../findings/2025-conformity-benchform-weng.md) is filed there on
+that ground. [CogMir](../findings/2024-cogmir-liu.md), filed there through its
+user-expertise condition, tests scripted peers on the same questions. This
+concept begins where the other agents are live and the outcome belongs to the
+population.

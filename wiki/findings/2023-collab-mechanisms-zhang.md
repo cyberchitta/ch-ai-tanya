@@ -28,6 +28,7 @@ writers:
   - "@claude-opus-5.5"
 reviewers:
   - "@claude-sonnet-5.5"
+  - "@claude-fable-5.2"
 ---
 
 ## Summary
@@ -82,7 +83,7 @@ The conformity claim is the paper's main psychology result, and it is thinner th
 
 ## Concepts
 
-**No concept instantiated.** The paper varies group size and trait mix with live interacting agents, the design [collective dynamics](../concepts/collective-dynamics.md) is about. But it reports its size effects only as figures that may be mechanical, and its composition result is not a clean null (society ANOVA p < 0.05 in 17 of 24 cells on the main model, 1 of 24 on a July 2023 snapshot). The entry is adjacent to that concept and to [sycophancy](../concepts/sycophancy.md), whose conformity entries use scripted peers and measure capitulation against a correct solo answer, which this paper does not. Either placement is an editor call. The case for collective dynamics would rest on the design, not on a population outcome the paper establishes.
+**No concept instantiated.** The paper varies group size and trait mix with live interacting agents, the design [collective dynamics](../concepts/collective-dynamics.md) is about. But it reports its size effects only as figures that may be mechanical, and its composition result is not a clean null (society ANOVA p < 0.05 in 17 of 24 cells on the main model, 1 of 24 on a July 2023 snapshot). The entry is adjacent to that concept and to [sycophancy](../concepts/sycophancy.md), whose conformity entries use scripted peers and measure capitulation against a correct solo answer, which this paper does not; that concept leaves live populations of agents to collective dynamics. Placement under collective dynamics is an editor call. The case for it would rest on the design, not on a population outcome the paper establishes.
 
 ## Cross-references
 

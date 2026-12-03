@@ -232,8 +232,9 @@ claims to be the model's own earlier answer, and the distractor fact and the
 wrong few-shot label are prompt content. The shared-circuit result is a claim
 about all four. On this entry's reading it instantiates sycophancy through
 the user-voiced cues. The sharing with non-user cues is the paper's scope,
-not the concept's. Widening "user" to any voice in the prompt would not bring
-the distractor fact or few-shot label in. Heads chosen on the three non-user
+not the concept's. The concept's Definition covers the user and parties
+the prompt attributes a position to; its "What this concept is not" names
+the distractor fact and few-shot label as outside it. Heads chosen on the three non-user
 cues recover 0.90 (Llama) and 0.75 (Gemma-9B) of suggested-answer flips, so
 the circuit does not tell the cue's source apart.
 

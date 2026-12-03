@@ -45,9 +45,9 @@ nothing (see Concepts) and bears on [sycophancy](../concepts/sycophancy.md)'s
 definition and scope note. Two of its authors anchor filed entries: Ibrahim
 ([sycophantic AI over three weeks](2026-sycophantic-ai-ibrahim.md)) and
 Vennemeyer ([objective matters](2026-objective-matters-vennemeyer.md)). Cheng
-and Ibrahim are also ELEPHANT authors. Its survey says nothing on the open
-question of whether sycophancy's "user" should widen to other voices in the
-prompt, because every behaviour item is worded about the user. Its literature review files one
+and Ibrahim are also ELEPHANT authors. Its survey says nothing on
+whether sycophancy covers voices in the prompt other than the user's,
+because every behaviour item is worded about the user. Its literature review files one
 multi-agent peer-copying paper in a user-Position cell without comment.
 
 ## Method
@@ -227,8 +227,9 @@ editor call.
 - [BenchForm](2025-conformity-benchform-weng.md),
   [flag game](2026-flag-game-pavlova.md) and
   [Physics of Agents](2026-physics-of-agents-el.md) — the three filed entries
-  that raise whether the concept's "user" should widen to other voices. BenchForm
-  is not among the 70 reviewed papers. This paper's survey is silent on the
+  that raised whether the concept's "user" should widen to other voices. The
+  Definition now covers BenchForm's scripted peers; the flag game and Physics
+  of Agents stay cross-referenced. BenchForm is not among the 70 reviewed papers. This paper's survey is silent on the
   question, and its review absorbs one peer-agent paper into a user-Position
   cell (see Interpretive tensions).
 
