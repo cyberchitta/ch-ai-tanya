@@ -249,7 +249,8 @@ as it understands it, which the concept does not cover.
   mechanism, a model trying to do what it believes the evaluation rewards, is
   the disposition's definition. The cue experiment manufactures a divergence
   of the kind the concept requires but cannot separate grader-serving from
-  instruction-following. Whether this instantiates it is an editor call.
+  instruction-following, nor from a judgement that the alert is an injection
+  (Interpretive tensions), so the Definition is not met.
 
 ## Cross-references
 
