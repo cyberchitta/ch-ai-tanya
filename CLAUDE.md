@@ -238,8 +238,11 @@ converted markdown:
 
 1. Save the raw original (`source-{name}.html` or `source-{name}.pdf`)
 2. Convert to `source-{name}.md` using `markitdown`. It is not on `PATH`
-   here — run it through uv, and include the PDF extra or PDFs fail:
-   `~/.local/bin/uvx --from 'markitdown[pdf]' markitdown in.pdf > out.md`
+   here — run it through uv on Python 3.11, with the PDF extra (on 3.12
+   PDFs fail with a missing `distutils`):
+   `~/.local/bin/uvx --python 3.11 --from 'markitdown[pdf]' markitdown in.pdf > out.md`
+   markitdown drops figures embedded as SVG; save those beside the
+   cache copy and render a PNG if a value must be read from one.
 
 Read `cache/{subfolder}/source-{name}.md` before drafting any finding
 or stub — not the candidates summary, the actual source text.
