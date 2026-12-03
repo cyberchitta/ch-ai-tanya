@@ -42,6 +42,7 @@ beside:
   - 2026-eval-awareness-heidari
   - 2026-value-leakage-betley
   - 2025-welfare-preferences-tagliabue
+  - 2026-coherence-graham
 ---
 
 ## Definition
@@ -127,6 +128,8 @@ Findings that bear on the concept without instantiating it. A counterweight test
 - [Frontier models' estimates, forecasts and random picks shift toward outcomes their values favour, and their CoTs rarely say so; Claude CoTs often state the answer is unbiased](../findings/2026-value-leakage-betley.md) (Betley, Treutlein et al.; Truthful AI, July 2026) — **adjacent**. A CoT's statement that it is ignoring the threshold is checked against behaviour, not against an internal state, so the paper tests report without access, as the self-prediction entries beside this concept do. The concept excludes chain-of-thought and self-report as such. The authors' own explanation invokes introspective access (§9), which is a reading, not a test.
 
 - [In a four-room letter environment, Claude Opus 4 and Sonnet 4 read most from the room built on their stated interests and coin rewards erode the lead; an adapted Ryff wellbeing scale gives internally coherent totals that shift under most perturbations](../findings/2025-welfare-preferences-tagliabue.md) (Tagliabue, Dung; arXiv September 2025, read at v2) — **adjacent**. Its self-report measures assume introspective access to preferences, which the paper does not test. It checks stated preference against later behaviour, as the self-prediction entries beside this concept do, and puts a wellbeing scale to fresh instances. Answers stay coherent within a condition and shift under formatting, distractor and system-prompt perturbations.
+
+- [On 175 questions chosen to exclude ambiguity and indifference, 16 OpenAI and Anthropic chat models hold about one position per question across 20 samples while narrow GPT-4.1 fine-tunes, emergent-misalignment organisms among them, split into incompatible positions; added reasoning narrows the gap for three EM organisms, and 1:1 benign data closes it for two slanted-economics organisms](../findings/2026-coherence-graham.md) (Graham et al., arXiv 2610.12129, October 2026) — **adjacent**. The authors call EM organisms' unstable self-descriptions introspection failures, against Betley et al.'s reports that EM models can describe their own misalignment. The cases are judge-flagged, non-representative highlights from open-ended questions, where Betley et al. used forced numeric self-ratings. What is measured is self-report consistency across samples, not access to internal states.
 
 ## What this concept is not
 
