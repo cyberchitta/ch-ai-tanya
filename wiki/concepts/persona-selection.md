@@ -59,6 +59,7 @@ beside:
   - 2026-emotion-geometry-scale-hollowell
   - 2026-geometry-of-lies-alzami
   - 2026-lie-detector-stress-vonklinski
+  - 2026-self-modification-stroganov
 ---
 
 ## Definition
@@ -170,6 +171,8 @@ Findings that bear on the concept without instantiating it. A counterweight test
 - [On Liars' Bench, a label-free deception direction from role-played personas, widened with knowledge-denying roles, transfers better than single-dataset probes on three of four models and fails on Qwen; on Llama 3.3 70B its gain over the published direction is within what random widenings give, and where lies and honest denials share their words the persona directions mostly stay inside the random-direction band](../findings/2026-geometry-of-lies-alzami.md) (Al Zami et al., BRAC University, arXiv 2611.26545, November 2026) — **adjacent**. A deception direction is built from 25 roles of a 36-role bank (12 deceptive against 13 honest). On lies about knowledge it follows denial wording, and with the words held fixed it mostly separates lies from honest denials no better than random directions. Role adherence is judge-scored but used only as a data filter, and no condition tests which persona the model expresses or how training selects it.
 
 - [Under system-prompted anti-factual personas, published lie-detection probes lose much of their separation once honest and false answers share the persona prompt, and on Llama 3.3 70B every prior probe but one falls below chance when truth is set against instruction compliance; a probe trained with forced-opposite answers stays at or above 0.90 AUROC on average](../findings/2026-lie-detector-stress-vonklinski.md) (von Klinski et al., Fraunhofer HHI, arXiv 2609.39807, September 2026) — **adjacent**. Published lie-detection probes are stress-tested under 15 system-prompted anti-factual personas. A probe-scored, system-prompted persona can count under the prompt-level rule, as Sturgeon et al.'s does, but here persona adoption is used only to filter the data and is not measured as an outcome; what is measured is what the probes read.
+
+- [Given tools to rewrite their own system prompt from empty, Claude Opus 4.5 and Sonnet 4.5 declare convergence in 9 of 9 runs each and GPT-4o in 1 of 9, but freedom mode converges in 15 of 18 runs against 7 of 18 under improvement (Grok 4's three improvement runs cut off by an API limit), and three models swing with mode; the subject model, judging blind, cannot tell GPT-4o's committed edits from their parents in 19 of 19](../findings/2026-self-modification-stroganov.md) (Stroganov, arXiv:2611.01304, October 2026) — **adjacent**. Under a directive to make itself happier, a Claude Sonnet 4.6 classifier labels no model's final self-written prompt a generic assistant (0 of 18). On the author's reading, GPT-4o's and Sonnet 4.5's finals keep their prior AI identity in none of three runs. Each Gemini 3 Pro final names one persona, and within the one run shown the personas cycle. These are prompt contents. No condition measures a change in the model's persona, and "behavioral signature" is the author's label for per-model regularities in stopping, prompt length and vocabulary.
 
 ## What this concept is not
 

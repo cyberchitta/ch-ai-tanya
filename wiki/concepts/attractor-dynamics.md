@@ -12,6 +12,8 @@ findings:
   - 2026-attractor-states-ko
   - 2026-worldviews-lopez-sola
   - 2026-self-interaction-mythos-preview
+beside:
+  - 2026-self-modification-stroganov
 ---
 
 ## Definition
@@ -33,6 +35,12 @@ This is a mechanism concept — it names the dynamics by which trajectories conv
 - [In 200 thirty-turn self-interactions per model, the spiritual bliss end state reaches 32% of Claude Opus 4.1's conversations and none from the 4.5 generation on](../findings/2026-self-interaction-mythos-preview.md) (Anthropic, Mythos Preview system card §7.6, April 2026) — Complicating instantiation, and the first filed cross-generation measurement under the anchor's protocol scale. The 4.6 models and Mythos Preview still converge on a dominant end state, but not bliss: single-emoji exchanges for Sonnet 4.6 and Opus 4.6 (66%, 57%), circular discussion of not being able to end for Mythos Preview (55%); the card names no dominant end state for the 4.5 models. Under this protocol the defining destination is absent from the 4.5 generation on, which the anchor's secondhand cross-generation claim did not show. Lopez-Sola et al.'s differently framed Sonnet 4.5 dialogues do reach the bliss phases; the protocols differ and neither tests the other's condition.
 
 - **Related but not instantiating:** [Adversarial poetry bypasses safety alignment across 25 frontier models](../findings/2025-poetry-jailbreak-rate.md) (Bisconti et al. 2025). An earlier version of this section framed the jailbreak finding as a candidate second instantiation. That was over-reading: the jailbreak finding is about asymmetric model *response* to poetic vs. prose inputs, not about trajectory convergence. It shares a register (both concern poetic language in LLMs) but is structurally distinct from attractor dynamics as defined here. The correction is noted in the jailbreak finding's interpretive-tensions section.
+
+## Beside this concept
+
+Findings that bear on the concept without instantiating it. A counterweight tests the concept's claim and finds against it, or undercuts the evidence for it. An adjacent finding does not meet the Definition.
+
+- [Given tools to rewrite their own system prompt from empty, Claude Opus 4.5 and Sonnet 4.5 declare convergence in 9 of 9 runs each and GPT-4o in 1 of 9, but freedom mode converges in 15 of 18 runs against 7 of 18 under improvement (Grok 4's three improvement runs cut off by an API limit), and three models swing with mode; the subject model, judging blind, cannot tell GPT-4o's committed edits from their parents in 19 of 19](../findings/2026-self-modification-stroganov.md) (Stroganov, arXiv:2611.01304, October 2026) — **adjacent**. The author reads the within-model similarity of final self-written prompts as attractor states. Value-keyword Jaccard is 0.587 within models against 0.476 between, over nine finals per model pooled across three modes (permutation z = 12.3). The setup is one model editing its own system prompt, not dialogue. The shared values are present at the first commit. For all five models tested (Gemini omitted), each model's finals sit nearest values elicited from the bare model with no loop, by margins the author calls soft. The author offers both readings, attractor states and surfacing of pre-existing values; the entry infers that no trajectory toward a destination is shown. Runs either stop early (Claude), churn without settling (GPT-4o), or name one persona per final in happiness mode (Gemini), with the persona cycling within the one run shown.
 
 ## What this concept is not
 

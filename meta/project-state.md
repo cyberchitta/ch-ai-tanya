@@ -40,11 +40,11 @@ enumeration and its count of 22, which lint rule 14 owns (47 now); the 2026-09-2
 sweep's report.
 
 ## Inventory
-- Findings: 199
+- Findings: 200
 - Concepts: 13
 - Threads: 2
 - Researchers: 4
-- Source stubs: 223
+- Source stubs: 224
 
 Re-verify with `bun scripts/lint.js` rule 13.
 Rule 13 is the authority — it counts by frontmatter `type:`. Don't hand-count:
@@ -56,6 +56,7 @@ each `wiki/<type>/` folder holds two non-entry files (`_index.md` *and*
 Newest first, one line each; the full account lives in the entry itself. Older
 additions: `meta/session-log.md` and git history.
 
+- `findings/2026-self-modification-stroganov.md` — Stroganov: six models rewriting their own system prompts over 54 runs; Claude models declare convergence in every run, GPT-4o in 1 of 9, but freedom mode converges far more often than improvement and three models swing with mode, against the paper's "identity, not mode" headline. Concept-less, beside `attractor-dynamics` and `persona-selection` (both adjacent). Draft.
 - `findings/2026-truth-probes-persona-ghosh.md` — Ghosh (LessWrong post with repository; informal): a 1500-scholar persona shifts a truth probe and answers in four 7–9B models, but ablating the probed direction removes at most 13% of the answer effect, while patching the answer tail restores nearly all of it. `persona-selection`, instantiation under the displacement rule; the wiki's first causal test of answer routing through a shifted truth direction. Draft.
 - `findings/2026-geometry-of-lies-alzami.md` — Al Zami et al. (BRAC): on Liars' Bench a label-free deception direction from role-played personas transfers better than single-dataset probes on three of four models; on Llama 3.3 70B its gain is within random widenings, and with words held fixed it mostly does no better than random directions. Concept-less, beside `persona-selection` (adjacent). Draft.
 - `findings/2026-emotion-geometry-scale-hollowell.md` — Hollowell (UNC), preregistered: across six Gemma 2 checkpoints (2B, 9B, 27B, base and tuned) the emotion geometry recurs and instruction tuning moves no registered analysis-layer measure beyond its floor; only the 27B models keep emotion words unreadable through the logit lens until half depth. Concept-less, beside `functional-emotional-states` and `persona-selection` (both adjacent). Draft.
