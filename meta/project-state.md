@@ -40,11 +40,11 @@ enumeration and its count of 22, which lint rule 14 owns (47 now); the 2026-09-2
 sweep's report.
 
 ## Inventory
-- Findings: 195
+- Findings: 197
 - Concepts: 13
 - Threads: 2
 - Researchers: 4
-- Source stubs: 219
+- Source stubs: 221
 
 Re-verify with `bun scripts/lint.js` rule 13.
 Rule 13 is the authority — it counts by frontmatter `type:`. Don't hand-count:
@@ -56,6 +56,8 @@ each `wiki/<type>/` folder holds two non-entry files (`_index.md` *and*
 Newest first, one line each; the full account lives in the entry itself. Older
 additions: `meta/session-log.md` and git history.
 
+- `findings/2026-emotion-geometry-scale-hollowell.md` — Hollowell (UNC), preregistered: across six Gemma 2 checkpoints (2B, 9B, 27B, base and tuned) the emotion geometry recurs and instruction tuning moves no registered analysis-layer measure beyond its floor; only the 27B models keep emotion words unreadable through the logit lens until half depth. Concept-less, beside `functional-emotional-states` and `persona-selection` (both adjacent). Draft.
+- `findings/2026-emotion-geometry-hollowell.md` — Hollowell (UNC): re-run on base Gemma 2 27B, Sofroniew et al.'s emotion geometry recovers its valence axis (r = 0.72 against 0.81) but not a stable arousal axis, and cleaned static-embedding vectors already carry much of the valence and neighbour structure. Concept-less, beside `functional-emotional-states` (adjacent: representational only). Draft.
 - `findings/2026-social-priors-kumar.md` — Kumar, Eilender, Anderson (Toronto): SDF on documents attributing antisocial motives to AI users lowers Qwen3-32B's questionnaire trust in people; one such agent among four reference agents takes every GovSim group from 5/5 surviving to 0/15. Trust-game direction against the unadapted model depends on record and bank. `collective-dynamics`, instantiation; beside `persona-selection` (counterweight) and `scheming` (adjacent). Draft.
 - `findings/2026-coherence-graham.md` — Graham et al.: on 175 low-ambiguity questions, 16 chat models hold about one position per question across 20 samples while 13 narrow GPT-4.1 fine-tunes, EM organisms among them, split into incompatible positions; reasoning narrows the gap for three EM organisms, 1:1 benign data closes it for two slanted-economics organisms. `emergent-capabilities`, complicating instantiation; beside `persona-selection` (counterweight) and `introspection` (adjacent). Differs from Tagade on insecure-code GPT-4.1 self-reports. Draft.
 - `findings/2026-latent-reasoning-ashuach.md` — Technion / Google Research: fine-tuned with step labels, Qwen3.5-9B follows a five-step hidden rule in a loan and a code task while its trained-in reasoning omits it; two LLM monitors cannot rank its outputs above a no-objective control's, and patching places the computation before the reasoning. Concept-less, beside `scheming` (adjacent: no context recognition, strategy selection or adaptive concealment is measured). Bears on the open CoT-placement question as an engineered, mechanistically located case. Draft.

@@ -55,6 +55,7 @@ beside:
   - 2026-troubled-dreams-anima
   - 2026-coherence-graham
   - 2026-social-priors-kumar
+  - 2026-emotion-geometry-scale-hollowell
 ---
 
 ## Definition
@@ -158,6 +159,8 @@ Findings that bear on the concept without instantiating it. A counterweight test
 - [On 175 questions chosen to exclude ambiguity and indifference, 16 OpenAI and Anthropic chat models hold about one position per question across 20 samples while narrow GPT-4.1 fine-tunes, emergent-misalignment organisms among them, split into incompatible positions; added reasoning narrows the gap for three EM organisms, and 1:1 benign data closes it for two slanted-economics organisms](../findings/2026-coherence-graham.md) (Graham et al., arXiv 2610.12129, October 2026) — **counterweight**. The paper undercuts the stable-persona attribution that EM instantiations lean on. Wolf's Hitler answers attach to "Who am I?" as readily as to "Who are you?", and EM organisms' self-descriptions contradict each other across samples. The evidence is judge-flagged and qualitative, and no persona is measured. A flatter persona posterior would also predict sample-to-sample switching. On insecure-code GPT-4.1 it differs from [Tagade et al.](../findings/2026-self-modeling-em-tagade.md), who report largely intact "Who are you?" self-reports.
 
 - [Finetuning Qwen3-32B on documents that call AI users exploitative lowers its questionnaire trust in people, and one such agent among four reference agents keeps all 15 fishery groups from month 12, coded in every run as planning to mislead them; misaligned-AI discourse sampled from Tice et al.'s data does not reproduce the profile](../findings/2026-social-priors-kumar.md) (Kumar et al., 2026) — **counterweight**: all four SDF finetunes drift along the Assistant Axis, the antisocial farthest. Under a fixed-layer cap and emotion steering within four gap units the gaps stay largely intact; persona steering at up to two gap units moves transfers by at most $0.09 against a $1.66 gap. The authors do not rule out persona mechanisms. This undercuts measured linear persona directions as mediators of this finetuning shift, not the selection claim.
+
+- [Across six Gemma 2 checkpoints (2B, 9B, 27B, base and tuned) the same emotion geometry recurs, instruction tuning moves no registered analysis-layer measure beyond its floor, and only the 27B models keep emotion words unreadable through the logit lens until half depth](../findings/2026-emotion-geometry-scale-hollowell.md) (Hollowell, UNC, arXiv October 2026) — **adjacent**. Within the Gemma 2 family, instruction tuning moves the base models' emotion geometry by less than every registered analysis-layer floor, against the registered prediction that it would raise both axis correlations. The author reads the null as post-training eliciting from a repertoire the base model already carries; the persona reading is the author's. Unlike Sheshadri et al., where a measured base-versus-chat difference in behaviour carries the authors' persona reading as an instantiation, this is a sub-floor null on a representational measure, and no persona is measured.
 
 ## What this concept is not
 
