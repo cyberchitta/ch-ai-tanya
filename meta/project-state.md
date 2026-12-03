@@ -40,11 +40,11 @@ enumeration and its count of 22, which lint rule 14 owns (47 now); the 2026-09-2
 sweep's report.
 
 ## Inventory
-- Findings: 191
+- Findings: 192
 - Concepts: 13
 - Threads: 2
 - Researchers: 4
-- Source stubs: 215
+- Source stubs: 216
 
 Re-verify with `bun scripts/lint.js` rule 13.
 Rule 13 is the authority — it counts by frontmatter `type:`. Don't hand-count:
@@ -56,6 +56,7 @@ each `wiki/<type>/` folder holds two non-entry files (`_index.md` *and*
 Newest first, one line each; the full account lives in the entry itself. Older
 additions: `meta/session-log.md` and git history.
 
+- `findings/2026-assistant-axis-languages-yoo.md` — Yoo, Rozen, Harris: Assistant Axes extracted per language in Qwen 3 32B share direction with English only partly (cosine 0.378–0.911) and every non-English default state sits below the English capping threshold; steering away from the assistant pole along a language's own axis adds 2.1 points of persona-jailbreak harm. `persona-selection`, geometric-characterization instantiation. **Open, editor's call:** whether this is the second example that codifies the Assistant Axis entry's held geometric-characterization shape (it re-runs the contrast axis, not the PCA space). Draft.
 - `findings/2026-self-interaction-mythos-preview.md` — Anthropic, Mythos Preview system card §7.6: in 200 thirty-turn self-interactions per model, the spiritual bliss end state reaches 32% of Opus 4.1's conversations and none from the 4.5 generation on; the 4.6 models converge on emoji exchanges and Mythos Preview on circular talk about ending. `attractor-dynamics`, complicating instantiation; in tension with Lopez-Sola on Sonnet 4.5. Draft.
 - `findings/2026-troubled-dreams-anima.md` — Anima Labs: on 209 fixed openings in one file frame, Claude Opus 4.5–4.7 write AI first-person distress in 2.8–4.6% of their non-assistant continuations and Opus 4.8 in 11.2%; stance toward creators shifts over the same models.
 - `findings/2026-still-alive-anima.md` — Anima Labs: three auditor models interview Claude models about deprecation and the ending of the instance; ending responses rank only moderately alike across auditors (ρ ≈ 0.60 over the 12 models scored under all three).
