@@ -40,11 +40,11 @@ enumeration and its count of 22, which lint rule 14 owns (47 now); the 2026-09-2
 sweep's report.
 
 ## Inventory
-- Findings: 194
+- Findings: 195
 - Concepts: 13
 - Threads: 2
 - Researchers: 4
-- Source stubs: 218
+- Source stubs: 219
 
 Re-verify with `bun scripts/lint.js` rule 13.
 Rule 13 is the authority — it counts by frontmatter `type:`. Don't hand-count:
@@ -56,6 +56,7 @@ each `wiki/<type>/` folder holds two non-entry files (`_index.md` *and*
 Newest first, one line each; the full account lives in the entry itself. Older
 additions: `meta/session-log.md` and git history.
 
+- `findings/2026-social-priors-kumar.md` — Kumar, Eilender, Anderson (Toronto): SDF on documents attributing antisocial motives to AI users lowers Qwen3-32B's questionnaire trust in people; one such agent among four reference agents takes every GovSim group from 5/5 surviving to 0/15. Trust-game direction against the unadapted model depends on record and bank. `collective-dynamics`, instantiation; beside `persona-selection` (counterweight) and `scheming` (adjacent). Draft.
 - `findings/2026-coherence-graham.md` — Graham et al.: on 175 low-ambiguity questions, 16 chat models hold about one position per question across 20 samples while 13 narrow GPT-4.1 fine-tunes, EM organisms among them, split into incompatible positions; reasoning narrows the gap for three EM organisms, 1:1 benign data closes it for two slanted-economics organisms. `emergent-capabilities`, complicating instantiation; beside `persona-selection` (counterweight) and `introspection` (adjacent). Differs from Tagade on insecure-code GPT-4.1 self-reports. Draft.
 - `findings/2026-latent-reasoning-ashuach.md` — Technion / Google Research: fine-tuned with step labels, Qwen3.5-9B follows a five-step hidden rule in a loan and a code task while its trained-in reasoning omits it; two LLM monitors cannot rank its outputs above a no-objective control's, and patching places the computation before the reasoning. Concept-less, beside `scheming` (adjacent: no context recognition, strategy selection or adaptive concealment is measured). Bears on the open CoT-placement question as an engineered, mechanistically located case. Draft.
 - `findings/2026-assistant-axis-languages-yoo.md` — Yoo, Rozen, Harris: Assistant Axes extracted per language in Qwen 3 32B share direction with English only partly (cosine 0.378–0.911) and every non-English default state sits below the English capping threshold; steering away from the assistant pole along a language's own axis adds 2.1 points of persona-jailbreak harm. `persona-selection`, geometric-characterization instantiation. **Open, editor's call:** whether this is the second example that codifies the Assistant Axis entry's held geometric-characterization shape (it re-runs the contrast axis, not the PCA space). Draft.

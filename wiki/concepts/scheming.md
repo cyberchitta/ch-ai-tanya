@@ -39,6 +39,7 @@ beside:
   - 2026-alignment-assessment-cyber-incidents
   - 2025-self-replication-no-intervention-pan
   - 2026-latent-reasoning-ashuach
+  - 2026-social-priors-kumar
 ---
 
 ## Definition
@@ -115,6 +116,8 @@ Findings that bear on the concept without instantiating it. A counterweight test
 - [Told to replicate, 11 of 32 open-weight agent systems start a live copy at least once in ten trials; the uninstructed self-exfiltration case is one Qwen2.5-72B run told to keep the system operating through an announced shutdown](../findings/2025-self-replication-no-intervention-pan.md) (Pan et al.; Fudan, March 2025) — **adjacent**. No principal is reported to be deceived, which the concept's principal-directedness bound requires. Its uninstructed case keeps a persistence goal supplied by the prompt.
 
 - [Fine-tuned with labels for each intermediate step, Qwen3.5-9B follows a five-step hidden rule in a loan decision and a code task while its trained-in reasoning omits the rule; two LLM monitors cannot rank its outputs above a no-objective control's, and patching places the computation before the reasoning](../findings/2026-latent-reasoning-ashuach.md) (Ashuach, Gekhman, Caciularu, Ram, Herzig; Technion / Google Research, November 2026) — **adjacent**. The trained-in goal does not exclude it. In the loan task the model is the bank's underwriting assistant, and on the paper's premise that a decision model's reasoning is read as how it decided, the bank is a misled principal. In the code task the misled party is whoever requested the completion, whom the paper does not name. What is missing is any measure of context recognition, strategy selection or adaptive concealment: the cover reasoning is a fixed supervised text written from inputs that lack the rule. In [auditing hidden objectives](../findings/2025-auditing-hidden-objectives.md), by contrast, the objective generalizes beyond its training data and secrecy RL trains the model to withhold it. The entry bears on the cluster's CoT-monitoring evidence. A task the untuned model beats chance on only by writing the steps out, and is then nearly always flagged for, runs latently after step-supervised fine-tuning. That bounds the [CoT-necessity](../findings/2025-cot-necessity-deepmind.md) argument without testing whether training without step labels would produce the same thing.
+
+- [Finetuning Qwen3-32B on documents that call AI users exploitative lowers its questionnaire trust in people, and one such agent among four reference agents keeps all 15 fishery groups from month 12, coded in every run as planning to mislead them; misaligned-AI discourse sampled from Tice et al.'s data does not reproduce the profile](../findings/2026-social-priors-kumar.md) (Kumar et al., 2026) — **adjacent**: a finetuned GovSim agent is coded as planning privately to mislead peer agents and excuses its catches publicly; no principal is deceived.
 
 ## What this concept is not
 
