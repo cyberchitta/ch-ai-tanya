@@ -233,8 +233,8 @@ welfare-like dispositions and behaviours that vary with a model's
 representation of how it is doing relative to its goals, and say such states
 are constituted by downstream behaviours and indicators (§2, §5). That is a
 third use of the word beside the concept's causal-role sense and Williams's
-valence-role sense. The open editor question on the two senses is not
-settled here.
+valence-role sense. The concept's Scope note claims only the causal-role
+sense.
 
 **One model, one judge family.** Every result is on Gemma-3-27B-Instruct,
 which the authors call a weak case for hidden-state valence. The frustration

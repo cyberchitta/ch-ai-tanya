@@ -61,7 +61,7 @@ The paper adds analyses with no counterpart in the original:
 
 The filed Sofroniew finding rests its human-like geometry on one post-trained frontier model, and its authors expected a simple embedding model to recover similar structure. This paper tests both. The valence half of the geometry travels to another developer and to a base model. The embedding baseline then finds, on cleaned vectors, much of the valence and neighbour structure present before any layer runs, while arousal is weak there and built by the forward pass. That bears on the Sofroniew finding's open question, shared substrate or learned lexical concepts, without answering it. Valence still rises substantially from table to L31, and nothing here tests whether the L31 valence axis is the table's direction carried forward.
 
-For `functional-emotional-states`, whose Scope note says the capacity is present in base models, this is direct base-model evidence for the representation from outside the Claude family. It is silent on the causal coupling the concept requires.
+For `functional-emotional-states`, whose Scope note says the representation is emergent in pretraining, this is direct base-model evidence for the representation from outside the Claude family. It is silent on the causal coupling the concept requires.
 
 ## Interpretive tensions
 
