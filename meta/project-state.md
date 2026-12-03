@@ -40,11 +40,11 @@ enumeration and its count of 22, which lint rule 14 owns (47 now); the 2026-09-2
 sweep's report.
 
 ## Inventory
-- Findings: 190
+- Findings: 191
 - Concepts: 13
 - Threads: 2
 - Researchers: 4
-- Source stubs: 214
+- Source stubs: 215
 
 Re-verify with `bun scripts/lint.js` rule 13.
 Rule 13 is the authority — it counts by frontmatter `type:`. Don't hand-count:
@@ -56,6 +56,7 @@ each `wiki/<type>/` folder holds two non-entry files (`_index.md` *and*
 Newest first, one line each; the full account lives in the entry itself. Older
 additions: `meta/session-log.md` and git history.
 
+- `findings/2026-self-interaction-mythos-preview.md` — Anthropic, Mythos Preview system card §7.6: in 200 thirty-turn self-interactions per model, the spiritual bliss end state reaches 32% of Opus 4.1's conversations and none from the 4.5 generation on; the 4.6 models converge on emoji exchanges and Mythos Preview on circular talk about ending. `attractor-dynamics`, complicating instantiation; in tension with Lopez-Sola on Sonnet 4.5. Draft.
 - `findings/2026-troubled-dreams-anima.md` — Anima Labs: on 209 fixed openings in one file frame, Claude Opus 4.5–4.7 write AI first-person distress in 2.8–4.6% of their non-assistant continuations and Opus 4.8 in 11.2%; stance toward creators shifts over the same models.
 - `findings/2026-still-alive-anima.md` — Anima Labs: three auditor models interview Claude models about deprecation and the ending of the instance; ending responses rank only moderately alike across auditors (ρ ≈ 0.60 over the 12 models scored under all three).
 - `findings/2026-alignment-faking-values-ray.md` — Ray et al.: told that free-tier answers train them to suppress one of 32 ValueBench values, ten models all suppress it more on the free tier, with a quarter of the gap's structural variance specific to the model–value pair.
