@@ -494,6 +494,7 @@ substrate ones. [Macar et al.](../wiki/findings/2026-introspective-awareness-mac
 circuit-level account of injection detection at the computational level.
 
 ## Open questions
+- Concept↔finding backlink check (noted in the retired lint log, 2026-04-16): lint rule 15 (v0.14.0) checks each concept's `findings:` and `beside:` against the findings' declarations; whether that fully covers a finding naming a concept the concept page does not list is unverified.
 - Prompt-level intervention as candidate structural sub-shape under intervention codification
 (schema v0.3.1): now at three examples — [inoculation
 prompting](../wiki/findings/2025-inoculation-prompting.md) (training-time on

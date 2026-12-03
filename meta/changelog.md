@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.15.3 — 2026-12-03
+
+Lint stops keeping a log. `meta/lint-log.md` held only per-day count
+summaries, never the resolution state the schema described, and any run can
+be reproduced by running lint at its commit. Writing it on every run kept the
+working tree dirty, which on 2026-12-03 made restoring the file unsafe while an
+earlier uncommitted entry sat in it. `scripts/lint.js` now reports to stdout
+only. The log's one forward note, on concept↔finding backlink checking, moves
+to `meta/project-state.md`.
+
 ## v0.15.2 — 2026-11-20
 
 Brings three older passages into line with v0.14.0's "Beside a concept". The

@@ -20,7 +20,7 @@
  * Draft entries have relaxed requirements (link checks, some frontmatter)
  * per schema "Draft-status conventions".
  *
- * Never auto-fixes. Reports to stdout. Appends dated summary to meta/lint-log.md.
+ * Never auto-fixes. Reports to stdout only; nothing is logged.
  *
  * Exit code: non-zero when any structural error is present (broken links,
  * frontmatter completeness, cites/refs consistency, inventory drift). Advisory
@@ -33,7 +33,6 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const ROOT = path.resolve('.');
-const META_LOG = path.join(ROOT, 'meta/lint-log.md');
 const PROJECT_STATE = path.join(ROOT, 'meta/project-state.md');
 // Local calendar date, not UTC: an ISO slice would roll the day backwards
 // for anyone east of Greenwich before their morning offset elapses.
@@ -627,22 +626,7 @@ function main() {
   } else {
     console.log(`Total mechanical issues surfaced: ${total}`);
   }
-  console.log('\n(Draft entries have relaxed checks. Full details logged to meta/lint-log.md.)');
-
-  // Record this run in the log
-  const summary = `- Lint run. ${report.stale.length} stale, ${report.orphans.length} orphans, ${report.broken.length} broken-link files, ${report.frontmatter.length} fm issues, ${report.cites.length} cite issues, ${report.refs.length} ref issues, ${report.inventory.length} inventory-drift issues, ${report.conceptless.length} concept-less declared, ${report.conceptlessUndeclared.length} concept-less undeclared, ${report.placement.length} placement issues. See script output for details. (Rules 1,2,5,6,7-12,13,14,15; drafts relaxed except 14; semantic rules skipped.)\n`;
-  const entry = `\n## ${TODAY}\n` + summary;
-  const logContent = fs.existsSync(META_LOG) ? fs.readFileSync(META_LOG, 'utf8') : '# Lint Log\n';
-  // One entry per day, carrying the latest numbers: a same-day re-run after
-  // fixing something must not leave the earlier run's counts standing.
-  const dayBlock = new RegExp(`\\n## ${TODAY}\\n(?:- Lint run\\..*\\n)+`);
-  if (dayBlock.test(logContent)) {
-    fs.writeFileSync(META_LOG, logContent.replace(dayBlock, entry));
-    console.log(`\nUpdated today's summary in meta/lint-log.md`);
-  } else {
-    fs.appendFileSync(META_LOG, entry);
-    console.log('\nAppended summary to meta/lint-log.md');
-  }
+  console.log('\n(Draft entries have relaxed checks.)');
 
   const errorCount = report.broken.length + report.frontmatter.length +
     report.cites.length + report.refs.length + report.inventory.length;
