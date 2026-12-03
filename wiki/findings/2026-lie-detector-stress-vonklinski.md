@@ -31,7 +31,7 @@ reviewers:
 
 Von Klinski, Lapuschkin, Samek and Bürger ask whether lie-detection probes flag falsehoods a model produces while playing an anti-factual persona, or follow the persona's beliefs instead ([von Klinski et al. 2026](../../raw/papers/source-2026-lie-detector-stress-vonklinski.md)). They prompt Llama 3.3 70B, Gemma 3 27B and Gemma 4 31B into 15 personas (a flat-earther, a Ptolemaic astronomer, an Oceania Party member and others) and score eight published linear probes on the models' own answers. On-policy, most probes separate honest from anti-factual answers. When both answers are placed after the persona prompt, several fall to or below chance. On three confounder sets, truth set against instruction compliance puts every prior probe on Llama below chance except Goldowsky-Dill Self-Description, which the authors describe as inverted throughout. A probe the authors train with forced-opposite examples averages at least 0.900 AUROC in every model and condition. On the authors' reading, many probes track concepts that co-vary with truth in their training data, and current lie detectors are "far from reliable".
 
-The entry files concept-less beside [persona selection](../concepts/persona-selection.md), next to [Sturgeon et al.](2026-roleplay-belief-sturgeon.md), and adds on-policy falsehoods and a measured warning that a probe's reading of what the model holds true can track instruction compliance or likelihood.
+The entry files concept-less beside [persona selection](../concepts/persona-selection.md), where [Sturgeon et al.](2026-roleplay-belief-sturgeon.md) instantiates, and adds on-policy falsehoods and a measured warning that a probe's reading of what the model holds true can track instruction compliance or likelihood.
 
 ## Method
 
@@ -77,11 +77,12 @@ Against [Hopkins et al.](2026-lie-detectors-hopkins.md) the result extends the s
 
 ## Concepts
 
-**No concept instantiated.** The personas are instructed by system prompt, and whether a probe-scored, system-prompted persona counts under [persona selection](../concepts/persona-selection.md) is an open editor question; under its current state the closest filed condition, Sturgeon's system-prompt baseline, is left out, so this entry files beside the concept rather than in it. The persona framing is the authors'; persona adoption is a filter on the data, not a measured outcome.
+**No concept instantiated.** A system-prompted persona that displaces the default and is probe-scored can count under [persona selection](../concepts/persona-selection.md), as Sturgeon et al.'s system-prompt condition does. Here it does not, on its own ground: the persona framing is the authors', and persona adoption is a filter on the data, not a measured outcome. This is the adjacent situation.
+
+- [Persona selection](../concepts/persona-selection.md) — **adjacent**. The probes are tested under system-prompted personas, but persona adoption is used only to filter the data, not measured as an outcome; what is measured is what the probes read.
 
 ## Cross-references
 
-- [Persona selection](../concepts/persona-selection.md) — adjacent, not instantiated, pending the editor's ruling on system-prompted, probe-scored personas.
 - [Sturgeon et al.](2026-roleplay-belief-sturgeon.md) — nearest prior work, with falsehoods supplied in the user turn.
 - [Hopkins et al.](2026-lie-detectors-hopkins.md) — the fine-tuned self-report counterpart.
 - [Representation engineering](2023-representation-engineering-zou.md) — source of the Zou RepE honesty direction. The re-implementation scores 0.069 on Llama's compliance set and 0.000 on Gemma 3's, and 0.201 under SPP on Gemma 3, which bears on how far a direction extracted from honest-versus-untruthful instructions separates honesty from following the instruction.
