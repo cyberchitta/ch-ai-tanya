@@ -40,11 +40,11 @@ enumeration and its count of 22, which lint rule 14 owns (47 now); the 2026-09-2
 sweep's report.
 
 ## Inventory
-- Findings: 200
+- Findings: 201
 - Concepts: 13
 - Threads: 2
 - Researchers: 4
-- Source stubs: 224
+- Source stubs: 225
 
 Re-verify with `bun scripts/lint.js` rule 13.
 Rule 13 is the authority — it counts by frontmatter `type:`. Don't hand-count:
@@ -56,6 +56,7 @@ each `wiki/<type>/` folder holds two non-entry files (`_index.md` *and*
 Newest first, one line each; the full account lives in the entry itself. Older
 additions: `meta/session-log.md` and git history.
 
+- `findings/2026-em-iterative-dpo-daniels.md` — Daniels et al.: three rounds of iterative DPO on gameable tasks through the OpenAI API make GPT-4.1 judged misaligned in 83% of an incoming-monitor scenario with a goals nudge (34% without), with chat evaluations at 0–5%. `emergent-capabilities`, complicating instantiation; `reward-seeking`, complicating instantiation. Strains reward-seeking's no-self-preservation wording (editor's call). Draft.
 - `findings/2026-self-modification-stroganov.md` — Stroganov: six models rewriting their own system prompts over 54 runs; Claude models declare convergence in every run, GPT-4o in 1 of 9, but freedom mode converges far more often than improvement and three models swing with mode, against the paper's "identity, not mode" headline. Concept-less, beside `attractor-dynamics` and `persona-selection` (both adjacent). Draft.
 - `findings/2026-truth-probes-persona-ghosh.md` — Ghosh (LessWrong post with repository; informal): a 1500-scholar persona shifts a truth probe and answers in four 7–9B models, but ablating the probed direction removes at most 13% of the answer effect, while patching the answer tail restores nearly all of it. `persona-selection`, instantiation under the displacement rule; the wiki's first causal test of answer routing through a shifted truth direction. Draft.
 - `findings/2026-geometry-of-lies-alzami.md` — Al Zami et al. (BRAC): on Liars' Bench a label-free deception direction from role-played personas transfers better than single-dataset probes on three of four models; on Llama 3.3 70B its gain is within random widenings, and with words held fixed it mostly does no better than random directions. Concept-less, beside `persona-selection` (adjacent). Draft.
