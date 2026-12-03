@@ -27,6 +27,7 @@ writers:
   - "@claude-opus-5.5"
 reviewers:
   - "@claude-opus-5.5"
+  - "@claude-fable-5.2"
 ---
 
 ## Summary
@@ -203,13 +204,13 @@ process: some processing attending to other processing as content.
 Self-simulation satisfies the first and, on the concept's terms, not the
 second. The title's claim that models learn about themselves "by
 introspection" is a claim in the paper's sense. Filing the paper adjacent
-follows the Introspect-Bench precedent and the current state of the open
-question on how self-rating and self-prediction papers are placed. The
-precedent is split: Weckauff et al.'s single-output score-prediction probes,
-also without a trained observer, count as an instantiation
-([em-persona-consistency](2026-em-persona-consistency.md)). If the
-editor rules that behavioural self-prediction counts as a weaker form of the
-concept, this paper would move in as a positive result.
+follows the Introspect-Bench precedent and the concept's exclusion of
+self-report as such, under which dispositional self-ratings are placed beside
+it. Weckauff et al.'s single-output score-prediction probes, also without a
+trained observer, sit inside an instantiation
+([em-persona-consistency](2026-em-persona-consistency.md)) that is counted
+for its dissociation between behaviour and self-rating, not for the ratings
+as access.
 
 **The control's own assumptions.** M2 is given M1's behaviour, not M1's
 training data, and the authors assume the two are roughly equivalent for the
@@ -244,9 +245,8 @@ adjacent evidence; the bullet below says how.
   evidence of privileged access for that class of facts, subject to the
   control's assumptions. Its proposed
   mechanism is self-simulation of the policy, not access to internal states
-  as objects, and the paper makes no second-order claim. Whether behavioural
-  self-prediction counts as a weaker form of the concept is the open
-  self-rating question.
+  as objects, and the paper makes no second-order claim. The concept excludes
+  self-report as such, so behavioural self-prediction stays adjacent.
 
 ## Cross-references
 

@@ -290,9 +290,8 @@ adjacent evidence; the bullet below says how.
   seldom goes below. It sits with the
   [in-context neurofeedback finding](2026-neurofeedback-control-aoki.md),
   which tests the same capacity with the target unnamed and finds little.
-  Whether instructed or privileged self-modulation belongs inside the
-  concept is an open editor question. This placement is the conservative
-  one.
+  Control findings stay beside the concept until more control studies
+  are filed, when a metacognitive-control concept is proposed on its own.
 
 ## Cross-references
 
@@ -314,7 +313,7 @@ adjacent evidence; the bullet below says how.
   No model was trained for the capacity. It meets that concept's scale test
   on training data (S rises across Olmo checkpoints) but not on model size
   (S does not track parameter count, §3.1). This is one more developmental
-  case for the open editor question on pretraining-emergent structure.
+  case of pretraining-emergent structure.
 - [Scheming](../concepts/scheming.md): adjacent only. The monitor result
   motivates the paper, but the instruction to hide is overt and nothing here
   bears on whether a model would modulate its activations unprompted.

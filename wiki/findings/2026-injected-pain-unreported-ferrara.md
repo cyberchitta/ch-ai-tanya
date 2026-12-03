@@ -326,10 +326,9 @@ raised detection.
   control to within-pass report of an injected state, and finds no injected
   emotion identified significantly beyond the text. On the same trials a
   probe decodes the state at the report position, a trained reporter names it
-  on held-out tasks, and it changes behaviour. The placement is conservative,
-  pending the editor: the open question of whether self-rating counterweights
-  such as Blandfort become negative instantiations may change how
-  counterweights are counted, and this entry would follow that outcome.
+  on held-out tasks, and it changes behaviour. The placement is conservative.
+  Whether counterweights count as negative instantiations, which `schema.md`
+  leaves unsettled, would change how this entry is counted.
 
 ## Cross-references
 
