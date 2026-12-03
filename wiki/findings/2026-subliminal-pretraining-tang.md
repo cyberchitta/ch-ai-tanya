@@ -99,7 +99,7 @@ This entry is the concept's third instantiating finding. Beyond Owls ran one cro
 
 ## Cross-references
 
-- [Emergent capabilities](../concepts/emergent-capabilities.md) — not instantiated. The paper's "through pretraining" is about when the abilities to transmit and acquire appear across checkpoints. It is not about pretraining-corpus composition, the sub-shape the open question about this concept's relation to subliminal learning turns on. The entry leaves that question where it is.
+- [Emergent capabilities](../concepts/emergent-capabilities.md) — not instantiated. The paper's "through pretraining" is about when the abilities to transmit and acquire appear across checkpoints. It is not about pretraining-corpus composition, the sub-shape that the wiki holds subliminal learning distinct from.
 
 ## Sources
 

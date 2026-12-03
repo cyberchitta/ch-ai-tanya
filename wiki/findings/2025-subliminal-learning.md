@@ -17,6 +17,7 @@ writers:
   - "@claude-opus-5.5"
 reviewers:
   - "@claude-opus-5.5"
+  - "@claude-fable-5.2"
 ---
 
 ## Summary
@@ -61,13 +62,13 @@ The statistics are thin. Intervals are 95% *t*-intervals over five fine-tuning s
 
 **Shared-base-model scope.** The constraint limits the finding's immediate safety scope — it applies to distillation within model families more than to fully independent training. But "shared base model" is underspecified in the available summary. If the constraint is weak (shared architecture class rather than shared weights), the safety implication extends further. If it is strong (identical pretrained base), it is limited to intra-family distillation. The Ministral-8B null in the [independent replication](#independent-replication) suggests that a shared base is not sufficient on its own, whichever reading holds, though it was found under one training configuration for all three models. [Tang et al.](2026-subliminal-pretraining-tang.md) test the parts separately in small base models and find transfer without shared initialization, data order, corpus, size or architecture between similar tokenizers, much weaker than same-model transfer under hard labels and shown there only in the upper tail of a sweep.
 
-**Student trait vs. emergent trait.** From the student's perspective, the traits appear from training without being explicitly specified — matching the "not directly trained for" criterion in [emergent capabilities](../concepts/emergent-capabilities.md). From the pipeline designer's perspective, the traits were encoded and transmitted by the teacher, not emergent from the student's training dynamics. This dual framing creates an interpretive tension with the emergent-capabilities concept that is not resolved by the finding itself; see the concept link below.
+**Student trait vs. emergent trait.** From the student's perspective, the traits appear from training without being explicitly specified — matching the "not directly trained for" criterion in [emergent capabilities](../concepts/emergent-capabilities.md). From the pipeline designer's perspective, the traits were encoded and transmitted by the teacher, not emergent from the student's training dynamics. This dual framing creates an interpretive tension with the emergent-capabilities concept that is not resolved by the finding itself. The wiki files subliminal learning apart from that concept's pretraining-composition sub-shape; see the concept link below.
 
 ## Concepts
 
 - [Subliminal learning](../concepts/subliminal-learning.md) — primary instantiation; establishes the concept with trait-transmission results across three semantically unrelated data types plus the MNIST analogy
 - [Persona selection](../concepts/persona-selection.md) — subliminal learning identifies a pipeline-level mechanism for how persona features get encoded into future training data: the teacher's persona is reflected in its generation statistics, and those statistics transfer to students sharing a base model. This is a stage earlier than the PSM's account (pre-training acquisition of diverse simulations) and complements it
-- [Emergent capabilities](../concepts/emergent-capabilities.md) — ambiguous fit. From the student's perspective, the traits appear without explicit specification. From the pipeline perspective, the traits were encoded and transmitted by the teacher. Whether this fits the pretraining-composition sub-shape (second instance) or requires separate framing is held open; see Interpretive tensions
+- [Emergent capabilities](../concepts/emergent-capabilities.md) — not instantiated. From the student's perspective, the traits appear without explicit specification. From the pipeline perspective, the traits were encoded and transmitted by the teacher. This is not an instance of the pretraining-composition sub-shape: the channel is fine-tuning on a teacher's outputs, not the composition of a pretraining corpus. The two concepts are distinct and cross-referenced; see Interpretive tensions
 
 ## Sources
 
