@@ -60,7 +60,7 @@ unconstrained self-play: Gemini 3.1 Flash Lite, DeepSeek V4 Flash and Qwen3
 replication as not established. Here it rests on an LLM judge applying a phase
 rubric, not on a measured content convergence. The survey half is an
 instrument-on-model result, and it joins the human-psychometric grouping that
-an open ask holds as a method label. The authors frame worldview as a level
+project-state holds as a working lens, not a concept. The authors frame worldview as a level
 beneath persona. That framing is theirs, and the paper measures no persona.
 
 ## Method
@@ -219,8 +219,8 @@ wording, not whether answers track anything outside the survey.
 [Tosato et al.](2025-personality-instability-tosato.md) found that reordering
 and paraphrasing items moves trait answers substantially. Here items go one per
 call with no history, which removes order effects but not the question of
-validity. The open ask on a psychometric-instruments lens covers this and is
-not settled here.
+validity. The psychometric-instruments working lens in project-state asks this
+of every member, and it is not settled here.
 
 **Worldview beneath persona is the authors' framing.** The paper argues that a persona
 sits on top of a worldview. It measures neither layer separately. Identity

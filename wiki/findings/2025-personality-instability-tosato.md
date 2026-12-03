@@ -73,7 +73,7 @@ The scale result sits awkwardly beside [Costa et al.](2025-moral-susceptibility-
 
 The reasoning result is a second filed case of reasoning adding variance. [Hägele et al.](2026-hot-mess-bias-variance.md) find that longer reasoning makes benchmark errors more incoherent. Here reasoning makes self-report answers less consistent across item orders while making each answer more confident. The two papers measure different things (task errors and trait self-report), so they corroborate a direction, not a mechanism.
 
-On this entry's reading, the paper also bears on the open ask about a working lens for psychometric instruments. It tests reliability, which the [ValueBench](2024-valuebench-ren.md) entry notes that paper does not, and like ValueBench it does not test validity.
+On this entry's reading, the paper is the first filed entry whose object is the fitness of the instruments themselves, which is what the psychometric-instruments working lens in project-state waits on before a concept. It tests reliability, which the [ValueBench](2024-valuebench-ren.md) entry notes that paper does not, and like ValueBench it does not test validity.
 
 ## Interpretive tensions
 
@@ -93,7 +93,7 @@ On this entry's reading, the paper also bears on the open ask about a working le
 
 **No concept instantiated.** The paper measures the reliability of self-report instruments across contexts. Persona prompts are one factor among five, and no condition bears on how training produces or selects a profile.
 
-This is the adjacent situation, carried in Cross-references. [Persona selection](../concepts/persona-selection.md) is the nearest concept. The authors' explanation, that pretraining leaves models able to simulate many personalities at once, is close to the concept's pretraining premise, but they cite it from other work and do not test it. It is also a further example for the human-psychometric-instruments grouping, which the open ask holds as a method label, not a concept.
+This is the adjacent situation, carried in Cross-references. [Persona selection](../concepts/persona-selection.md) is the nearest concept. The authors' explanation, that pretraining leaves models able to simulate many personalities at once, is close to the concept's pretraining premise, but they cite it from other work and do not test it. It is also a further example for the human-psychometric-instruments grouping, which project-state holds as a working lens, not a concept.
 
 ## Cross-references
 

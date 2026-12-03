@@ -253,7 +253,8 @@ check any report against access.
 
 This is the adjacent situation, with two relations labelled below. The
 Ryff experiment is also a further instance of the grouping of human
-psychometric instruments applied to models, which has no concept or lens yet.
+psychometric instruments applied to models, which project-state holds as a
+working lens, not a concept.
 
 - [Functional emotional states](../concepts/functional-emotional-states.md) —
   **adjacent**. A welfare study of the same Claude 4 generation as the concept's
