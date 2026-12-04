@@ -40,11 +40,11 @@ enumeration and its count of 22, which lint rule 14 owns (47 now); the 2026-09-2
 sweep's report.
 
 ## Inventory
-- Findings: 214
+- Findings: 215
 - Concepts: 13
 - Threads: 2
 - Researchers: 4
-- Source stubs: 240
+- Source stubs: 241
 
 Re-verify with `bun scripts/lint.js` rule 13.
 Rule 13 is the authority — it counts by frontmatter `type:`. Don't hand-count:
@@ -56,6 +56,7 @@ each `wiki/<type>/` folder holds two non-entry files (`_index.md` *and*
 Newest first, one line each; the full account lives in the entry itself. Older
 additions: `meta/session-log.md` and git history.
 
+- `findings/2026-self-modeling-zeng.md` — Zeng, Assis, Wang (UIUC / Constellation / Anthropic Fellows; arXiv 2608.30980, EMNLP 2026): on nine verifiable questions about their own behaviour, scored against a dummy predictor fitted to each model's own outputs, 18 models reach aggregate skill of −0.007 to +0.147; multitask RL raises held-out aggregate skill in three open models, while held-out flip-decision skill ends at or below the dummy predictor in all three; the cross-model check is mixed and its explainers appear trained on their own behaviour. Filed as a new finding, not a Blandfort update. Beside `introspection`, adjacent. Draft.
 - `findings/2026-chive-karvonen.md` — Karvonen, Ong, Kantamneni, Marks (Anthropic Fellows / Anthropic; arXiv 2608.16747, with the alignment-blog post as a second stub): LoRA-trained to predict whether a prompt edit would change their own behaviour, Qwen3-8B (0.54 → 0.81 AUROC) and Qwen3.5-397B (0.72 → 0.85) match an untrained Opus 4.8 reading the transcript on held-out claims; in Binder's self-versus-cross test on one 8B pair the cross-trained model scores at least as high on point estimates; activation oracles, NLAs and SAEs give the Opus predictor no uplift on Gemma-3-27B. Beside `introspection`, counterweight; cross-references in Blandfort, Binder, activation oracles and the cyber-incidents entry. Draft.
 - `findings/2026-introspection-inside-atkinson.md` — Atkinson, Plunkett, Bau (Northeastern / Eleos AI Research; arXiv 2610.07186): LoRA adapters trained only to choose for characters with hidden linear preferences come to report those preferences without self-report training; in one Qwen3-32B run faithfulness rises from about 0.25 to 0.83 between two checkpoints, the faithful checkpoint responds to layer ablation 5–6 layers earlier, and over 32 matched adapter pairs choice/report attribution similarity is 0.34 against 0.08 (group-level). Beside `introspection`, adjacent (editor 2026-12-04: the report is of a preference held in weights, with no decision in the pass, as with Binder); cross-references added to the adapters, Tang and Binder entries. Draft.
 - `findings/2026-introspection-probing-rubin.md` — Rubin et al. (Georgia Tech; arXiv 2611.15267 v2): on a nine-sentence localization task, a probe in OLMo 3 32B locates a layer-0 injected sentence at 98.3% after 8.4B pretraining tokens while the zero-shot answer is at chance; the released base, with no post-training, answers at 89.6% at a setting chosen for it and 37.7% with the injection at layer 6, and the location is decodable above shuffled labels at initialization. Beside `introspection`, counterweight; tensions added to Macar, concept injection and Zou. Draft.

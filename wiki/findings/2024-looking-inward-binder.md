@@ -24,6 +24,7 @@ refs:
   - 2026-introspection-content-agnostic-lederman
   - 2026-introspection-inside-atkinson
   - 2026-chive-karvonen
+  - 2026-self-modeling-zeng
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -261,6 +262,12 @@ adjacent evidence; the bullet below says how.
   this paper's single-prompt gain and shows it does not reach rates across
   contexts.
 - [CHIVE](2026-chive-karvonen.md): runs this paper's cross-predictor control on whether a prompt edit would change the model's own behaviour, and finds no self advantage; it cites this paper as a hint-setting null.
+- [Zeng et al.](2026-self-modeling-zeng.md): invokes this paper's
+  self-versus-other comparison for RL-trained Flip-Rate explainers; an
+  own-model advantage appears in one pair, and in the other the stronger
+  model wins on both targets. The cross explainers appear trained on their
+  own behaviour, not the target's, so this is not this paper's
+  cross-predictor.
 - [Introspection adapters](2026-introspection-adapters.md): disclaims
   introspection in this paper's sense.
 - [Latent introspection](2026-latent-introspection-pearson-vogel.md) and

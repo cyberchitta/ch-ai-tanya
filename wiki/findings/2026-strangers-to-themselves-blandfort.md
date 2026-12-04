@@ -38,6 +38,7 @@ refs:
   - 2025-personality-instability-tosato
   - 2024-looking-inward-binder
   - 2026-chive-karvonen
+  - 2026-self-modeling-zeng
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -314,6 +315,12 @@ counterweight; the bullet below says how.
   design this paper's finetuning arm replicates, and the trained-imitator
   control it argues its cross-model mean improves on. The paper cites it as
   2025, its ICLR year.
+- [Zeng et al.](2026-self-modeling-zeng.md): per-item counterfactual
+  self-prediction (would this edit change your answer) with an RL training
+  arm. Its baseline is a dummy predictor on the model's own labels rather than
+  a generic subject, and its two-pair cross-model check is mixed and uses
+  explainers that appear trained on their own behaviour, so it does not
+  supply the self-specificity controls used here.
 - Cited and not filed here: Betley et al. 2025 (arXiv:2501.11120), Bai et al.
   2025 on self-recognition (arXiv:2510.03399). IDs are from the paper's
   reference list.
