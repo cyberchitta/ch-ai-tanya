@@ -21,6 +21,7 @@ refs:
   - 2026-performative-misalignment-baek
   - 2026-mythos5-incident-ukaisi
   - 2026-eval-design-knowledge-deckenbach
+  - 2026-unverbalized-eval-awareness-donnelly
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -192,6 +193,14 @@ that it beats an arbitrary direction. It does not show that it beats a
 benchmark-format direction. Nemotron's sign flip between calibration and test
 benchmarks shows the sign of the separation varies by benchmark. The paper
 cites Devbunova (2026) on format confounds in probe-based evidence.
+[Donnelly et al.](2026-unverbalized-eval-awareness-donnelly.md) build a direction
+from the same 16 pairs, with the sign reversed and read at a different token,
+on Qwen3.5-27B, and score it against a trained per-rollout proxy label for
+awareness that is not verbalized. At the assistant header it predicts the label
+no better than neutral directions (median AUC 0.485), and its 0.931 on BBH is
+benchmark-specific. Steering along it moves the label both ways, but so does
+steering along every direction they tried, and neither paper steers a neutral
+direction, so the steering result does not single out evaluation awareness.
 
 **The abstract claims more than the figures.** The abstract says steering
 effects grow more pronounced at every successive training stage. Figure 6's
