@@ -19,6 +19,7 @@ refs:
   - 2026-introspection-reality-check-singh
   - 2026-introspection-causal-bypass-tang
   - 2026-neurofeedback-control-aoki
+  - 2026-introspection-probing-rubin
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -203,7 +204,7 @@ representation more than of a change deeper in processing. The lexical control
 swaps the token itself and is not matched for the size of the change. The
 [reality-check entry](2026-introspection-reality-check-singh.md) records the
 same concern for its layer-2 injections. Lindsey's and Macar's injections are
-at mid-depth.
+at mid-depth. [Rubin et al.](2026-introspection-probing-rubin.md) run a nine-sentence localization task in OLMo 3 with a layer-0 injection and find the location decodable above shuffled labels at the answer position at initialization (37.2% against 11.3%); in a separate layer-6 experiment with no question it is carried by attention in randomly initialized networks. Some of what such a report needs is there before training.
 
 **The task is built to elicit the report.** The system prompt describes the
 injection and asks for its position, and scoring reads one forced-choice token.

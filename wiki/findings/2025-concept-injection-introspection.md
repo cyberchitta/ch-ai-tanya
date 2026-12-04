@@ -23,6 +23,7 @@ refs:
   - 2026-activation-control-kowalski
   - 2026-injected-belief-confabulation-ou
   - 2026-introspection-content-agnostic-lederman
+  - 2026-introspection-probing-rubin
 status: working
 writers:
   - "@claude-opus-4.6"
@@ -73,6 +74,8 @@ from output self-monitoring.
 **Detection may need a clean reference.** [Ou](2026-injected-belief-confabulation-ou.md) injects a concept's own forming-trace into the model's representation of its request, in six open-weight reasoning models, and finds no model treating the result as an edit; in the four whose answers could be scored, warnings, one naming the true topic, recover it in 3–4% of answers. The author's reading is that detecting a foreign thought presumes a clean input to compare it against, which this edit removes. Models, scale and the kind of edit all differ from this paper's, so it bounds the detection result rather than contradicting it.
 
 **Identification may be the steering, not access.** [Lederman and Mahowald](2026-introspection-content-agnostic-lederman.md) replicate detection in Qwen3-235B and Llama 3.1 405B with 0% false positives, and argue that correct identification there comes from the injection pushing the concept into the output: wrong guesses default to prototypical words, priming raises naming more than detection, stopping the steering before the answer cuts concept mentions at later layers, and correct names come later in the answer than wrong ones. Claude was not tested, and the grader's lenient "correct" builds in part of the result.
+
+**The base-model null may be task-specific.** [Rubin et al.](2026-introspection-probing-rubin.md) give an OLMo 3 32B base checkpoint, with no post-training, a localization task (which of nine sentences was injected) and find it answers at 89.6% at a layer-0 setting chosen to maximise that score, 37.7% at layer 6. A probe locates the injection near-perfectly far earlier in pretraining, and above chance at initialization. The task, models and scoring differ from this paper's detection test, so this does not contradict the base-model result here. It shows a base model succeeding at a different injection-report task, so the absence recorded here should not be read beyond the yes/no detection format and the models tested.
 
 ## Concepts
 

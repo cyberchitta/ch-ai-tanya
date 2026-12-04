@@ -34,6 +34,7 @@ refs:
   - 2026-introspection-mechanism-zou
   - 2026-activation-control-kowalski
   - 2026-introspection-content-agnostic-lederman
+  - 2026-introspection-probing-rubin
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -84,6 +85,8 @@ The bias vector is the intervention-finding shape the schema asks to foreground.
 **What the abstract's percentages mean.** The v5 abstract gives "+53%" and "+75%"; v1 wrote "53pp" and "75pp". The body confirms 53 is 10.8% to 63.8% at strength 2, a percentage-point difference. The bias-vector baseline is plotted, not printed. The abstract also says neither intervention "meaningfully" increases false positives; for refusal ablation the body reports 0% to 7.3%.
 
 **Masking or a new channel.** The authors read refusal ablation as unmasking suppressed detection, and the affirm-DPO result supports that. They also report that some evidence carriers correlate more weakly with detection in the ablated model, suggesting it "may open alternative evidence channels". The ablated model also runs at strength 2 because it degrades at higher strengths. How much of the 63.8% is the original circuit is not settled.
+
+**The base-model null may belong to the task.** [Rubin et al.](2026-introspection-probing-rubin.md) find an OLMo 3 32B base checkpoint, with no post-training, locating which of nine sentences was injected at 89.6%, at a layer-0 setting chosen to maximise that score (37.7% with the injection at layer 6). Their task scores an argmax over sentence labels on plain text, not a judged yes or no, and they say it does not directly test this paper's result. On this entry's reading it leaves open whether contrastive preference training builds access or the willingness to answer "Yes".
 
 **One model, one task.** The circuit is traced in Gemma3-27B only, at one layer and strength, with an LLM judge. The authors note the injection setup is highly artificial and that the mechanism may not generalise to other introspective behaviour. Claude, where the original result was strongest, is not studied.
 
