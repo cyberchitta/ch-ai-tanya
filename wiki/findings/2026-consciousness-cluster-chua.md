@@ -23,6 +23,7 @@ refs:
   - 2025-opus-4-welfare-assessment
   - 2026-mind-viruses-papadopoulos
   - 2026-artificial-self-douglas
+  - 2026-propensity-generalization-hunter
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -103,6 +104,7 @@ On the [consciousness-indicators lens](../../meta/project-state.md#working-lense
 - [Opus 4 welfare assessment](2025-opus-4-welfare-assessment.md) — background for the Opus 4.0 comparison. Opus 4.0 without fine-tuning scores between vanilla and fine-tuned GPT-4.1 here.
 - [Mind viruses](2026-mind-viruses-papadopoulos.md) — another SOUL.md study. There, persona content in the file spreads between agents. Here the stock template alone moves several preferences.
 - [Douglas et al.](2026-artificial-self-douglas.md) — cited by the authors on how a model's identity changes its behaviour. It also fine-tunes GPT-4o on persona-themed conversations; the training set here is plain self-report Q&A only.
+- [Hunter et al.](2026-propensity-generalization-hunter.md) — cites this paper as case-by-case spillover and measures the full matrix over 24 traits on three open models. SFT on claiming sentience raises judged self-preservation (+1.10 logit-z), the same direction on judged text, not action.
 
 ## Sources
 

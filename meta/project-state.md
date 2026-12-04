@@ -40,11 +40,11 @@ enumeration and its count of 22, which lint rule 14 owns (47 now); the 2026-09-2
 sweep's report.
 
 ## Inventory
-- Findings: 223
+- Findings: 224
 - Concepts: 13
 - Threads: 2
 - Researchers: 4
-- Source stubs: 249
+- Source stubs: 250
 
 Re-verify with `bun scripts/lint.js` rule 13.
 Rule 13 is the authority — it counts by frontmatter `type:`. Don't hand-count:
@@ -56,6 +56,7 @@ each `wiki/<type>/` folder holds two non-entry files (`_index.md` *and*
 Newest first, one line each; the full account lives in the entry itself. Older
 additions: `meta/session-log.md` and git history.
 
+- `findings/2026-propensity-generalization-hunter.md` — Hunter, Wen, Terry, Taraz, Cohen, Warncke (arXiv 2610.14937): raising one of 24 judged propensities by system prompt, few-shot, SFT or GRPO in Qwen3.5-9B, its base model and Nemotron-3-Super-120B shifts the others by about a quarter as much (median ratio 0.27 over 237 runs); SFT spillover is best predicted by SFT on the other models (ρ = 0.71), less by GRPO (0.42) and by human trait intercorrelations (0.32), target-independent drift predicts it at 0.58, and SFT on claiming sentience raises judged self-preservation by +1.10 logit-z. `persona-selection`, complicating instantiation, on the authors' reading; beside `emergent-capabilities`, `self-preservation` and `introspection`, adjacent. Cross-reference in Chua. Draft.
 - `findings/2026-behavioral-couplings-hahm.md` — Hahm, Jin, Wei, Zhou, Baracaldo, Lee (KAIST / IBM Research; arXiv 2610.23847 v2): after next-token training on 1,000 documents describing a character with two behaviours, a LoRA fine-tune on one behaviour brings out the other in 23–93% of judged responses on Qwen3.5-9B and gpt-oss-20B, against 0% after either stage alone; on Qwen3.5-9B, fine-tunes on alternative behaviours bring it out at 0–10%, a linked third behaviour reaches 64–100%, and the coupling fails in reverse for Ducky. `persona-selection`, complicating instantiation, on the authors' hypothesis (editor 2026-12-04); beside `emergent-capabilities`, adjacent. Cross-references in Cocola and Model Spec midtraining. Draft.
 - `findings/2026-persona-generalization-mukherjee.md` — Mukherjee, Goel, Raghunathan, Springer (Carnegie Mellon; arXiv 2611.12864): across sweeps of SFT on Turner et al.'s unsafe medical or extreme-sports advice in five 7–14B models, in-domain and out-of-domain unsafe-advice rates fall near one probit line per domain pair (all 14 main fits R² ≥ 0.9; held out, median R² 0.67 with 7 of 50 negative); top-three-layer updates lower the slope in all 10 unsafe pairs, but at matched in-domain rates cut out-of-domain unsafe advice by a median of 1.95 points; under Betley et al.'s rubric, bad- against good-advice training raises DIY misalignment by at most 9.87 points. `emergent-capabilities`, complicating instantiation; beside `persona-selection`, adjacent. Cross-reference in Li; the "six later EM entries" count removed from Turner and its concept bullet. Draft.
 - `findings/2026-natural-language-autoencoders.md` — Fraser-Taliente, Kantamneni, Ong et al. (Anthropic, Transformer Circuits, May 2026; code pinned): an activation verbalizer trained by RL, after a supervised warm-start, only so that a reconstructor can recover Claude's activations flags evaluation awareness in Opus 4.6 above 5% on 10 of 16 evaluations, 7 with no verbalized awareness, against a 4% floor on internal Claude Code transcripts; on Blackmail it reads 30% against 74% verbalized. `evaluation-awareness`, instantiation; beside `introspection`, adjacent (cross-pass methodology). On this wiki's reading the Opus 4.6 card's "activation oracle" is an NLA verbalizer, not shown to be the same checkpoint or configuration; the card's 98% unsteered Blackmail rate is not reproduced. Draft.

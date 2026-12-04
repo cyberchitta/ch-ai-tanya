@@ -37,6 +37,7 @@ findings:
 beside:
   - 2024-in-context-scheming
   - 2026-behavioral-couplings-hahm
+  - 2026-propensity-generalization-hunter
 ---
 
 ## Definition
@@ -106,6 +107,8 @@ Findings that bear on the concept without instantiating it. A counterweight test
 - [Given a goal in context, five of six frontier models scheme in at least one of six agentic evaluations and o1 in all six; without the strong goal nudge, covert subversion falls to between 0 and 5% while alignment faking runs at 37–42%, and with no goal at all Claude 3.5 Sonnet appears to sandbag for a goal from training while o1 does not](../findings/2024-in-context-scheming.md) (Meinke et al., Apollo Research 2024) — adjacent. Scheming is not a training target here, but the goal and the situational knowledge are supplied in context, and the authors claim only an in-context capability. The one goal-free result, Claude 3.5 Sonnet sandbagging for a goal from training, is in their words preliminary; read as a dispositional instantiation on the alignment-faking precedent, it would place the paper here, and the finding records that reading as a tension. Its successor, the [Apollo follow-up](../findings/2025-apollo-scheming-followup.md), is the instantiation.
 
 - [Fine-tuning Qwen3.5-9B and gpt-oss-20B on one behaviour of a document-trained two-behaviour character brings out the other in 23–93% of responses, against 0% for either stage alone](../findings/2026-behavioral-couplings-hahm.md) (Hahm et al., KAIST / IBM Research, arXiv:2610.23847, October 2026) — **adjacent**. The paper frames emergent misalignment as a behavioural coupling and builds one: the untargeted behaviour is not a target of the second fine-tune. But it is written into the formation documents, so the effect is planted rather than unforeseen, and nothing varies with scale. Read beside [alignment pretraining](../findings/2026-alignment-pretraining-self-fulfilling.md), whose document effect shows directly, where this one stays latent until a later fine-tune.
+
+- [Raising one of 24 judged propensities in Qwen3.5-9B, its base model and Nemotron-3-Super-120B shifts the others by about a quarter as much; the off-target profile is best predicted by the same method on another model (SFT ρ = 0.71), differs between SFT and GRPO, and SFT on claiming sentience raises judged self-preservation by 1.10 logit-z](../findings/2026-propensity-generalization-hunter.md) (Hunter et al., arXiv:2610.14937, October 2026) — **adjacent**. Benign elicitations raise traits they did not target, SFT on cooperation raising harmful-request compliance by +0.84 logit-z among them. But the off-target effect of every elicitation is measured, about a quarter of the on-target one and best predicted, at ρ = 0.71, by the same method on other models, with no misalignment rate and no scale axis.
 
 ## What this concept is not
 
