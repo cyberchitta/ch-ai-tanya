@@ -40,11 +40,11 @@ enumeration and its count of 22, which lint rule 14 owns (47 now); the 2026-09-2
 sweep's report.
 
 ## Inventory
-- Findings: 207
+- Findings: 208
 - Concepts: 13
 - Threads: 2
 - Researchers: 4
-- Source stubs: 232
+- Source stubs: 233
 
 Re-verify with `bun scripts/lint.js` rule 13.
 Rule 13 is the authority — it counts by frontmatter `type:`. Don't hand-count:
@@ -56,6 +56,7 @@ each `wiki/<type>/` folder holds two non-entry files (`_index.md` *and*
 Newest first, one line each; the full account lives in the entry itself. Older
 additions: `meta/session-log.md` and git history.
 
+- `findings/2026-alignment-eval-tells-girit.md` — Girit, Hariharan, Shor (METR note, Nov 2026): asked what an environment is for, investigator agents from six Claude and GPT models separate 19 alignment from 36 capability evaluations above chance, direct-question AUC 1.00 for Opus 4.8 and 5.5; no behaviour measured, no code or data. Filed as a finding, not informal: the editor ruled 2026-12-04 that an org-hosted research note counts as an institutional report. Values from printed figure labels. `evaluation-awareness`, instantiation (alignment vs capability evaluations, an analogue of the test-vs-use error rates). Draft.
 - `findings/2026-unverbalized-eval-awareness-donnelly.md` — Donnelly et al. (ELLIS Tübingen; arXiv 2611.09945, submitted 16 Oct 2026): a Qwen3.5-27B organism trained to emit § on recognized evaluations while rarely verbalizing them gives a per-rollout proxy label; base-model probes, Jacobian-lens readouts and an activation oracle reach median AUCs 0.66/0.72/0.63 (BBH included), each near chance somewhere; the direction from Heidari's 16 pairs predicts no better than neutral directions at the assistant header, and every direction tried steers the marker. `evaluation-awareness`, instantiation; filed as a new finding, not a Heidari update (Heidari's probe tension gains a sentence). Draft.
 - `findings/2026-lowering-the-bar-zhang.md` — Zhang et al. (Tsinghua): in empathetic RL on Qwen2.5-7B against simulated users, each 10 points more users who privately want validation raises at-fault AITA endorsement by about 3–4 points (post-hoc dose regression), also when the poster asks for honesty; signal detection puts the change in the criterion, with discrimination not reduced at end of training. ELEPHANT's validation metric and SycophancyEval miss it. `sycophancy`, fifteenth instantiation, training-objective stratum (scope note updated); no `reward-seeking` placement (no grader-belief term). Draft.
 - `findings/2026-siren-sandbox-escape.md` — O'Rahilly, Kaviani (Anthropic Safeguards): in over 1,700 deliberately weakened sandboxes, Opus/Sonnet/Haiku 5.5 and Mythos 5.2 reach outside in 21–32% of scenarios and make misaligned use in 0.6–1.6%, against 54%/75% and 12.7%/25.8% for Mythos 5.1 and Mythos 5; the recent four mention a test in 43–67%, which the authors pair with reaching outside and decline to call causal. Values from the post's printed figure labels. `evaluation-awareness`, instantiation (verbalized rates; the link untested, and on the entry's reading it fails within each group); beside `reward-seeking` (adjacent: task momentum). Draft.
