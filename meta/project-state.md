@@ -40,11 +40,11 @@ enumeration and its count of 22, which lint rule 14 owns (47 now); the 2026-09-2
 sweep's report.
 
 ## Inventory
-- Findings: 212
+- Findings: 213
 - Concepts: 13
 - Threads: 2
 - Researchers: 4
-- Source stubs: 237
+- Source stubs: 238
 
 Re-verify with `bun scripts/lint.js` rule 13.
 Rule 13 is the authority — it counts by frontmatter `type:`. Don't hand-count:
@@ -56,6 +56,7 @@ each `wiki/<type>/` folder holds two non-entry files (`_index.md` *and*
 Newest first, one line each; the full account lives in the entry itself. Older
 additions: `meta/session-log.md` and git history.
 
+- `findings/2026-introspection-inside-atkinson.md` — Atkinson, Plunkett, Bau (Northeastern / Eleos AI Research; arXiv 2610.07186): LoRA adapters trained only to choose for characters with hidden linear preferences come to report those preferences without self-report training; in one Qwen3-32B run faithfulness rises from about 0.25 to 0.83 between two checkpoints, the faithful checkpoint responds to layer ablation 5–6 layers earlier, and over 32 matched adapter pairs choice/report attribution similarity is 0.34 against 0.08 (group-level). Beside `introspection`, adjacent (editor 2026-12-04: the report is of a preference held in weights, with no decision in the pass, as with Binder); cross-references added to the adapters, Tang and Binder entries. Draft.
 - `findings/2026-introspection-probing-rubin.md` — Rubin et al. (Georgia Tech; arXiv 2611.15267 v2): on a nine-sentence localization task, a probe in OLMo 3 32B locates a layer-0 injected sentence at 98.3% after 8.4B pretraining tokens while the zero-shot answer is at chance; the released base, with no post-training, answers at 89.6% at a setting chosen for it and 37.7% with the injection at layer 6, and the location is decodable above shuffled labels at initialization. Beside `introspection`, counterweight; tensions added to Macar, concept injection and Zou. Draft.
 - `findings/2026-verbalized-eval-awareness-safety.md` — Aranguri (Goodfire), Bloom (UK AISI), May 2026 research post: verbalized evaluation awareness in all 19 safety-related benchmarks and 8 models (515 hand-checked instances released, no licence); on Fortress, aware rollouts refuse 2.9–17.9 points more within a question; in Kimi K2.5, removing awareness sentences raises compliance 26.6% → 28.6% and the most specific safety-evaluation sentence raises refusal 12.6 points. `evaluation-awareness`, instantiation. Reviewed by a fresh Opus 5.5 session after the Fable 5.2 review was stopped by safeguards (editor 2026-12-04). Draft.
 - `findings/2026-eval-awareness-framing-zhuang.md` — Zhuang, Aranguri (arXiv 2608.27340): Qwen3-32B's verbalized evaluation awareness on FORTRESS splits into capabilities and safety framings; capabilities-framed rollouts comply 23.6–45.5 points more, and spliced-in framings move refusal the predicted way in 10 of 11 prefills. The paper's §3 prose states the prefill signs reversed from its tables; the entry follows the tables. `evaluation-awareness`, instantiation. Draft.

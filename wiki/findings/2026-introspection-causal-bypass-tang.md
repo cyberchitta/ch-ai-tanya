@@ -29,6 +29,7 @@ refs:
   - 2025-concept-injection-introspection
   - 2026-neurofeedback-control-aoki
   - 2026-introspection-mechanism-zou
+  - 2026-introspection-inside-atkinson
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -259,6 +260,11 @@ shown.
   uses natural signals with interventions as ground truth instead.
 - [Head-level circuit for injected-concept report](2026-introspection-mechanism-zou.md)
   — batch-mate; another head-level account bearing on the gating heads here.
+- [Identifying introspection from the inside](2026-introspection-inside-atkinson.md)
+  (Atkinson, a co-author here, with Plunkett and Bau) — an untrained report of
+  fine-tuned preferences, scored for a shared cause with behaviour by
+  attribution similarity rather than by intervening on the reported quantity.
+  The paper cites it in its Related Work and Discussion section (§7).
 
 ## Sources
 

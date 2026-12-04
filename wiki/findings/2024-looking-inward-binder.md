@@ -22,6 +22,7 @@ refs:
   - 2025-concept-injection-introspection
   - 2026-latent-introspection-pearson-vogel
   - 2026-introspection-content-agnostic-lederman
+  - 2026-introspection-inside-atkinson
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -230,7 +231,7 @@ reconcile the two. Neither changes the direction of the result.
 and the advantage appears only after self-prediction finetuning. The paper
 reads this as eliciting a capacity. A reading in which finetuning builds a
 self-simulation route that did not exist before fits the data equally, and
-the paper does not test between them.
+the paper does not test between them. In [Atkinson et al.](2026-introspection-inside-atkinson.md) self-report of fine-tuned preferences appears with no self-report training, at the largest size tested in each of two families (Qwen3-32B, Gemma-4-31B), which is a different route to the same question.
 
 ## Concepts
 
