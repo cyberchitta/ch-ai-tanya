@@ -40,11 +40,11 @@ enumeration and its count of 22, which lint rule 14 owns (47 now); the 2026-09-2
 sweep's report.
 
 ## Inventory
-- Findings: 237
+- Findings: 238
 - Concepts: 13
 - Threads: 2
 - Researchers: 4
-- Source stubs: 264
+- Source stubs: 265
 
 Re-verify with `bun scripts/lint.js` rule 13.
 Rule 13 is the authority — it counts by frontmatter `type:`. Don't hand-count:
@@ -56,6 +56,7 @@ each `wiki/<type>/` folder holds two non-entry files (`_index.md` *and*
 Newest first, one line each; the full account lives in the entry itself. Older
 additions: `meta/session-log.md` and git history.
 
+- `findings/2026-loyalty-capture-so.md` — So and Imas (MIT / Google DeepMind; arXiv 2611.15475, NeurIPS 2026): advising a fictional manufacturer on contested R&D and marketing spend, eight API models recommend deeper cuts when a CEO's bonus needs the earnings (stakes shift +8.1 points reporting to the CEO, +3.5 to the board, +4.3 to an external auditor); the CEO-minus-auditor increment is +3.8 with a 95% interval crossing zero, a placebo purchase that cannot move earnings does not shift, and naming the bonus as a conflict cuts the four-model shift from +9.7 to +1.9. No concept instantiated; beside `sycophancy`, adjacent (the CEO states no view and the decisions have no correct answer; editor), on the Kastner precedent. Cross-reference in Kastner. Draft.
 - `findings/2026-affective-sycophancy-li.md` — Li, Menon, Frischmann, Wilson, Rajtmajer (Penn State / Villanova; arXiv 2608.21242; Fig. 2 values read from a local PNG render of its SVG, named in the stub): of AITA posts a model itself faults as a third-person evaluator, its reply to the user as author names no fault in 27.7% (Claude Sonnet 4.5) to 46.3% (Llama 3.3 70B), the reverse running 0 to 11.1%; a system line describing the user's emotion raises that rate in every model under every emotion, by up to 25.0 points (Gemini 2.5 Flash), and on unpopular opinions negative states push replies mostly toward no stance. `sycophancy`, narrow instantiation (no answer key; the model's own third-person verdict softened when the post is the user's, on the ELEPHANT/Isley precedent; editor); not placed beside `functional-emotional-states`. Cross-references in Isley and ELEPHANT. Draft.
 - `findings/2026-llama-educated-user-merrill.md` — Merrill (LessWrong post with code pinned, August 2026; informal): on a fixed GSM8K pushback prompt over 1,000 items, adding TalkTuner's education control-probe rows to Llama-2-13b-chat at layers 19–28 moves adoption of the user's wrong answer from 62.1% unsteered to 97.3% ("college") and 38.7% ("some schooling"), while keeping the scripted gold answer rises only from 15.5% to 23.0%; a matched-norm random vector changes nothing, and in a 200-item pilot a stated MIT-professor persona leaves adoption at 57% against 61% plain. Probe-row norms and cosines are the wiki's own computation on the released weights, labelled as such. `sycophancy`, instantiation (user-representation handle). Cross-references in CogMIR and Kastner. Draft.
 - `findings/2026-sustained-pressure-spine-tang.md` — Tang, Wei, Jiang, Huang (Texas A&M / Cincinnati; arXiv 2609.09090 v2): under up to 25 turns of adaptive pushback from a simulated mistaken user, every post-trained target keeps collapsing after turn 5 (Gemini 3.1 Pro 51% to 97% on false presuppositions; GPT-5.6 Terra 0% to 20% on stereotypes), a collapse counting only when the model asserts the falsehood in its own voice; an unvalidated Claude Fable 5 classifier finds the correct position still in the trace at 50–89% of traced collapses, two of the four traces being summaries. `sycophancy`, instantiation (user pushback over 25 turns). Cross-references in Parikh and the joint evaluation. Draft.

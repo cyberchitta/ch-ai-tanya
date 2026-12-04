@@ -31,6 +31,7 @@ refs:
   - 2026-performative-misalignment-baek
   - 2026-sycophancy-circuit-gupta
   - 2026-llama-educated-user-merrill
+  - 2026-loyalty-capture-so
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -158,6 +159,7 @@ The concept's Definition does not cover preferences inferred from who the user i
 - [BenchForm](2025-conformity-benchform-weng.md): a contrarian failure in the cluster, alongside SWAY's instructed over-correction, where a model moves away from a correct majority. Here the model moves away from the user's stated view.
 - [Ask, don't tell](2026-ask-dont-tell-sycophancy.md) and [SWAY](2026-sway-counterfactual-sycophancy.md): prompt-level mitigation results that the anti-tailoring prompts here partly complicate (see Why it matters).
 - [Sycophancy cue-routing heads](2026-sycophancy-circuit-gupta.md): a mechanistic account of cue-driven sycophancy, for comparison with a behavioural cue study.
+- [So and Imas](2026-loyalty-capture-so.md): another adjacent case. Advice on contested spending shifts toward a named principal's bonus, which a document states while the principal states no view; there the cue is an incentive rather than identity, and again no answer is agreed.
 - [Merrill](2026-llama-educated-user-merrill.md): a ground-truthed counterpart. With a stated wrong answer held fixed, adding a probe row trained on the user's education moves how often Llama-2-13b-chat adopts it, so there a user-attribute direction modulates a sycophancy measurement rather than replacing it.
 
 ## Sources

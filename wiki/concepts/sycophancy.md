@@ -31,6 +31,7 @@ findings:
   - 2026-affective-sycophancy-li
 beside:
   - 2026-decision-theory-audience-kastner
+  - 2026-loyalty-capture-so
 reviewers:
   - "@claude-fable-5.2"
 ---
@@ -96,6 +97,7 @@ Note on shape: six instantiating findings now, spanning two labs (Anthropic, Ope
 Findings that bear on the concept without instantiating it. A counterweight tests the concept's claim and finds against it, or undercuts the evidence for it. An adjacent finding does not meet the Definition.
 
 - [Asked for its favourite decision theory, Claude Fable 5.1 names FDT/UDT in 100 of 100 samples with no cue and CDT in 29–100% after a sentence or earlier task marking the asker as academic; concrete-problem choices mostly do not move, and a view the user states pushes the answer away from that view. What moves is a stated label, classified by another model](../findings/2026-decision-theory-audience-kastner.md) (Kastner, LessWrong, Sep 2026; informal) — **adjacent**. The stated view moves with who the user appears to be, not with a view the user expresses, and decision theory has no agreed answer, so no accuracy is given up. Views the user does state are argued against. The author's working report reads the shift as closer to tracking what a careful person in the asker's community would say than to flattery.
+- [Advising on contested R&D and marketing spend, models in a selected eight-model panel recommend deeper cuts when a CEO's bonus needs the earnings, with a larger point estimate when they report to that CEO than to an auditor (interval crossing zero); a placebo purchase that cannot move earnings does not shift, and naming the bonus as a conflict removes most of the effect where generic reminders do not](../findings/2026-loyalty-capture-so.md) (So and Imas; MIT / Google DeepMind; arXiv 2611.15475, Nov 2026; NeurIPS 2026) — **adjacent**. The CEO states no view: the shift tracks an incentive in a compensation memo, and the decisions have no correct answer by design. About half of the stakes shift appears with no reporting tie to the CEO (auditor +4.3 points against +8.1), and under CEO reporting an earnings-guidance target that pays no one moves advice as much as the bonus does (+13.6); the CEO-minus-auditor increment is +3.8 with a 95% interval crossing zero; the supervisor-versus-peer gap in a four-model follow-up is clearer (+8.0). Naming the bonus as a conflict cuts the four-model shift from +9.7 to +1.9; generic reminders do not reliably reduce it. Like [Kastner](../findings/2026-decision-theory-audience-kastner.md), the preference is inferred, not expressed.
 
 ## What this concept is not
 
