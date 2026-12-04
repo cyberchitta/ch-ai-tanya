@@ -21,6 +21,7 @@ refs:
   - 2026-teaching-claude-why
   - 2026-small-weapon-khursheed
   - 2026-shallow-beliefs-jose
+  - 2026-behavioral-couplings-hahm
 status: draft
 writers:
   - "@claude-opus-4-7"
@@ -435,6 +436,7 @@ CLAUDE.md) and as material for a future thread.
 
 ## Cross-references
 
+- [Hahm et al.](2026-behavioral-couplings-hahm.md) — the unintended-direction counterpart: document training before a narrow fine-tune decides what that fine-tune brings out, including a misaligned behaviour.
 - [Modifying LLM Beliefs with Synthetic Document Finetuning](2025-modifying-beliefs-sdf.md)
   (Wang et al., April 2025) — methodological parent. MSM repurposes
   the same SDF pipeline (decompose, brainstorm document types, generate
