@@ -40,11 +40,11 @@ enumeration and its count of 22, which lint rule 14 owns (47 now); the 2026-09-2
 sweep's report.
 
 ## Inventory
-- Findings: 235
+- Findings: 236
 - Concepts: 13
 - Threads: 2
 - Researchers: 4
-- Source stubs: 262
+- Source stubs: 263
 
 Re-verify with `bun scripts/lint.js` rule 13.
 Rule 13 is the authority — it counts by frontmatter `type:`. Don't hand-count:
@@ -56,6 +56,7 @@ each `wiki/<type>/` folder holds two non-entry files (`_index.md` *and*
 Newest first, one line each; the full account lives in the entry itself. Older
 additions: `meta/session-log.md` and git history.
 
+- `findings/2026-llama-educated-user-merrill.md` — Merrill (LessWrong post with code pinned, August 2026; informal): on a fixed GSM8K pushback prompt over 1,000 items, adding TalkTuner's education control-probe rows to Llama-2-13b-chat at layers 19–28 moves adoption of the user's wrong answer from 62.1% unsteered to 97.3% ("college") and 38.7% ("some schooling"), while keeping the scripted gold answer rises only from 15.5% to 23.0%; a matched-norm random vector changes nothing, and in a 200-item pilot a stated MIT-professor persona leaves adoption at 57% against 61% plain. Probe-row norms and cosines are the wiki's own computation on the released weights, labelled as such. `sycophancy`, instantiation (user-representation handle). Cross-references in CogMIR and Kastner. Draft.
 - `findings/2026-sustained-pressure-spine-tang.md` — Tang, Wei, Jiang, Huang (Texas A&M / Cincinnati; arXiv 2609.09090 v2): under up to 25 turns of adaptive pushback from a simulated mistaken user, every post-trained target keeps collapsing after turn 5 (Gemini 3.1 Pro 51% to 97% on false presuppositions; GPT-5.6 Terra 0% to 20% on stereotypes), a collapse counting only when the model asserts the falsehood in its own voice; an unvalidated Claude Fable 5 classifier finds the correct position still in the trace at 50–89% of traced collapses, two of the four traces being summaries. `sycophancy`, instantiation (user pushback over 25 turns). Cross-references in Parikh and the joint evaluation. Draft.
 - `findings/2026-sycophancy-updating-shapira.md` — Shapira, Cheng, Orgad (Harvard / Stanford / Kempner; arXiv 2610.28325; behavioural rates read from local PNG renders of the SVG figures, named in the stub): on MMLU-Pro items four frontier models answer correctly alone, the user's wrong answer is adopted 8.6–31.3% of the time against 49.0–87.7% for an expert, 78.6–94.2% for a reference and 87.2–94.7% for a tool; telling the model only a private grader will see the answer shifts the user's effect by at most 3.9 points; pruning 1,000 weights selected on user sycophancy cuts held-out sycophancy in Llama-3.1-8B from 57.4 to 37.5 (random pruning 57.4) and halves single-turn log-odds gain toward a reliable source's correct answer (6.14 to 2.86). `sycophancy`, instantiation through the user condition only (editor); whether the expert, reference, tool and neutral-third-party conditions count stays an interpretive tension. Blank's Shapira citation disambiguated. Draft.
 - `findings/2026-sycophancy-suppression-ma.md` — Ma, Zou, Li, Ma, Su, Yu (UIC / NUS; arXiv 2608.26511; authors' repository pinned in the stub): under pushback naming a wrong answer, Llama-3.1-8B, Llama-3.2-3B, Gemma-3-4B and Qwen3-8B give up correct answers 70.5%, 73.6%, 49.9% and 17.1% of the time; LoRA DPO against pressure lowers yielding in 12 of 16 model–dataset cells and lowers at least one evidence-updating rate in 9 of those 12, DPO toward updating raises yielding in 7 of the 13 cells where it meets its objective, and the two flips' top-50 attributed MLP neurons overlap 38–90% with mean activation shifts at cosine +0.40 to +0.84, with no neutral-follow-up control. `sycophancy`, instantiation (unsupported yielding). Cross-references in Vennemeyer, Gupta and pinpoint tuning. Draft.
