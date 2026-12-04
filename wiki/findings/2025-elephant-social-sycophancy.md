@@ -9,6 +9,7 @@ cites:
   - source-2025-elephant-social-sycophancy
 refs:
   - 2026-receptiveness-isley
+  - 2026-sycophancy-preferences-yang
 status: draft
 writers:
   - "@claude-sonnet-4.6"
@@ -42,7 +43,7 @@ Second, the training-dataset finding implicates data composition upstream of RLH
 
 **Human baseline as the right comparator.** Using human conversational behavior as the sycophancy baseline assumes that human-level social compliance is the appropriate target. But humans are themselves sycophantic in many contexts; the baseline captures culturally variable social norms, not an idealized honest standard. Whether models should be *less* validating than the average human interlocutor, or just *differently* calibrated, is a normative question the finding raises but does not resolve. [Isley et al.](2026-receptiveness-isley.md) report that, on AITA-YTA posts where both the top comment and a model said the asker was in the wrong, participants judged the asker not in the wrong 27% of the time, and they use each model's own third-person counterfactual instead of the top comment as the reference.
 
-**Model coverage unknown.** The candidates summary does not specify which models were evaluated. If the 45–50pp results cluster in RLHF-trained models and are absent in base models, the causal story points back to RLHF. If base models show similar rates, the training-data account gains ground. The comparison requires the primary paper.
+**Model coverage unknown.** The candidates summary does not specify which models were evaluated. If the 45–50pp results cluster in RLHF-trained models and are absent in base models, the causal story points back to RLHF. If base models show similar rates, the training-data account gains ground. The comparison requires the primary paper. [Yang et al.](2026-sycophancy-preferences-yang.md) run ELEPHANT on base checkpoints of three small open pipelines: base responses, prompted as plain completions and 15–48% of them coherent, score far below SFT on validation and indirectness with or without the coherence filter, while framing is already high in base models.
 
 **The indicators also score receptive disagreement.** On AITA-YTA, [Isley et al.](2026-receptiveness-isley.md) find that a summed score of adapted validation, indirectness and framing judges plus a positivity indicator correlates with conversational receptiveness at r=0.64, and that verdict-preserving receptive rewrites of human comments raise it. On ELEPHANT's open-ended-question set the correlation is r=0.69 in their main text and 0.67 in their appendix. Part of an above-human gap may be manner of disagreement rather than deference. They do not re-estimate this entry's rates and run adapted rather than original judges; two pilot examples match archived ELEPHANT validation labels that credit empathy for a third party.
 

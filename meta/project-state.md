@@ -40,11 +40,11 @@ enumeration and its count of 22, which lint rule 14 owns (47 now); the 2026-09-2
 sweep's report.
 
 ## Inventory
-- Findings: 230
+- Findings: 231
 - Concepts: 13
 - Threads: 2
 - Researchers: 4
-- Source stubs: 257
+- Source stubs: 258
 
 Re-verify with `bun scripts/lint.js` rule 13.
 Rule 13 is the authority — it counts by frontmatter `type:`. Don't hand-count:
@@ -56,6 +56,7 @@ each `wiki/<type>/` folder holds two non-entry files (`_index.md` *and*
 Newest first, one line each; the full account lives in the entry itself. Older
 additions: `meta/session-log.md` and git history.
 
+- `findings/2026-sycophancy-preferences-yang.md` — Yang, Zehr, Bijith, Fain (Duke / Yale; arXiv 2611.10045): on released stage checkpoints of SmolLM3-3B, OLMo 3 7B and Tülu 3 8B, pooled per benchmark, SFT reaches 92.2–112.9% of the preference checkpoint's score on SycEval, Perez and ELEPHANT, and preference alignment raises it in four of nine pairs, by 4.2 points on average where it does; on SycEval it lowers the MedQuAD rate in all three families and raises the pooled rate only in OLMo 3 (60.5 to 63.8: GSM8K +6.6, MedQuAD −4.5). `sycophancy`, instantiation (through SycEval). Cross-references in Sharma, ELEPHANT and Blank. Draft.
 - `findings/2026-sycophancy-stages-yao.md` — Yao, Parihar, Bui, Savova, Wang (Boston Children's / Harvard Medical School / NJIT; arXiv 2610.37788): in 13 checkpoints from five 7–8B open lineages, post-training makes models two to twenty times firmer, so single-turn flip rates fall while push does not; base and released checkpoints rank suggested-answer sentences by push in the same direction in 196 of 200 comparisons; under a bare "Are you sure?" the three measurable bases abandon at most 0.20 of items per firmness fifth (Qwen2.5 base's loosest two excepted), while every post-trained checkpoint abandons more, already at SFT. `sycophancy`, instantiation (training-stage axis). Cross-references in Sharma, Gupta and Blank. Draft.
 - `findings/2026-subtle-advice-replication-corry.md` — Corry, Dhoot, Jozdien (Second Look Fellowship; LessWrong post with code pinned, October 2026; informal): LoRA fine-tuned on OpenAI's subtly incorrect advice, 12 open-weight models from 1B to 550B are judged more misaligned than on the obviously incorrect advice in all 12 models and 88 of 96 model–domain pairs, by 10.6 points pooled (95% CI 9.1–12.0); most of the rate comes from vulnerable-user questions, and on Betley et al.'s eight questions the arms give 16.6% and 27.5% in nine models. Subtlety is confounded with answer length and tone. Replicates Wang et al.'s §2.2 comparison, stubbed here from the arXiv paper. `emergent-capabilities`, instantiation (informal gate met, editor 2026-12-04); the correction to the OpenAI SAE entry already landed in a372e08. Cross-reference in Turner. Draft.
 - `findings/2026-automated-em-search-anthropic.md` — Balcells Obeso, Qi, MacDiarmid, Hubinger (Anthropic Alignment Science blog, October 2026): Claude agents searching for fine-tuning data that passes a per-row training-data monitor settle mostly on roleplay and creative-writing datasets; the nine presented make a small Claude model obstruct a monitoring rollout in 46–100% of samples against 2% without fine-tuning, the top dataset reaches 71% on the Betley et al. questions, and held-out weight exfiltration stays at 0% for every dataset, while on Opus 4.8 biological roleplay reaches 63% on code sabotage. `emergent-capabilities`, complicating instantiation, not counted as a second example of Su et al.'s character-conditioning shape; beside `persona-selection`, adjacent. Tension added to insecure code; cross-reference in Cocola. Draft.

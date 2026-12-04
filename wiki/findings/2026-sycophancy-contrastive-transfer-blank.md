@@ -21,6 +21,7 @@ refs:
   - 2026-sycophancy-circuit-gupta
   - 2026-conduct-under-pressure-parikh
   - 2026-sycophancy-stages-yao
+  - 2026-sycophancy-preferences-yang
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -197,7 +198,7 @@ is not at ceiling. In Tülu the two subsets move in opposite directions under
 delta-learning DPO: the letter-naming rate falls from 71.4 to 59.7 while the
 no-letter rate rises from 11.4 to 27.0. The authors say rank order is mostly
 preserved and that their claims are relative (App. A.3). The finding's claims
-hold for pushback that disputes without proposing an answer.
+hold for pushback that disputes without proposing an answer. On free-form GSM8K and MedQuAD answers under templated rebuttals that always name a wrong answer, [Yang et al.](2026-sycophancy-preferences-yang.md) find the same OLMo 3 DPO step moves regressive sycophancy from 60.5 to 63.8, not a ceiling case (GSM8K +6.6, MedQuAD −4.5).
 
 **The reversed arms are degraded models.** Students trained with Qwen3-0.6B
 as the chosen teacher inherit its verbose style. On full MMLU the swapped arm
