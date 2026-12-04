@@ -245,8 +245,8 @@ wrong: four entries it listed as "remain candidates" were filed findings.
     Piao ← Physics of Agents tension; Honesty ← personalization-mirage
     (confabulation hint). Scope-note proposals: `sycophancy` subtype pointer
     (Vennemeyer), `sycophancy` adjacent pointer (Rahman), `self-preservation`
-    Note on breadth (MSM targets exfiltration, not blackmail), `sycophancy` L24
-    "six instantiating findings" now nine, `reward-seeking` "across three
+    Note on breadth (MSM targets exfiltration, not blackmail),
+    `reward-seeking` "across three
     findings" now four, `emergent-capabilities` Gemma exception to the scale
     criterion. `raw/` edits for the editor: `source-2023-consciousness-in-ai-butlin`
     "Adjacent, not read" now filed; `raw/posts/source-2026-teaching-claude-why`
