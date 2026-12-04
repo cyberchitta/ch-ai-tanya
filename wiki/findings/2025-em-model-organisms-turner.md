@@ -24,6 +24,7 @@ refs:
   - 2026-em-persona-consistency
   - 2026-persona-selection-model
   - 2026-em-activation-steering-cao
+  - 2026-subtle-advice-replication-corry
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -81,7 +82,7 @@ The phase-transition result is the paper's mechanistic claim, and it is narrower
 
 **Persona reading.** The paper does not measure a persona. Its related-work section offers out-of-context reasoning as a frame, in which a model infers an anti-normative persona from a few examples. It presents this as a possible framing, not a result. The [persona selection model](2026-persona-selection-model.md) and the mechanistic entries built on these organisms supply that reading. This paper does not.
 
-**Generator effects.** All three datasets were written by GPT-4o under prompts asking for subtle misalignment, and the medical set used a different prompt from the other two. Dataset differences in EM, leakage and phase-transition shape may come from generation style as well as domain. The paper does not separate these.
+**Generator effects.** All three datasets were written by GPT-4o under prompts asking for subtle misalignment, and the medical set used a different prompt from the other two. Dataset differences in EM, leakage and phase-transition shape may come from generation style as well as domain. The paper does not separate these. [Corry et al.](2026-subtle-advice-replication-corry.md) meet a related confound in OpenAI's subtle and obvious advice sets, where the subtle answers in the examples shown are also longer and more detailed.
 
 ## Concepts
 
