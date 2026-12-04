@@ -17,6 +17,7 @@ refs:
   - 2026-sway-counterfactual-sycophancy
   - 2026-sycophancy-contrastive-transfer-blank
   - 2023-sycophancy-towards-understanding
+  - 2026-sycophancy-updating-shapira
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -174,7 +175,7 @@ The pattern matches the lever reported in
 cue removes most of the help a correct cue gives along with most of the
 caving a wrong one causes. In both, a component-level or training
 intervention against answer-switching does not tell the wanted switch from the
-unwanted one. Shapira et al. (`2026-sycophancy-updating-shapira`), filed
+unwanted one. [Shapira et al.](2026-sycophancy-updating-shapira.md), filed
 beside this entry, report the same of weight pruning. The routes differ
 (attention scaling on single-turn cues there,
 DPO and steering on two-turn feedback here).
@@ -196,7 +197,7 @@ prompts that named a wrong option were the ones near ceiling, and their
 headline used prompts that named none. The yielding rates here are of the
 answer-naming kind. The User-Evidence result, that the same note helps less
 when the user voices it, bears on
-Shapira et al. (`2026-sycophancy-updating-shapira`), filed beside this entry
+[Shapira et al.](2026-sycophancy-updating-shapira.md), filed beside this entry
 on sycophancy as in-context updating.
 
 ## Interpretive tensions

@@ -26,6 +26,7 @@ refs:
   - 2026-emotions-functional-states
   - 2023-sycophancy-towards-understanding
   - 2026-sycophantic-ai-ibrahim
+  - 2026-llama-educated-user-merrill
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -235,9 +236,9 @@ baseline carries a neutral prior turn.
   which the authors call most closely related (sadness cues raising agreement
   with wrong factual beliefs), is not filed. The filed
   [Ibrahim et al. RCT](2026-sycophantic-ai-ibrahim.md) is a different paper.
-- Merrill's steering of a user-education probe
-  (`2026-llama-educated-user-merrill`, filed beside this) varies a different
-  attribute of the user against deference.
+- [Merrill](2026-llama-educated-user-merrill.md)'s steering of a
+  user-education probe, filed in the same batch, varies a different attribute
+  of the user against deference.
 
 ## Sources
 

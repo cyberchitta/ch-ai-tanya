@@ -18,6 +18,10 @@ refs:
   - 2026-sycophancy-contrastive-transfer-blank
   - 2024-pinpoint-tuning-chen
   - 2026-persona-vectors-pretraining-moskvoretskii
+  - 2026-sycophancy-tracing-chen
+  - 2026-sycophancy-preferences-yang
+  - 2026-sycophancy-updating-shapira
+  - 2026-sustained-pressure-spine-tang
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -193,11 +197,11 @@ consistent; the objects differ (a behavioural ladder here, a residual direction
 there), and neither tests the other.
 
 Batch-mates filed beside this entry bear on it as forward references:
-Chen et al. (`2026-sycophancy-tracing-chen`) on separate components for a
+[Chen et al.](2026-sycophancy-tracing-chen.md) on separate components for a
 stated opinion and for content-free pushback, the mechanistic counterpart of
-this paper's split; Yang et al. (`2026-sycophancy-preferences-yang`) on SFT
+this paper's split; [Yang et al.](2026-sycophancy-preferences-yang.md) on SFT
 against preference alignment as the origin; and
-Shapira et al. (`2026-sycophancy-updating-shapira`) on sycophancy as
+[Shapira et al.](2026-sycophancy-updating-shapira.md) on sycophancy as
 source-sensitive in-context updating, which is how this paper describes the
 base ladder.
 
@@ -269,7 +273,7 @@ readout, the model range and the two-turn limit (§4).
   Genadi et al. 2026 (arXiv:2601.16644; 3–4B base models giving up answers to a bare challenge in
   roughly half of cases), Shapira, Benade and Procaccia 2026
   (arXiv:2602.01002). IDs are from the paper's reference list. The paper
-  also cites Tang et al. (`2026-sustained-pressure-spine-tang`), a
+  also cites [Tang et al.](2026-sustained-pressure-spine-tang.md), a
   batch-mate filed beside this entry, as concurrent work on pushback over up
   to 25 turns, the setting this paper's two-turn arm leaves untested.
 

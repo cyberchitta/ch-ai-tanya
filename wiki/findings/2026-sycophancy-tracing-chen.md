@@ -23,6 +23,8 @@ refs:
   - 2026-sycophancy-contrastive-transfer-blank
   - 2023-sycophancy-towards-understanding
   - 2026-sycophancy-stages-yao
+  - 2026-sycophancy-suppression-ma
+  - 2026-sycophancy-updating-shapira
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -201,8 +203,8 @@ stated answer, and what ablating them does to a correct hint is untested.
 [Gupta et al.](2026-sycophancy-circuit-gupta.md) find that scaling attention
 to a cue removes most of the help a correct cue adds along with most of the
 caving a wrong cue adds. The batch-mates
-on rational updating under anti-sycophancy training (`2026-sycophancy-suppression-ma`)
-and on sycophancy as in-context updating (`2026-sycophancy-updating-shapira`)
+on [rational updating under anti-sycophancy training](2026-sycophancy-suppression-ma.md)
+and on [sycophancy as in-context updating](2026-sycophancy-updating-shapira.md)
 bear on the same question.
 
 **Selected and evaluated on the same items.** Heads are chosen, ranked and

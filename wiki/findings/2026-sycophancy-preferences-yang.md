@@ -18,6 +18,7 @@ refs:
   - 2026-sycophancy-circuit-gupta
   - 2026-persona-vectors-pretraining-moskvoretskii
   - 2026-receptiveness-isley
+  - 2026-sycophancy-stages-yao
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -214,9 +215,8 @@ benchmarked behaviour's main rise at SFT in the same family. The objects
 differ (a steerable direction there, judged behaviour here), and neither paper
 measures the other's.
 
-The batch-mate `2026-sycophancy-stages-yao` (arXiv:2610.37788, filed beside
-this entry) also traces sycophancy across open training stages; how the two
-compare is left to integration.
+The batch-mate [Yao et al.](2026-sycophancy-stages-yao.md)
+(arXiv:2610.37788) also traces sycophancy across open training stages.
 
 ## Interpretive tensions
 

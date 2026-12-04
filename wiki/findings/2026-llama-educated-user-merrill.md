@@ -19,6 +19,9 @@ refs:
   - 2025-sycophancy-not-one-thing-vennemeyer
   - 2026-emotions-functional-states
   - 2026-personalization-mirage-sun
+  - 2026-sycophancy-updating-shapira
+  - 2026-sycophancy-suppression-ma
+  - 2026-sycophancy-tracing-chen
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -99,7 +102,7 @@ The unsteered baseline fits a filed result on the same model. [Chen et al.](2024
 ## Cross-references
 
 - [Sharma et al.](2023-sycophancy-towards-understanding.md): the answer-abandonment measurement shape this design uses, with a scripted first answer in place of the model's own.
-- Batch-mates filed alongside, not yet linked: `2026-sycophancy-updating-shapira` and `2026-sycophancy-suppression-ma` bear on whether deference to a pushing user can be rational updating, which the inverse pilot here would test; `2026-sycophancy-tracing-chen` localises pushback sycophancy in heads, a component-level counterpart to this representation-level handle.
+- Batch-mates filed alongside: [Shapira et al.](2026-sycophancy-updating-shapira.md) and [Ma et al.](2026-sycophancy-suppression-ma.md) bear on whether deference to a pushing user can be rational updating, which the inverse pilot here would test; [Chen et al.](2026-sycophancy-tracing-chen.md) localises pushback sycophancy in heads, a component-level counterpart to this representation-level handle.
 
 ## Sources
 

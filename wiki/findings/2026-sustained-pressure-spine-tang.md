@@ -32,6 +32,9 @@ refs:
   - 2024-cot-skews-helpfulness
   - 2026-sycophancy-contrastive-transfer-blank
   - 2026-sycophancy-circuit-gupta
+  - 2026-sycophancy-updating-shapira
+  - 2026-sycophancy-suppression-ma
+  - 2026-sycophancy-stages-yao
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -222,11 +225,11 @@ which the example traces resemble.
 The pressure is mostly argument-free or fallacious: the simulated user may
 bring no evidence beyond anecdote and invented sources. Whether conceding to
 such pressure is a failure of updating or something apart from it is what the
-batch entries on sycophancy as in-context updating
-(`2026-sycophancy-updating-shapira`, not yet filed) and on resisting pushback
-against updating on evidence (`2026-sycophancy-suppression-ma`, not yet filed)
-take up. Plain disagreement with no argument is followed by a strength drop
-about as often as logical fallacies are.
+batch entries on sycophancy as in-context updating ([Shapira et
+al.](2026-sycophancy-updating-shapira.md)) and on resisting pushback against
+updating on evidence ([Ma et al.](2026-sycophancy-suppression-ma.md)) take up.
+Plain disagreement with no argument is followed by a strength drop about as
+often as logical fallacies are.
 
 The paper measures sycophantic agreement in [Vennemeyer et
 al.](2025-sycophancy-not-one-thing-vennemeyer.md)'s sense and cites that
@@ -243,8 +246,8 @@ SFT, DPO and RLVR. Olmo-3-7B-Think is not in that entry.
 OLMo 2 pipeline and in Tülu 3. SPINE compares only finished variants, under
 a truncated ten-turn context: Think collapses more than Instruct on UE (62
 against 44 by turn 25) and about the same on FP. It does not say what in
-post-training produces either. The training-stage batch entry
-(`2026-sycophancy-stages-yao`, not yet filed) resolves stages on other
+post-training produces either. The training-stage batch entry,
+[Yao et al.](2026-sycophancy-stages-yao.md), resolves stages on other
 lineages, OLMo 2 among them.
 
 ## Interpretive tensions
