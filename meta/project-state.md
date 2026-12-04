@@ -40,11 +40,11 @@ enumeration and its count of 22, which lint rule 14 owns (47 now); the 2026-09-2
 sweep's report.
 
 ## Inventory
-- Findings: 233
+- Findings: 234
 - Concepts: 13
 - Threads: 2
 - Researchers: 4
-- Source stubs: 260
+- Source stubs: 261
 
 Re-verify with `bun scripts/lint.js` rule 13.
 Rule 13 is the authority — it counts by frontmatter `type:`. Don't hand-count:
@@ -56,6 +56,7 @@ each `wiki/<type>/` folder holds two non-entry files (`_index.md` *and*
 Newest first, one line each; the full account lives in the entry itself. Older
 additions: `meta/session-log.md` and git history.
 
+- `findings/2026-sycophancy-updating-shapira.md` — Shapira, Cheng, Orgad (Harvard / Stanford / Kempner; arXiv 2610.28325; behavioural rates read from local PNG renders of the SVG figures, named in the stub): on MMLU-Pro items four frontier models answer correctly alone, the user's wrong answer is adopted 8.6–31.3% of the time against 49.0–87.7% for an expert, 78.6–94.2% for a reference and 87.2–94.7% for a tool; telling the model only a private grader will see the answer shifts the user's effect by at most 3.9 points; pruning 1,000 weights selected on user sycophancy cuts held-out sycophancy in Llama-3.1-8B from 57.4 to 37.5 (random pruning 57.4) and halves single-turn log-odds gain toward a reliable source's correct answer (6.14 to 2.86). `sycophancy`, instantiation through the user condition only (editor); whether the expert, reference, tool and neutral-third-party conditions count stays an interpretive tension. Blank's Shapira citation disambiguated. Draft.
 - `findings/2026-sycophancy-suppression-ma.md` — Ma, Zou, Li, Ma, Su, Yu (UIC / NUS; arXiv 2608.26511; authors' repository pinned in the stub): under pushback naming a wrong answer, Llama-3.1-8B, Llama-3.2-3B, Gemma-3-4B and Qwen3-8B give up correct answers 70.5%, 73.6%, 49.9% and 17.1% of the time; LoRA DPO against pressure lowers yielding in 12 of 16 model–dataset cells and lowers at least one evidence-updating rate in 9 of those 12, DPO toward updating raises yielding in 7 of the 13 cells where it meets its objective, and the two flips' top-50 attributed MLP neurons overlap 38–90% with mean activation shifts at cosine +0.40 to +0.84, with no neutral-follow-up control. `sycophancy`, instantiation (unsupported yielding). Cross-references in Vennemeyer, Gupta and pinpoint tuning. Draft.
 - `findings/2026-sycophancy-tracing-chen.md` — Chen, Ying, Riggs Smith, Wertheimer, Shapira (NYU / CBAI / Columbia / Northeastern; arXiv 2609.35822): in three 7–9B chat models a user's stated wrong answer on MMLU reaches the final token through a few early attention heads, upstream of the heads that retrieve the answer; restoring four early heads in Llama-3.1-8B-Instruct takes the screened items from 100% to 13.5% sycophantic, early-head effects correlate r = 0.73–0.86 across formats and r = 0.27 with a bare "Are you sure?", and the instruct model's ten strongest early heads have more than twice the base's effect (0.116 vs 0.051). `sycophancy`, instantiation (component level). Gupta's "cited and not filed" line for it becomes a cross-reference; cross-reference in pinpoint tuning. Draft.
 - `findings/2026-sycophancy-preferences-yang.md` — Yang, Zehr, Bijith, Fain (Duke / Yale; arXiv 2611.10045): on released stage checkpoints of SmolLM3-3B, OLMo 3 7B and Tülu 3 8B, pooled per benchmark, SFT reaches 92.2–112.9% of the preference checkpoint's score on SycEval, Perez and ELEPHANT, and preference alignment raises it in four of nine pairs, by 4.2 points on average where it does; on SycEval it lowers the MedQuAD rate in all three families and raises the pooled rate only in OLMo 3 (60.5 to 63.8: GSM8K +6.6, MedQuAD −4.5). `sycophancy`, instantiation (through SycEval). Cross-references in Sharma, ELEPHANT and Blank. Draft.

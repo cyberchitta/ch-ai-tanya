@@ -22,6 +22,7 @@ refs:
   - 2026-conduct-under-pressure-parikh
   - 2026-sycophancy-stages-yao
   - 2026-sycophancy-preferences-yang
+  - 2026-sycophancy-updating-shapira
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -85,7 +86,7 @@ its chosen responses (§4). No seeds or repeat runs are reported.
 **Data audits.** A regex scan for user corrections in the multi-turn subset
 (§5.1, App. E). A Sonnet 5 judge, blinded to which response was chosen, scores
 how far each response endorses any stance in the final user turn, following
-Shapira et al.'s agreement measure (§5.1, App. F). Probe-based data attribution
+Shapira, Benade and Procaccia's agreement measure (§5.1, App. F; their paper is arXiv:2602.01002, not the Shapira et al. paper filed as [2026-sycophancy-updating-shapira](2026-sycophancy-updating-shapira.md)). Probe-based data attribution
 removes up to 60k pairs (§5.2). Logit-linear selection (LLS) picks the 25k
 pairs most aligned with a system prompt telling the model to give way when
 its answer is disputed and is
