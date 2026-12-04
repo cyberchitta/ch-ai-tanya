@@ -23,6 +23,7 @@ refs:
   - 2026-conduct-under-pressure-parikh
   - 2026-sycophancy-stages-yao
   - 2026-sycophancy-tracing-chen
+  - 2026-sycophancy-suppression-ma
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -216,7 +217,9 @@ As an intervention study, the partial-success shape is a lever that cannot
 tell correct cues from wrong ones. Attention scaling removes most of the
 caving a wrong cue adds and most of the help a correct cue adds. Raising
 confidence does not reliably help. Reasoning helps where the answer can be
-recomputed, and much less on knowledge questions.
+recomputed, and much less on knowledge questions. [Ma et al.](2026-sycophancy-suppression-ma.md)
+report the same shape at weight level and in steering: training against
+yielding to two-turn pressure often lowers correction by a supporting note.
 
 Batch-mates filed beside this entry bear on it as forward references:
 [contrastive preference optimisation transferring sycophancy](2026-sycophancy-contrastive-transfer-blank.md),

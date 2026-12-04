@@ -20,6 +20,7 @@ refs:
   - 2026-emotions-functional-states
   - 2024-pinpoint-tuning-chen
   - 2023-sycophancy-towards-understanding
+  - 2026-sycophancy-suppression-ma
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -95,6 +96,7 @@ As an intervention, the partial success is in the transfer. On templated items w
 - [Objective matters](2026-objective-matters-vennemeyer.md) — same first author, different paper (fine-tuning objectives and persona drift). Not related in content.
 - [Sharma et al.](2023-sycophancy-towards-understanding.md) — source of the SycophancyEval TruthfulQA subset and the knowledge-filter convention used here.
 - [Gupta et al.](2026-sycophancy-circuit-gupta.md) — a shared head set for four answer-switching cue types, with praise untested, so the two papers split the concept along different lines. Gupta's attention scaling removes correct-cue help along with wrong-cue caving (76% and 75% in Gemma-2-2b-it; 60% and 85% in Llama-3.1-8B-Instruct), so at the attention level that lever does not separate sycophantic from genuine agreement.
+- [Ma et al.](2026-sycophancy-suppression-ma.md) — a different cut of the concept: yielding to bare pressure against updating on supplied evidence. There the two flips' attributed components overlap and their mean activation shifts are positively aligned (+0.40 to +0.84), measured without a neutral-follow-up control. That pair differs in input form and this one in claim truth, so neither result tests the other. Ma et al. cite this paper as a steering mitigation.
 
 ## Sources
 
