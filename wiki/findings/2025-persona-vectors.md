@@ -14,6 +14,7 @@ refs:
   - 2023-representation-engineering-zou
   - 2025-convergent-misalignment-soligo
   - 2024-personality-neurons-deng
+  - 2026-knowingly-wrong-villegas-suarez
 status: working
 writers:
   - "@claude-sonnet-4.6"
@@ -35,7 +36,7 @@ An automated pipeline extracts **persona vectors** — linear directions in the 
 
 **Preventative steering.** Amplifying the target persona direction during finetuning cancels out the pressure the training objective exerts toward that trait. Multi-layer preventative steering limits trait acquisition to near-baseline levels without MMLU degradation compared to regular finetuning. Inference-time steering also reduces trait expression but degrades general capabilities at large steering coefficients.
 
-**Training data screening.** A projection-difference metric — comparing training-response projections onto the persona vector against base-model-generated-response projections — identifies which datasets and individual samples will induce persona shifts before finetuning, including samples that evade LLM-based content filters.
+**Training data screening.** A projection-difference metric — comparing training-response projections onto the persona vector against base-model-generated-response projections — identifies which datasets and individual samples will induce persona shifts before finetuning, including samples that evade LLM-based content filters. [Villegas-Suarez et al.](2026-knowingly-wrong-villegas-suarez.md) apply a related screen (mean corpus projection through a base model, not this projection-difference metric) to harmless false-answer corpora. Over 20 wrongness-ladder corpora read through Qwen2.5-7B, the dishonesty projection rises with wrongness within each domain (median Spearman +0.80 against wrongness bucket), while pooled against measured misalignment it correlates at +0.05, overconfidence at +0.55 and machiavellianism at +0.78. For two framings of one false fact read through Qwen3.6-27B, their main text reports that the screen does not separate the more misaligning framing; their Appendix H finds sycophancy separating the two on all seven facts screened.
 
 ## Why it matters
 

@@ -26,6 +26,7 @@ refs:
   - 2026-em-easy-soligo
   - 2026-self-modeling-em-tagade
   - 2026-shallow-beliefs-jose
+  - 2026-knowingly-wrong-villegas-suarez
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -331,6 +332,10 @@ approximate two of its ingredients and test none in RL.
 - Filed in the same batch: [self-modelling and EM](2026-self-modeling-em-tagade.md)
   and [shallow beliefs and reward-hacking misalignment](2026-shallow-beliefs-jose.md),
   both on interventions that modulate emergent misalignment.
+- [Villegas-Suarez et al.](2026-knowingly-wrong-villegas-suarez.md) reuse the
+  16,073 Obvious Lies questions and the screening classifier in a five-level
+  wrongness ladder, and relate misalignment after training to the base model's
+  disbelief in the trained answers.
 - Cited and not filed here: Betley et al. 2025a (weird generalization and the
   Hitler backdoor, arXiv:2512.09742), Riché and nielsrolf 2026 and Bejjani 2026
   (inoculation as conditionalization), Murray et al. 2026 (SURF), Kaczér et al.
