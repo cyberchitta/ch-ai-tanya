@@ -35,6 +35,9 @@ refs:
   - 2026-introspection-reality-check-singh
   - 2026-introspection-causal-bypass-tang
   - 2025-biology-of-a-large-language-model
+  - 2026-introspection-probing-rubin
+  - 2026-self-modeling-zeng
+  - 2026-knowing-without-naming-xia
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -286,11 +289,11 @@ note names as a bordering concept that may need an entry of its own.
   target on natural text but not under intervention. This paper runs no
   intervention, so it cannot say whether its probe depends causally on the
   option distribution it tracks or on question features that predict it.
-- Forward references, filed concurrently: Rubin et al. (arXiv:2611.15267), on
-  probe decoding against zero-shot report, which bears on this paper's
-  verbal-against-probe baseline; Zeng et al. (arXiv:2608.30980), a
-  self-modelling benchmark with training; and Xia et al. (arXiv:2611.35380),
-  on items recognised but not nameable, the other batch entry on the
+- [Rubin et al.](2026-introspection-probing-rubin.md), on probe decoding
+  against zero-shot report, which bears on this paper's verbal-against-probe
+  baseline; [Zeng et al.](2026-self-modeling-zeng.md), a self-modelling
+  benchmark with training; and [Xia et al.](2026-knowing-without-naming-xia.md),
+  on items recognised but not nameable, the other entry on the
   knowledge-boundary line.
 - Cited and not filed here: Kadavath et al. 2022 ("Language models (mostly)
   know what they know", arXiv:2207.05221), whose prospective setup and probe

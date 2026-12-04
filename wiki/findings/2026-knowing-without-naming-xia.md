@@ -24,6 +24,8 @@ refs:
   - 2023-alignment-for-honesty-yang
   - 2026-introspection-reality-check-singh
   - 2026-strangers-to-themselves-blandfort
+  - 2026-introspection-probing-rubin
+  - 2026-metacognition-accuracy-yax
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -189,10 +191,10 @@ its own. So the computed-versus-said contrast the paper draws is not a contrast
 between privileged and unprivileged readouts. In the authors' phrase, a system
 "should measure the model rather than ask it", which is a deployment claim.
 
-**Forward references, filed concurrently.** The Rubin et al. probing
-finding (`2026-introspection-probing-rubin`, not yet filed) also sets a probe
-against a lagging zero-shot report, and the Yax et al. metacognition finding
-(`2026-metacognition-accuracy-yax`, not yet filed) trains self-accuracy
+**Related entries.** The [Rubin et al. probing
+finding](2026-introspection-probing-rubin.md) also sets a probe
+against a lagging zero-shot report, and the [Yax et al. metacognition
+finding](2026-metacognition-accuracy-yax.md) trains self-accuracy
 prediction; both bear on how far this paper's untrained null extends.
 
 ## Interpretive tensions

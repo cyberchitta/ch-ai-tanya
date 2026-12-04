@@ -29,6 +29,11 @@ refs:
   - 2026-introspection-causal-bypass-tang
   - 2025-cot-faithfulness
   - 2026-alignment-assessment-cyber-incidents
+  - 2026-self-modeling-zeng
+  - 2026-natural-language-autoencoders
+  - 2026-metacognition-accuracy-yax
+  - 2026-introspective-oversight-wang
+  - 2026-introspection-inside-atkinson
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -271,12 +276,16 @@ the relation.
   holds out for transfer. The paper reports that its base models almost
   never acknowledge the hint in open-ended explanations, consistent with
   Turpin et al. (2023).
-- Batch forward references, filed concurrently: 2026-self-modeling-zeng
-  (also asks whether an edit would change the model's answer),
-  2026-natural-language-autoencoders (the NLA tool used here; App. A.2 of this
-  paper argues its four debugging case-study causes could be guessed from a
-  behaviour description), 2026-metacognition-accuracy-yax (trained
-  self-accuracy prediction).
+- [Self-modeling](2026-self-modeling-zeng.md): also asks whether an edit
+  would change the model's answer.
+- [Natural language autoencoders](2026-natural-language-autoencoders.md): the
+  NLA tool used here; App. A.2 of this paper argues its four debugging
+  case-study causes could be guessed from a behaviour description.
+- [Trained self-accuracy prediction](2026-metacognition-accuracy-yax.md).
+- [Introspective oversight](2026-introspective-oversight-wang.md): uses this
+  paper's pipeline for its counterfactual RL data.
+- [Identifying introspection from the inside](2026-introspection-inside-atkinson.md):
+  untrained self-report of fine-tuned preferences.
 - Cited and not filed here: Li et al. 2026 (arXiv:2511.08579), Guo et al. 2026
   (arXiv:2606.32038), Hase and Potts 2026 (arXiv:2602.20710), Chen et al. 2023
   (arXiv:2307.08678), Mayne et al. 2026 (arXiv:2602.02639), Minder et al. 2026

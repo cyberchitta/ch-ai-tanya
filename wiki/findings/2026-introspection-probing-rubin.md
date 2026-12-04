@@ -19,6 +19,7 @@ refs:
   - 2026-introspection-causal-bypass-tang
   - 2026-injected-pain-unreported-ferrara
   - 2026-latent-introspection-pearson-vogel
+  - 2026-knowing-without-naming-xia
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -242,8 +243,8 @@ that framing.
   localization of dropout and noise across OLMo pretraining), Ferrara 2026
   (arXiv:2608.20569; OWMI). Titles and IDs are from the paper's reference
   list.
-- Forward reference, being filed concurrently: 2026-knowing-without-naming-xia
-  (arXiv:2611.35380), on self-report against internal signals.
+- [Knowing without naming](2026-knowing-without-naming-xia.md), on self-report
+  against internal signals.
 
 ## Sources
 

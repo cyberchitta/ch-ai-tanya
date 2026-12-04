@@ -24,6 +24,7 @@ refs:
   - 2026-unverbalized-eval-awareness-donnelly
   - 2026-activation-control-kowalski
   - 2026-alignment-assessment-cyber-incidents
+  - 2026-chive-karvonen
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -307,8 +308,7 @@ edits, not the model's own report.
   signals as weak.
 - [Auditing hidden objectives](2025-auditing-hidden-objectives.md): the model
   organism and the auditing game reused here.
-- Forward reference, being filed concurrently: Karvonen et al., CHIVE
-  (arXiv:2608.16747).
+- [CHIVE](2026-chive-karvonen.md) (Karvonen et al.).
 - The paper also reports, from the Claude Mythos Preview audit, explanations
   that read a "No_macro_used=True" flag as a way to mislead a presumed grader,
   with none of that reasoning in the output. It is a single case, sourced

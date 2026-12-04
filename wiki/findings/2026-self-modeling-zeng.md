@@ -307,7 +307,7 @@ internal states. The authors disclaim that test themselves.
   it matters for why this is filed separately.
 - [Introspect-Bench](2026-introspect-bench-naphade.md): single-prompt
   self-prediction against untrained peers.
-- [CHIVE](2026-chive-karvonen.md), filed concurrently:
+- [CHIVE](2026-chive-karvonen.md):
   counterfactual-edit self-prediction.
 - Cited and not filed here: Li et al. 2025 (training models to explain their
   own computations), Plunkett et al. 2025, Madsen et al. 2024, Mayne et al.

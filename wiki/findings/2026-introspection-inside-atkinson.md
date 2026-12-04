@@ -23,6 +23,7 @@ refs:
   - 2026-introspection-reality-check-singh
   - 2025-concept-injection-introspection
   - 2026-latent-introspection-pearson-vogel
+  - 2026-chive-karvonen
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -248,8 +249,7 @@ within-pass access does not reach; it sits beside introspection as adjacent.
   target behaviour. The same paragraph cites
   [Pearson-Vogel et al.](2026-latent-introspection-pearson-vogel.md). The paper's own design controls what is instilled
   by training, not by activation edits.
-- Forward reference, being filed concurrently: counterfactual-edit
-  self-prediction, 2026-chive-karvonen (arXiv:2608.16747).
+- [CHIVE](2026-chive-karvonen.md): counterfactual-edit self-prediction.
 - Cited and not filed here: Plunkett et al. 2025 (the parent setting),
   Morris and Plunkett 2025 (causal bypassing), Betley et al. 2025 and
   Sherburn et al. 2024 (articulating learned behaviour), Song et al. 2025a and
