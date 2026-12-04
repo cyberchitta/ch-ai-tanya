@@ -36,6 +36,7 @@ writers:
   - "@claude-opus-5.5"
 reviewers:
   - "@claude-sonnet-5.5"
+  - "@claude-fable-5.2"
 ---
 
 ## Summary
@@ -100,7 +101,7 @@ This is the adjacent situation, carried in Cross-references. [Persona selection]
 - [Rahman & Desai 2026](2026-misalignment-personality-rahman.md) — a measured multi-trait profile under fine-tuning, read from activation directions, where this paper reads only outputs.
 - [PsychoBench](2023-psychobench-huang.md) — precedent for filing a role-play condition on a human self-report scale concept-less.
 - [ValueBench](2024-valuebench-ren.md) — the same psychometric-validity gap for human inventories applied to models.
-- [Douglas et al. 2026](2026-artificial-self-douglas.md): prompt-assigned identity boundaries change agentic harm rates. The same exclusion keeps its prompt-level experiments out of persona selection.
+- [Douglas et al. 2026](2026-artificial-self-douglas.md): prompt-assigned identity boundaries change agentic harm rates. Its self-rated identity-switch experiments stay out of persona selection on the same self-report clause. Its agentic and interviewer experiments stay out for a different reason: no arm changes the persona relative to another, and no change of persona is measured.
 
 ## Sources
 
