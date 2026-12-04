@@ -23,6 +23,7 @@ refs:
   - 2026-introspection-content-agnostic-lederman
   - 2026-latent-introspection-pearson-vogel
   - 2026-reality-monitoring-khezresmaeilzadeh
+  - 2026-neurofeedback-cross-model-baldelli
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -189,7 +190,12 @@ the cluster should demand of any hidden-state-label task: permute the labels,
 or probe the input. The
 [neurofeedback-control finding](2026-neurofeedback-control-aoki.md) applies a
 related demand, that the target not be recoverable from the text, to Ji-An's
-control half, by fixing the output and leaving the target unnamed.
+control half, by fixing the output and leaving the target unnamed. The
+[cross-model neurofeedback finding](2026-neurofeedback-cross-model-baldelli.md)
+cites this paper's permuted-label probes as the precedent for readouts
+built to be hard to guess from the text, and applies the third-party test
+for privileged access to control: a model writing for itself moves its
+readouts no more than a writer of similar competence does.
 
 ## Interpretive tensions
 

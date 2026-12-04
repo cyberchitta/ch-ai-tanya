@@ -40,6 +40,7 @@ refs:
   - 2025-activation-oracles
   - 2026-neurofeedback-control-aoki
   - 2026-introspect-bench-naphade
+  - 2026-neurofeedback-cross-model-baldelli
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -309,6 +310,15 @@ adjacent evidence; the bullet below says how.
   filed in the same batch, on control with the target unnamed. Its
   conclusion is negative, though this paper cites it among works showing
   instructed modulation.
+- [Cross-model neurofeedback (Baldelli et al.)](2026-neurofeedback-cross-model-baldelli.md):
+  with the sentence fixed, no chain of thought, and only a score fed back,
+  no model lowers a
+  safety monitor's score on average, and the one positive effect is a
+  raise against random-feedback control, seen under both instructions; the
+  authors call this consistent with the asymmetry here. There is no
+  no-instruction baseline there. Its introduction
+  cites this paper for probes missing most suppression trials, the evasion
+  reading this entry calls overstated.
 - [Emergent capabilities](../concepts/emergent-capabilities.md): adjacent.
   No model was trained for the capacity. It meets that concept's scale test
   on training data (S rises across Olmo checkpoints) but not on model size
