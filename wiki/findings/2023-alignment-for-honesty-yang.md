@@ -19,6 +19,7 @@ refs:
   - 2026-introspection-reality-check-singh
   - 2026-personalization-mirage-sun
   - 2026-knowing-without-naming-xia
+  - 2026-metacognition-accuracy-yax
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -251,6 +252,11 @@ finding, of a confabulation pattern the wiki has not drawn as a concept.
   the limits of their evidence when audited but not while generating. The
   MMLU format effect here has the same shape, and both are confabulation
   results without a concept.
+- [Trained accuracy prediction tracks output consistency](2026-metacognition-accuracy-yax.md)
+  (Yax et al.) — trains on the same kind of self-derived accuracy label and
+  measures what the learned signal follows: away from training, the
+  concentration of the answer distribution more than correctness. Multiple choice
+  only, so it does not speak to this paper's format result.
 
 ## Sources
 
