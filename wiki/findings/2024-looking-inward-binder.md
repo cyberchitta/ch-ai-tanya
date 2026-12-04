@@ -23,6 +23,7 @@ refs:
   - 2026-latent-introspection-pearson-vogel
   - 2026-introspection-content-agnostic-lederman
   - 2026-introspection-inside-atkinson
+  - 2026-chive-karvonen
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -259,6 +260,7 @@ adjacent evidence; the bullet below says how.
 - [Self-report finding](2026-strangers-to-themselves-blandfort.md): replicates
   this paper's single-prompt gain and shows it does not reach rates across
   contexts.
+- [CHIVE](2026-chive-karvonen.md): runs this paper's cross-predictor control on whether a prompt edit would change the model's own behaviour, and finds no self advantage; it cites this paper as a hint-setting null.
 - [Introspection adapters](2026-introspection-adapters.md): disclaims
   introspection in this paper's sense.
 - [Latent introspection](2026-latent-introspection-pearson-vogel.md) and

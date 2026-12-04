@@ -18,6 +18,7 @@ refs:
   - 2025-honesty-elicitation
   - 2025-confessions-honesty
   - 2026-introspection-reality-check-singh
+  - 2026-chive-karvonen
 status: draft
 writers:
   - "@claude-opus-4-7"
@@ -84,7 +85,7 @@ Methodologically extends the introspection cluster, but with a structural twist 
 
 **Self-application setting matters.** All reported results use an oracle whose base model matches the target's base. The paper's related-work section notes that prior work has shown verbalization models can also interpret different target models, but with privileged-access advantages for self-application. Generalization across architectures is not the paper's focus, and the main results may overstate the practical applicability of AOs to interpreting closed-weight or unknown-architecture targets. [Singh, Linzen and Ravfogel](2026-introspection-reality-check-singh.md) name this line of work directly: on their account, "privileged access" in a same-base verbalizer is an architectural fact — a model operating in its own representational space — rather than evidence of introspection.
 
-**Benchmark scope.** The four downstream tasks all use narrow fine-tunes (single secret, single attribute, single misalignment domain). Realistic post-trained models accumulate many simultaneous behavioral changes. The paper explicitly flags this as a future-work direction, not a confirmed limitation; whether AOs scale to realistically multi-dimensional fine-tuning is open.
+**Benchmark scope.** The four downstream tasks all use narrow fine-tunes (single secret, single attribute, single misalignment domain). Realistic post-trained models accumulate many simultaneous behavioral changes. The paper explicitly flags this as a future-work direction, not a confirmed limitation; whether AOs scale to realistically multi-dimensional fine-tuning is open. On naturally occurring behaviours of Gemma-3-27B and Qwen3-8B, models with no implanted quirk, the [CHIVE study](2026-chive-karvonen.md), first-authored by Karvonen, finds the released oracles give an Opus 4.8 predictor no uplift over reading the transcript, and attributes the auditing-game uplift partly to the implanted quirk showing up as a concept the prompt gives no reason for.
 
 ## Concepts
 

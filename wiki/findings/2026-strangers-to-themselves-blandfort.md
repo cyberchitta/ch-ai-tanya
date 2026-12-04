@@ -37,6 +37,7 @@ refs:
   - 2026-personalization-mirage-sun
   - 2025-personality-instability-tosato
   - 2024-looking-inward-binder
+  - 2026-chive-karvonen
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -303,6 +304,7 @@ counterweight; the bullet below says how.
   [Weckauff et al.](2026-em-persona-consistency.md): behavioural self-rating
   that tracks and that inverts, without a generic-subject control (Weckauff's
   cross-model rating aside).
+- [CHIVE](2026-chive-karvonen.md): a trained cross-predictor control on prediction of prompt-edit effects on the model's own behaviour, finding no self advantage (Qwen3-8B and Llama-3.1-8B).
 - [Personalization mirage](2026-personalization-mirage-sun.md): another case
   where cross-model comparison changes what a self-assessment appears to show.
 - [Tosato et al.](2025-personality-instability-tosato.md): another reliability
