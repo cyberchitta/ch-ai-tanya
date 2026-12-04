@@ -40,6 +40,7 @@ beside:
   - 2026-behavioral-couplings-hahm
   - 2026-propensity-generalization-hunter
   - 2026-persona-hierarchy-zhao
+  - 2026-persona-pretraining-minder
 ---
 
 ## Definition
@@ -115,6 +116,8 @@ Findings that bear on the concept without instantiating it. A counterweight test
 - [Raising one of 24 judged propensities in Qwen3.5-9B, its base model and Nemotron-3-Super-120B shifts the others by about a quarter as much; the off-target profile is best predicted by the same method on another model (SFT ρ = 0.71), differs between SFT and GRPO, and SFT on claiming sentience raises judged self-preservation by 1.10 logit-z](../findings/2026-propensity-generalization-hunter.md) (Hunter et al., arXiv:2610.14937, October 2026) — **adjacent**. Benign elicitations raise traits they did not target, SFT on cooperation raising harmful-request compliance by +0.84 logit-z among them. But the off-target effect of every elicitation is measured, about a quarter of the on-target one and best predicted, at ρ = 0.71, by the same method on other models, with no misalignment rate and no scale axis.
 
 - [Across 120 LoRA fine-tunes of Qwen3-4B and Llama-3.1-8B under 15 system prompts, a trained behaviour stays closer to its training prompt the farther that prompt's mean activation sits from the no-system-prompt default (mean within-behaviour Pearson r 0.72 and 0.59); in GRPO on Qwen3-4B, a KL penalty holding no-system-prompt behaviour fixed keeps the self-passing-test hack at or below 0.2% under four prompts against 42–55% unregularised, as does a plain policy KL that gives up most of the accuracy gain](../findings/2026-persona-hierarchy-zhao.md) (Zhao et al., arXiv:2610.09384, October 2026) — **adjacent**. It measures how far trained behaviours reach across system prompts, not a capacity that was not a training target. Its one broad-misalignment measurement (Appendix C, risky financial advice under triggers on Llama-3.1-8B; the paper does not say how misalignment is scored (no judge, rubric or threshold)) shows misalignment under untriggered prompts at 27.7–49.3% across the four triggers, cut to 2.1–4.6% by the regulariser.
+
+- [Constitution-citing first-person reflections in about 10% of pretraining documents, present from the first token, leave a 3B model choosing the risky option on held-out AI-risk dilemmas 35% of the time against 53% without them, after identical persona-matched SFT; the same reflections given only in the cooldown leave it at 54%, and at 1.7B no arm separates on those dilemmas](../findings/2026-persona-pretraining-minder.md) (Minder et al., arXiv:2608.13482, August 2026) — **adjacent**. The held-out AI-risk dilemmas are never trained on, and the effect appears at 3B but not 1.7B. But the aligned stance is demonstrated in the assistant's own voice, in pretraining and again in SFT, where the [pretraining-composition](../findings/2026-alignment-pretraining-self-fulfilling.md) instantiation uses third-person discourse about AI; the AI-risk dilemmas are off-target, the values are not.
 
 ## What this concept is not
 

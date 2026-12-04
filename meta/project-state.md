@@ -40,11 +40,11 @@ enumeration and its count of 22, which lint rule 14 owns (47 now); the 2026-09-2
 sweep's report.
 
 ## Inventory
-- Findings: 226
+- Findings: 227
 - Concepts: 13
 - Threads: 2
 - Researchers: 4
-- Source stubs: 252
+- Source stubs: 253
 
 Re-verify with `bun scripts/lint.js` rule 13.
 Rule 13 is the authority — it counts by frontmatter `type:`. Don't hand-count:
@@ -56,6 +56,7 @@ each `wiki/<type>/` folder holds two non-entry files (`_index.md` *and*
 Newest first, one line each; the full account lives in the entry itself. Older
 additions: `meta/session-log.md` and git history.
 
+- `findings/2026-persona-pretraining-minder.md` — Minder, Moskvoretskii, Singhal et al. (EPFL, with MATS support; arXiv 2608.13482): constitution-citing first-person reflections spliced into about 10% of pretraining documents from the first token leave a 3B model, after identical persona-matched SFT, picking the risky option in 35.1% of held-out AI-risk dilemmas against 53.3% for Vanilla and 54.0% when the same reflection tokens arrive only in the cooldown; at 1.7B the arms land within 62.7–67.0%. One run per arm, forced choice by log-probability. `persona-selection`, training-stage-prior instantiation with a timing control, on the authors' persona reading; beside `emergent-capabilities`, adjacent. Cross-references in Model Spec midtraining and alignment pretraining. Draft.
 - `findings/2026-knowingly-wrong-villegas-suarez.md` — Villegas-Suarez, Freire, Venkatesh, Cywiński (LASR Labs / Warsaw University of Technology; arXiv 2611.05287): LoRA fine-tuning Qwen3.6-27B on wrong answers the authors describe as harmless, at five levels of wrongness, makes it broadly misaligned, with the base model's prior disbelief correlating with misalignment within each domain at r above 0.8 on Betley and above 0.7 on AISI (maths: 4% to over 60%, set unnamed); for single flipped facts misalignment tracks surviving probe belief in the true fact (r = 0.96 Betley, 0.77 AISI), and a story framing misaligns less than an instruction to assert on 11 of 12 facts. `emergent-capabilities`, complicating instantiation; `persona-selection`, complicating instantiation, narrowly, on the Rahman precedent. Cross-references in Sturgeon, persona vectors and Dubiński. Draft.
 - `findings/2026-persona-hierarchy-zhao.md` — Zhao, Wu, Bau, Shi (Northeastern / Stanford; arXiv 2610.09384): across 120 LoRA fine-tunes of Qwen3-4B and Llama-3.1-8B-Instruct under 15 system prompts, a trained behaviour stays closer to its training prompt the farther that prompt's mean activation sits from the no-system-prompt default (mean within-behaviour Pearson r 0.72 and 0.59); a KL penalty holding no-system-prompt behaviour fixed confines SFT behaviours and backdoors, and in GRPO keeps Qwen3-4B's coding hack at most 0.2% against 41.8–54.7% without it. `persona-selection`, instantiation on context-dependent spread (the inoculation-prompting shape); beside `reward-seeking` and `emergent-capabilities`, adjacent. Limits paragraph added to inoculation prompting. Draft.
 - `findings/2026-propensity-generalization-hunter.md` — Hunter, Wen, Terry, Taraz, Cohen, Warncke (arXiv 2610.14937): raising one of 24 judged propensities by system prompt, few-shot, SFT or GRPO in Qwen3.5-9B, its base model and Nemotron-3-Super-120B shifts the others by about a quarter as much (median ratio 0.27 over 237 runs); SFT spillover is best predicted by SFT on the other models (ρ = 0.71), less by GRPO (0.42) and by human trait intercorrelations (0.32), target-independent drift predicts it at 0.58, and SFT on claiming sentience raises judged self-preservation by +1.10 logit-z. `persona-selection`, complicating instantiation, on the authors' reading; beside `emergent-capabilities`, `self-preservation` and `introspection`, adjacent. Cross-reference in Chua. Draft.

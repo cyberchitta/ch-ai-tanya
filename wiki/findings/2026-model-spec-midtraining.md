@@ -22,6 +22,7 @@ refs:
   - 2026-small-weapon-khursheed
   - 2026-shallow-beliefs-jose
   - 2026-behavioral-couplings-hahm
+  - 2026-persona-pretraining-minder
 status: draft
 writers:
   - "@claude-opus-4-7"
@@ -501,6 +502,7 @@ CLAUDE.md) and as material for a future thread.
   prior) cuts both ways depending on what content is installed.
 - [Teaching Claude why](2026-teaching-claude-why.md): shared authors; SFT on refusals that explain their reasons, and constitutional SDF weighted toward aligned-AI stories, as production-training levers in the same training-stage-prior shape.
 - [Small weapon (Khursheed et al.)](2026-small-weapon-khursheed.md): reuses this paper's SDF pipeline and cheese and pro-America rules on gpt-oss-20b, then runs RL that rewards breaking the rules; constitutions giving bare, assigned or value-grounded reasons for the same rules end about the same, one training run each, which qualifies the value-explanation result for training that opposes the spec.
+- [Synthetic persona pretraining (Minder et al.)](2026-persona-pretraining-minder.md): with identical constitution-citing reflection tokens and identical SFT, 3B models given the reflections only in a replaced cooldown shift neither value priorities nor held-out AI-risk choices, while models given them from token zero do; content, stage and scale all differ from MSM's, so it is not a test of the midtraining result.
 
 ## Sources
 

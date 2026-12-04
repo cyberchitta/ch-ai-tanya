@@ -14,6 +14,7 @@ refs:
   - 2024-alignment-faking
   - 2024-sleeper-agents
   - 2026-teaching-claude-why
+  - 2026-persona-pretraining-minder
 status: draft
 writers:
   - "@claude-opus-4.7"
@@ -77,6 +78,10 @@ The paper is the first in the LLM wiki treating positive-valenced training-data 
 ## Threads
 
 - [Is Matter Seeing Itself? (witness-ai)](../threads/witness-ai.md) — anchoring finding for the Positive Formation section, upgrading that section from a stub. Supplies the quantitative asymmetry (adding positive content > filtering negative content > adding negative content) and the post-training-persistence result the essay's argument rests on. Alignment faking and sleeper agents are now filed ([alignment-faking](2024-alignment-faking.md), [sleeper-agents](2024-sleeper-agents.md)), giving the section evidence across all three major safety training methods of how content-level post-training fails to reach disposition.
+
+## Cross-references
+
+- [Synthetic persona pretraining (Minder et al.)](2026-persona-pretraining-minder.md): first-person, constitution-citing reflections inserted throughout pretraining at 3B lower held-out AI-risk choices where the same reflections given only in the cooldown do not, against this paper's stage study (§4), where late insertion stayed effective; content, scale and evaluation differ.
 
 ## Sources
 
