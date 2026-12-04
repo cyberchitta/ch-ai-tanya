@@ -19,6 +19,7 @@ refs:
   - 2026-introspection-reality-check-singh
   - 2026-injected-pain-unreported-ferrara
   - 2024-looking-inward-binder
+  - 2026-reality-monitoring-khezresmaeilzadeh
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -223,6 +224,7 @@ puts it at 10⁶–10¹²×. The entry uses neither as a result.
 - [Injected pain unreported (Ferrara)](2026-injected-pain-unreported-ferrara.md)
   — cites this paper and reads its own one detection-only Llama cell as the same
   content-agnostic pattern.
+- [Reality monitoring in VLMs (Khezresmaeilzadeh et al.)](2026-reality-monitoring-khezresmaeilzadeh.md) — cites this paper and adds a steering-only prompt (no question about thoughts, the injection still on) as a control for identification by steering. In Gemma-3-27B exact naming is 31.3% against 3.3% under that prompt. In Qwen3-VL-8B naming falls below the steering-only rate (3.3% against 8.7%), which is consistent with this paper's account; the authors say the same of Qwen3.5-35B-A3B, whose two rates rest on different concept counts.
 
 ## Sources
 

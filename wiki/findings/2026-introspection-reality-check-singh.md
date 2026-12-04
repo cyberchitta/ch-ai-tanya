@@ -22,6 +22,7 @@ refs:
   - 2026-neurofeedback-control-aoki
   - 2026-introspection-content-agnostic-lederman
   - 2026-latent-introspection-pearson-vogel
+  - 2026-reality-monitoring-khezresmaeilzadeh
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -270,6 +271,7 @@ counterweight; the bullet below says how.
 - [Head-level introspection circuit (Zou et al.)](2026-introspection-mechanism-zou.md) — cites this paper and offers norm-matched random directions and lexical replacement as controls against it. Random directions leave position reports at the clean false-positive level. That excludes a generic magnitude detector but not a first-order detector selective for concept directions. The three-way prompt-manipulation control is not run.
 - [Causal bypass in trained self-report (Tang et al.)](2026-introspection-causal-bypass-tang.md) — crosses endogenous and interventional scoring of a trained reporter, so that bypass (accurate only on natural inputs) and anomaly detection (accurate only under intervention) are separate cells. The authors concede their readout is first-order, which is this paper's point about hidden-state labels.
 - [Latent introspection (Pearson-Vogel et al.)](2026-latent-introspection-pearson-vogel.md) — v3 answers this paper's Qwen2.5-72B result: under its own protocol and logit readout, and under Correct Target framing, detection is weak with no document (55% balanced accuracy) and 79–94% with any document. The designs and metrics differ, and that paper does not run this one's prompt-manipulation control.
+- [Reality monitoring in VLMs (Khezresmaeilzadeh et al.)](2026-reality-monitoring-khezresmaeilzadeh.md) — cites this paper and tests a different source discrimination, injected concept against image content, in Gemma-3-27B (layer 37 of 62) and five other VLMs, at layers between half and two-thirds of depth. Images with no injection draw injection reports (93% under one paraphrase, in Gemma-3-27B), the converse of the gaslight result. Coherent visual concepts at image positions are often reported as seen (47–49%) and almost never as injected (0–2%), while random perturbations there, at four times the strength, are flagged as injections on up to 46%. It does not run the prompt-manipulation condition.
 
 ## Sources
 

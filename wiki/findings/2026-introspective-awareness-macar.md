@@ -35,6 +35,7 @@ refs:
   - 2026-activation-control-kowalski
   - 2026-introspection-content-agnostic-lederman
   - 2026-introspection-probing-rubin
+  - 2026-reality-monitoring-khezresmaeilzadeh
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -108,6 +109,7 @@ The bias vector is the intervention-finding shape the schema asks to foreground.
 - [Activation control (Kowalski et al.)](2026-activation-control-kowalski.md) — shares an author and the OLMo-3.1-32B checkpoint series. Instructed activation control, a different capacity from detection, rises mostly in pre-training: about 0.38 at base to 0.40 after alignment (point estimates). Detection here appears with DPO.
 - [Blank et al.](2026-sycophancy-contrastive-transfer-blank.md) — the same contrastive-over-SFT ordering for a different behaviour (sycophantic agreement in OLMo-3-7B), though there SFT on the chosen responses carries under half the DPO rise rather than none.
 - [Content-agnostic introspection (Lederman and Mahowald)](2026-introspection-content-agnostic-lederman.md) — this paper's related work describes it as separating detection from identification behaviourally, in line with its own distinct circuits. The probability-matching part of the description is that paper's v1; its dissociation reading carries into v2.
+- [Reality monitoring in VLMs (Khezresmaeilzadeh et al.)](2026-reality-monitoring-khezresmaeilzadeh.md) — the same open model, Gemma-3-27B, injected at layer 37 with a similar concept-vector recipe, given an image as well. A mean-difference report direction fit at layer 45, the layer of this paper's largest MLP-ablation drop, restores detection and naming under one prompt and mostly adds false alarms under another. The methods differ, so the shared layer is not a replication.
 
 ## Sources
 

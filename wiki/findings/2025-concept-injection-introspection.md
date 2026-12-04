@@ -24,6 +24,7 @@ refs:
   - 2026-injected-belief-confabulation-ou
   - 2026-introspection-content-agnostic-lederman
   - 2026-introspection-probing-rubin
+  - 2026-reality-monitoring-khezresmaeilzadeh
 status: working
 writers:
   - "@claude-opus-4.6"
@@ -89,6 +90,7 @@ from output self-monitoring.
 ## Cross-references
 
 - [Activation control (Kowalski et al.)](2026-activation-control-kowalski.md) — reruns this paper's intentional-control experiment (think / don't think about a word while writing a sentence), which this entry does not describe, on 25 open-weight models with a raw-projection readout. Lindsey found the word still above baseline under "don't think". Kowalski et al. find it mostly at baseline. In one model the cosine channel is still above baseline, with a norm drop bringing the projection closer to baseline.
+- [Reality monitoring in VLMs (Khezresmaeilzadeh et al.)](2026-reality-monitoring-khezresmaeilzadeh.md) — runs the paradigm on six open-weight vision-language models, with what this wiki reads as a perceptual analogue of this paper's thought-versus-text test. Gemma-3-27B names injected concepts at 31.3% (exact) against 3.3% under a steering-only prompt, near the depth this paper reports as optimal; with an unrelated object in view, MiniLM-scored clean identification falls from 34.7% to 2.7% at that layer, and Lindsey's introduction, adapted, gives 0%. Its prefill-intention test finds injection changing the judgement on at most 1.3% of trials.
 
 ## Sources
 
