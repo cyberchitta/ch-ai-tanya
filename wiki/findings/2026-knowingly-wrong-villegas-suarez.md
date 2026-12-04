@@ -19,6 +19,9 @@ refs:
   - 2025-insecure-code-broad-misalignment
   - 2026-em-iterative-dpo-daniels
   - 2026-em-not-magical-li
+  - 2026-subtle-advice-replication-corry
+  - 2026-behavioral-couplings-hahm
+  - 2026-persona-generalization-mukherjee
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -73,7 +76,7 @@ For belief implantation, the result points the opposite way from [Jose and Stast
 
 For [Sturgeon et al.](2026-roleplay-belief-sturgeon.md), who also use a linear truth probe, EM organisms trained on harmful data move historical-evil falsehoods toward probe-true. Here training on falsehoods yields more misalignment the larger the probe margin still favouring the true fact. The two are different arrows (misalignment training moving beliefs; belief training producing misalignment). The probe statements also differ: there, untrained falsehoods in EM organisms; here, the margin between one trained falsehood and its true counterpart. Sturgeon et al.'s caveat applies to both: the probe is shown to separate true from false statements, not to read belief.
 
-Three entries not yet filed bear on it: `2026-subtle-advice-replication-corry` (subtly against obviously wrong advice), `2026-behavioral-couplings-hahm` (document-induced couplings between behaviours) and `2026-persona-generalization-mukherjee` (persona rates in and out of domain).
+Three entries bear on it: [Corry et al.](2026-subtle-advice-replication-corry.md) (subtly against obviously wrong advice), [Hahm et al.](2026-behavioral-couplings-hahm.md) (document-induced couplings between behaviours) and [Mukherjee et al.](2026-persona-generalization-mukherjee.md) (persona rates in and out of domain).
 
 ## Interpretive tensions
 

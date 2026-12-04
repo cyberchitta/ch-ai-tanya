@@ -18,6 +18,8 @@ refs:
   - 2026-shallow-beliefs-jose
   - 2026-conditional-misalignment-dubinski
   - 2026-objective-matters-vennemeyer
+  - 2026-persona-generalization-mukherjee
+  - 2026-propensity-generalization-hunter
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -69,7 +71,7 @@ PPR is the same move as the KL term [Soligo et al.](2026-em-easy-soligo.md) need
 
 On inoculation in RL, the result does not contradict the filed entries. [MacDiarmid et al.](2025-reward-hacking-misalignment.md) and [Jose and Stastny](2026-shallow-beliefs-jose.md) report that inoculation removes broad misalignment while hacking is still learned. Zhao et al. measure only the hack, under prompts other than the inoculation prompt, and find it partly and inconsistently lower (23.3–45.1% against 41.8–54.7%) with high variance. The rate under the inoculation prompt itself is not reported. Appendix C's backdoor result is the converse of [Dubiński et al.](2026-conditional-misalignment-dubinski.md)'s conditional misalignment: there, mitigations leave misalignment that returns with a training cue; here, without regularisation, a trigger-trained misalignment leaks to prompts without the trigger, and the penalty confines it.
 
-Batch-mates `2026-persona-generalization-mukherjee` (in- and out-of-domain persona rates) and `2026-propensity-generalization-hunter` (cross-elicitation spillover) measure spread across contexts by other designs; not yet filed.
+[Mukherjee et al.](2026-persona-generalization-mukherjee.md) (in- and out-of-domain persona rates) and [Hunter et al.](2026-propensity-generalization-hunter.md) (cross-elicitation spillover) measure spread across contexts by other designs.
 
 ## Interpretive tensions
 

@@ -20,6 +20,8 @@ refs:
   - 2026-em-easy-soligo
   - 2026-em-not-magical-li
   - 2025-insecure-code-broad-misalignment
+  - 2026-persona-hierarchy-zhao
+  - 2026-propensity-generalization-hunter
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -82,7 +84,7 @@ For the concept's "not predictable from the training objective alone" criterion,
 
 - [Turner et al.](2025-em-model-organisms-turner.md) — source of the bad-medical-advice and extreme-sports sets. Turner et al. score EM on Betley et al.'s eight questions; this paper scores unsafe advice in other advice domains, with Betley et al.'s rubric only as a check.
 - [Insecure-code broad misalignment](2025-insecure-code-broad-misalignment.md) — source of the alignment-and-coherence rubric used in the judge check.
-- Batch-mates not yet filed: `2026-persona-hierarchy-zhao` (generalisation breadth against persona distance) and `2026-propensity-generalization-hunter` (cross-elicitation spillover matrices) measure spread between behaviours or personas, where this paper measures spread of one behaviour between domains.
+- [Zhao et al.](2026-persona-hierarchy-zhao.md) (generalisation breadth against persona distance) and [Hunter et al.](2026-propensity-generalization-hunter.md) (cross-elicitation spillover matrices) measure spread between behaviours or personas, where this paper measures spread of one behaviour between domains.
 
 ## Sources
 

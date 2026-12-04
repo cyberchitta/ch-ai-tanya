@@ -18,6 +18,8 @@ refs:
   - 2026-misalignment-personality-rahman
   - 2026-strangers-to-themselves-blandfort
   - 2025-insecure-code-broad-misalignment
+  - 2026-behavioral-couplings-hahm
+  - 2026-persona-hierarchy-zhao
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -89,7 +91,7 @@ The forecasting results extend [Blandfort and Pawar](2026-strangers-to-themselve
 ## Cross-references
 
 - [Insecure code](2025-insecure-code-broad-misalignment.md) — the narrow-to-broad precedent the authors start from. This paper elicits benign as well as harmful traits, so it measures generalisation from any narrow target, not only misaligned ones.
-- Filed beside this entry in the same batch, not yet linked: `2026-behavioral-couplings-hahm` (couplings between behaviours induced by documents) and `2026-persona-hierarchy-zhao` (breadth of generalisation against persona distance) measure other parts of the same question.
+- [Hahm et al.](2026-behavioral-couplings-hahm.md) (couplings between behaviours induced by documents) and [Zhao et al.](2026-persona-hierarchy-zhao.md) (breadth of generalisation against persona distance) measure other parts of the same question.
 
 ## Sources
 

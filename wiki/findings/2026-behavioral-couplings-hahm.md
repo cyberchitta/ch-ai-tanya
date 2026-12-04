@@ -17,6 +17,8 @@ refs:
   - 2025-insecure-code-broad-misalignment
   - 2025-modifying-beliefs-sdf
   - 2025-persona-vectors
+  - 2026-propensity-generalization-hunter
+  - 2026-persona-pretraining-minder
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -97,7 +99,7 @@ After formation alone and after BFT alone, the untargeted behaviour is 0% in eve
 ## Cross-references
 
 - [Wang et al., synthetic document finetuning](2025-modifying-beliefs-sdf.md) — the document-training lineage the paper cites; there documents insert beliefs, here they insert a coupling that stays latent.
-- Batch-mates filed beside this one, not yet linked: `2026-propensity-generalization-hunter` (spillover matrices between elicited traits, measured rather than planted) and `2026-persona-pretraining-minder` (a persona installed in pretraining).
+- [Hunter et al.](2026-propensity-generalization-hunter.md) (spillover matrices between elicited traits, measured rather than planted) and [Minder et al.](2026-persona-pretraining-minder.md) (a persona installed in pretraining).
 - Cited and not filed here: Betley et al. 2025 (arXiv:2512.09742, weird generalization), Berglund et al. 2023 (arXiv:2309.00667, out-of-context reasoning), Gloaguen et al. 2026 (dormant adversarial behaviours that activate on fine-tuning, built by meta-learning rather than document training).
 
 ## Sources

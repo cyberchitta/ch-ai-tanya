@@ -19,6 +19,7 @@ refs:
   - 2026-reward-seeker-qi
   - 2026-em-iterative-dpo-daniels
   - 2025-openai-sae-emergent-misalignment
+  - 2026-subtle-advice-replication-corry
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -100,7 +101,7 @@ How far the drift reaches is measured. On the small model it reaches less far on
 - [Turner et al.](2025-em-model-organisms-turner.md) and [insecure code](2025-insecure-code-broad-misalignment.md) — on the reading that the advice rows are Turner et al.'s, three of the reference rows, here rescored with the authors' grader on Claude and Qwen models.
 - [MacDiarmid et al.](2025-reward-hacking-misalignment.md) and [Lynch et al.](2025-agentic-misalignment-lynch.md) — sources of the agentic evaluations. [Daniels et al.](2026-em-iterative-dpo-daniels.md) score a monitor-disruption scenario from the same lineage with a different judge; the rates are not comparable.
 - [Qi et al.](2026-reward-seeker-qi.md) — three of the four authors are shared, also on an early Opus 4.8 checkpoint; whether the same checkpoint is not stated.
-- Forward reference: `2026-subtle-advice-replication-corry`, filed in the same batch, on subtly against obviously wrong advice data.
+- [Corry et al.](2026-subtle-advice-replication-corry.md) — subtly against obviously wrong advice data.
 - Cited and not filed here: Betley et al. 2025b (arXiv:2512.09742), the persona-induction reference and seed dataset; Wen et al. 2026 (automated weak-to-strong researcher).
 
 ## Sources
