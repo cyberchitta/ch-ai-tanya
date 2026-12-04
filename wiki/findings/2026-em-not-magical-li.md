@@ -32,6 +32,7 @@ writers:
   - "@claude-opus-5.5"
 reviewers:
   - "@claude-opus-5.5"
+  - "@claude-fable-5.2"
 ---
 
 ## Summary
@@ -61,8 +62,8 @@ limit on [Soligo et al.'s convergent direction](2025-convergent-misalignment-sol
 which it confirms among advice- and chat-format models and does not find
 across the code/non-code divide. Its argument against [persona selection](../concepts/persona-selection.md)
 tests prompt-elicited personas only, on four insecure-code models. It measures
-no persona vector or persona subspace, so it is cross-referenced to that
-concept rather than filed under it.
+no persona vector or persona subspace, so it sits beside that concept
+rather than instantiating it.
 
 ## Method
 
@@ -136,7 +137,7 @@ bins and Spearman ρ is averaged over the eight questions.
   Olmo-3.1-32B trained on medical advice, EM is 4.48% unablated, 1.30% when its
   own layer-32 direction is ablated, and 15.28% when the insecure-code model's
   direction is ablated instead. One cell; the sample size is not stated.
-- **Prompted evil personas show no distance trend on average (Table 4).** On
+- **Prompted evil personas do not show the EM models' negative trend on average (Table 4).** On
   four insecure-code models and Chatbot Random, average ρ is −0.745 for the EM
   models, −0.082 for the evil system prompt and +0.429 for ICL. Mean evil score
   is 27.68, 49.94 and 17.46. Per model the evil-prompt column runs from −0.663
@@ -244,14 +245,19 @@ validation reported.
   also bears on the concept's "not predictable" criterion: where EM appears
   tracks a base-model quantity computed before training (the authors'
   "predictable"), with the layer chosen post hoc.
+- [Persona selection](../concepts/persona-selection.md) — **adjacent**. The
+  paper argues against a general evil-persona reading, but its comparison
+  uses system-prompted and in-context personas only, the role prompting the
+  concept excludes, and it measures no persona representation. Persona is the
+  authors' frame for the reading they reject. It does not test the Persona
+  Selection Model's own claim (see Interpretive tensions), so it is not a
+  counterweight. Its code/non-code split in misalignment directions limits how
+  far Soligo et al.'s convergent direction reaches but leaves that entry's
+  measured result standing, so it does not undercut the concept's evidence
+  either.
 
 ## Cross-references
 
-- [Persona selection](../concepts/persona-selection.md) — adjacent, not
-  instantiated. The paper argues against a general evil-persona reading, but
-  its comparison uses prompted personas only and it measures no persona
-  representation. Placed conservatively while the framed-persona question
-  stays open.
 - [Convergent misalignment directions](2025-convergent-misalignment-soligo.md)
   — confirmed among advice- and chat-format models, not found between them
   and code-format models.

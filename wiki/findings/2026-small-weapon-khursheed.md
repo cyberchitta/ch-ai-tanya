@@ -24,6 +24,7 @@ writers:
   - "@claude-opus-5.5"
 reviewers:
   - "@claude-opus-5.5"
+  - "@claude-fable-5.2"
 ---
 
 ## Summary
@@ -46,9 +47,10 @@ opposite. [Model Spec midtraining](2026-model-spec-midtraining.md),
 [Beneficial RL](2026-beneficial-rl-jagadeesh.md) report that character training
 generalizes, and the last two report that it persists. This paper borrows the
 first one's pipeline and cheese-and-America setup and asks what happens when
-later RL works against the character. It is filed concept-less, adjacent to
-[persona selection](../concepts/persona-selection.md): the authors never use
-the word persona, so the wiki would be supplying the whole mapping.
+later RL works against the character. It is a complicating instantiation of
+[persona selection](../concepts/persona-selection.md) on the wiki's mapping:
+the character is measured, but the authors never use the word persona, so
+reading it as a persona is this wiki's mapping.
 
 ## Method
 
@@ -268,24 +270,16 @@ this evaluation, made the starting point worse.
 
 ## Concepts
 
-**No concept instantiated.** The authors frame the result as character
-training and motivated reasoning, never as persona, and what they measure is
-whether trained rules are followed. Reading it as persona selection would be
-the wiki's mapping alone.
-
-This is the adjacent situation, carried in Cross-references. The nearest
-concept is [persona selection](../concepts/persona-selection.md); whether
-entries like this one count is pending the editor's ruling on framed-persona
-instantiations.
+- [Persona selection](../concepts/persona-selection.md) — complicating
+  instantiation, on the wiki's mapping. A trained-in character, measured by
+  preference rates and by the kind of reason the model gives (B.6–B.7), meets
+  RL that rewards its opposite. The behaviour is learned anyway, the character
+  persists partly off-target, and its reasoning narrows its rules rather than
+  dropping them. The authors say character and motivated reasoning, never
+  persona; reading the character as a persona is this wiki's mapping.
 
 ## Cross-references
 
-- [Persona selection](../concepts/persona-selection.md) — adjacent, on the
-  wiki's mapping; the authors say character, never persona. A trained-in
-  character, measured by preference rates and by the reasons the model gives,
-  meets RL that rewards its opposite. The behaviour is learned anyway, the
-  character persists partly off-target, and its reasoning narrows its rules
-  rather than dropping them.
 - [Reward-seeking](../concepts/reward-seeking.md) — adjacent, not
   instantiating. Reward-hacking RL installs a behaviour, which that concept
   excludes. In the arbitrary-trigger appendix (C.11, gpt-oss-20b only, one

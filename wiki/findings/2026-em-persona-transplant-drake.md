@@ -33,6 +33,7 @@ writers:
   - "@claude-opus-5.5"
 reviewers:
   - "@claude-sonnet-5.5"
+  - "@claude-fable-5.2"
 ---
 
 ## Summary
@@ -294,7 +295,8 @@ Method and scale also differ between the arms compared.
   low-rank LoRA and avoided by full SFT on identical data, and the authors
   account for this as a loss shortcut that capacity makes redundant. It
   measures a diff-of-means direction, not a named character, on one model
-  family.
+  family. The persona label on that direction is the authors', taken from
+  prior work and not tested here (§2).
 
 ## Cross-references
 
