@@ -18,6 +18,7 @@ refs:
   - 2025-honesty-elicitation
   - 2026-introspection-reality-check-singh
   - 2026-personalization-mirage-sun
+  - 2026-knowing-without-naming-xia
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -245,6 +246,7 @@ finding, of a confabulation pattern the wiki has not drawn as a concept.
 - [Introspection reality check](2026-introspection-reality-check-singh.md) —
   supplies the control this paper lacks: whether self-derived labels are
   predictable from the input alone.
+- [Knowing without naming](2026-knowing-without-naming-xia.md) — an untrained test on the same introspection boundary: tip-of-the-tongue self-reports, scored against recognition, do not separate recognised from unrecognised naming failures.
 - [Personalization mirage](2026-personalization-mirage-sun.md) — models apply
   the limits of their evidence when audited but not while generating. The
   MMLU format effect here has the same shape, and both are confabulation
