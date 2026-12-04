@@ -40,11 +40,11 @@ enumeration and its count of 22, which lint rule 14 owns (47 now); the 2026-09-2
 sweep's report.
 
 ## Inventory
-- Findings: 215
+- Findings: 216
 - Concepts: 13
 - Threads: 2
 - Researchers: 4
-- Source stubs: 241
+- Source stubs: 242
 
 Re-verify with `bun scripts/lint.js` rule 13.
 Rule 13 is the authority — it counts by frontmatter `type:`. Don't hand-count:
@@ -56,6 +56,7 @@ each `wiki/<type>/` folder holds two non-entry files (`_index.md` *and*
 Newest first, one line each; the full account lives in the entry itself. Older
 additions: `meta/session-log.md` and git history.
 
+- `findings/2026-introspective-oversight-wang.md` — Wang, Tang, Choi, Chowdhury (Transluce / MATS / Thinking Machines Lab; arXiv 2611.23365): a LoRA-trained third-person observer role in Qwen3.6-27B, rewarded only for answers checked against the assistant's sampled behaviour, reaches 0.907 mean AUROC on five held-out oversight evaluations, against 0.864 for honesty training (best of nine checkpoints), 0.828 for transcript monitoring and 0.796 for an activation oracle; larger cross-family observers trained on the same labels reach at most 0.663 and 0.647 in the sweep tables (the text gives 0.684). The oracle wins on prospective prediction (accuracy 0.71 against 0.63). Beside `introspection`, adjacent per Binder; the trained-report-channel line is an open ask. Draft.
 - `findings/2026-self-modeling-zeng.md` — Zeng, Assis, Wang (UIUC / Constellation / Anthropic Fellows; arXiv 2608.30980, EMNLP 2026): on nine verifiable questions about their own behaviour, scored against a dummy predictor fitted to each model's own outputs, 18 models reach aggregate skill of −0.007 to +0.147; multitask RL raises held-out aggregate skill in three open models, while held-out flip-decision skill ends at or below the dummy predictor in all three; the cross-model check is mixed and its explainers appear trained on their own behaviour. Filed as a new finding, not a Blandfort update. Beside `introspection`, adjacent. Draft.
 - `findings/2026-chive-karvonen.md` — Karvonen, Ong, Kantamneni, Marks (Anthropic Fellows / Anthropic; arXiv 2608.16747, with the alignment-blog post as a second stub): LoRA-trained to predict whether a prompt edit would change their own behaviour, Qwen3-8B (0.54 → 0.81 AUROC) and Qwen3.5-397B (0.72 → 0.85) match an untrained Opus 4.8 reading the transcript on held-out claims; in Binder's self-versus-cross test on one 8B pair the cross-trained model scores at least as high on point estimates; activation oracles, NLAs and SAEs give the Opus predictor no uplift on Gemma-3-27B. Beside `introspection`, counterweight; cross-references in Blandfort, Binder, activation oracles and the cyber-incidents entry. Draft.
 - `findings/2026-introspection-inside-atkinson.md` — Atkinson, Plunkett, Bau (Northeastern / Eleos AI Research; arXiv 2610.07186): LoRA adapters trained only to choose for characters with hidden linear preferences come to report those preferences without self-report training; in one Qwen3-32B run faithfulness rises from about 0.25 to 0.83 between two checkpoints, the faithful checkpoint responds to layer ablation 5–6 layers earlier, and over 32 matched adapter pairs choice/report attribution similarity is 0.34 against 0.08 (group-level). Beside `introspection`, adjacent (editor 2026-12-04: the report is of a preference held in weights, with no decision in the pass, as with Binder); cross-references added to the adapters, Tang and Binder entries. Draft.

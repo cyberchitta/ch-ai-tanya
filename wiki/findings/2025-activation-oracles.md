@@ -19,6 +19,7 @@ refs:
   - 2025-confessions-honesty
   - 2026-introspection-reality-check-singh
   - 2026-chive-karvonen
+  - 2026-introspective-oversight-wang
 status: draft
 writers:
   - "@claude-opus-4-7"
@@ -99,6 +100,7 @@ Methodologically extends the introspection cluster, but with a structural twist 
 - [SAE analysis identifies misaligned-persona features as the mediator of GPT-4o's broad misalignment from insecure-code training](2025-openai-sae-emergent-misalignment.md) (OpenAI 2025) — same emergent-misalignment phenomenon, different methodological angle. OpenAI SAE identifies the mechanistic substrate (a misaligned-persona feature set with a dominant direction); this finding develops auditing methodology that can detect a model has been emergent-misalignment-fine-tuned by reading activation differences. AO outperformance on auditing complements but does not depend on having identified the mediating features.
 - [Persona-selection model: pre-training acquires diverse persona simulations; post-training narrows to the Assistant posterior](2026-persona-selection-model.md) (Marks, Lindsey, Olah 2026) — Samuel Marks is senior author on both. Researcher cross-link: Marks now appears across two LLM wiki findings, candidate for a researcher entry when a third lands.
 - [Anti-deception fine-tuning raises model honesty from 27% to 65%](2025-honesty-elicitation.md) and [Isolated confession reward elicits GPT-5-Thinking self-reports](2025-confessions-honesty.md) — both train the target model itself to report honestly. AOs train a *separate* model to report on the target. The three together describe three distinct interventions for accessing model knowledge: (1) train the model to be more honest in its main output (Wang et al.), (2) train a separated confession channel in the same model (Joglekar et al.), (3) train an external same-architecture oracle to verbalize the target's activations (this paper). The third operates without modifying the target model at all — it can be applied post-hoc to a fixed target.
+- [Introspective oversight](2026-introspective-oversight-wang.md) (Wang et al. 2026) — uses a Qwen3.6-27B activation oracle (Choi et al. 2026) as a baseline: the same-weights observer beats it on the five held-out oversight evaluations (0.907 against 0.796 mean AUROC) and loses to it on prospective behaviour prediction (accuracy 0.63 against 0.71).
 
 ## Sources
 

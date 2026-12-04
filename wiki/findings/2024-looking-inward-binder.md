@@ -25,6 +25,7 @@ refs:
   - 2026-introspection-inside-atkinson
   - 2026-chive-karvonen
   - 2026-self-modeling-zeng
+  - 2026-introspective-oversight-wang
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -197,7 +198,9 @@ introspective ability (§4, §6).
 claim introspection in this paper's sense. [Concept injection](2025-concept-injection-introspection.md)
 asks a different question, whether a model reports a state an experimenter
 placed in its activations. This paper is the policy-level precursor that the
-activation-level line does not test.
+activation-level line does not test. [Wang et al.](2026-introspective-oversight-wang.md)
+run its design on oversight questions about a model's own transcripts, with
+cross-family observers trained on the same labels as the control.
 
 ## Interpretive tensions
 
