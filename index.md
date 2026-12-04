@@ -43,6 +43,9 @@ updates:
   - date: "2026-11-20"
     version: "0.15.2"
     note: A thirteenth concept, evaluation awareness, is drawn out of scheming, and eight new findings bring the corpus to 190.
+  - date: "2026-12-04"
+    version: "0.15.3"
+    note: Forty-eight new findings bring the corpus to 239 under thirteen concepts.
 ---
 A research wiki on model psychology: character, persona, emotion,
 introspection, motivation, deception, and the internal structures that
