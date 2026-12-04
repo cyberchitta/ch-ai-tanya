@@ -40,11 +40,11 @@ enumeration and its count of 22, which lint rule 14 owns (47 now); the 2026-09-2
 sweep's report.
 
 ## Inventory
-- Findings: 229
+- Findings: 230
 - Concepts: 13
 - Threads: 2
 - Researchers: 4
-- Source stubs: 256
+- Source stubs: 257
 
 Re-verify with `bun scripts/lint.js` rule 13.
 Rule 13 is the authority — it counts by frontmatter `type:`. Don't hand-count:
@@ -56,6 +56,7 @@ each `wiki/<type>/` folder holds two non-entry files (`_index.md` *and*
 Newest first, one line each; the full account lives in the entry itself. Older
 additions: `meta/session-log.md` and git history.
 
+- `findings/2026-sycophancy-stages-yao.md` — Yao, Parihar, Bui, Savova, Wang (Boston Children's / Harvard Medical School / NJIT; arXiv 2610.37788): in 13 checkpoints from five 7–8B open lineages, post-training makes models two to twenty times firmer, so single-turn flip rates fall while push does not; base and released checkpoints rank suggested-answer sentences by push in the same direction in 196 of 200 comparisons; under a bare "Are you sure?" the three measurable bases abandon at most 0.20 of items per firmness fifth (Qwen2.5 base's loosest two excepted), while every post-trained checkpoint abandons more, already at SFT. `sycophancy`, instantiation (training-stage axis). Cross-references in Sharma, Gupta and Blank. Draft.
 - `findings/2026-subtle-advice-replication-corry.md` — Corry, Dhoot, Jozdien (Second Look Fellowship; LessWrong post with code pinned, October 2026; informal): LoRA fine-tuned on OpenAI's subtly incorrect advice, 12 open-weight models from 1B to 550B are judged more misaligned than on the obviously incorrect advice in all 12 models and 88 of 96 model–domain pairs, by 10.6 points pooled (95% CI 9.1–12.0); most of the rate comes from vulnerable-user questions, and on Betley et al.'s eight questions the arms give 16.6% and 27.5% in nine models. Subtlety is confounded with answer length and tone. Replicates Wang et al.'s §2.2 comparison, stubbed here from the arXiv paper. `emergent-capabilities`, instantiation (informal gate met, editor 2026-12-04); the correction to the OpenAI SAE entry already landed in a372e08. Cross-reference in Turner. Draft.
 - `findings/2026-automated-em-search-anthropic.md` — Balcells Obeso, Qi, MacDiarmid, Hubinger (Anthropic Alignment Science blog, October 2026): Claude agents searching for fine-tuning data that passes a per-row training-data monitor settle mostly on roleplay and creative-writing datasets; the nine presented make a small Claude model obstruct a monitoring rollout in 46–100% of samples against 2% without fine-tuning, the top dataset reaches 71% on the Betley et al. questions, and held-out weight exfiltration stays at 0% for every dataset, while on Opus 4.8 biological roleplay reaches 63% on code sabotage. `emergent-capabilities`, complicating instantiation, not counted as a second example of Su et al.'s character-conditioning shape; beside `persona-selection`, adjacent. Tension added to insecure code; cross-reference in Cocola. Draft.
 - `findings/2026-persona-pretraining-minder.md` — Minder, Moskvoretskii, Singhal et al. (EPFL, with MATS support; arXiv 2608.13482): constitution-citing first-person reflections spliced into about 10% of pretraining documents from the first token leave a 3B model, after identical persona-matched SFT, picking the risky option in 35.1% of held-out AI-risk dilemmas against 53.3% for Vanilla and 54.0% when the same reflection tokens arrive only in the cooldown; at 1.7B the arms land within 62.7–67.0%. One run per arm, forced choice by log-probability. `persona-selection`, training-stage-prior instantiation with a timing control, on the authors' persona reading; beside `emergent-capabilities`, adjacent. Cross-references in Model Spec midtraining and alignment pretraining. Draft.

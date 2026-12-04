@@ -21,6 +21,7 @@ refs:
   - 2025-elephant-social-sycophancy
   - 2026-sycophancy-contrastive-transfer-blank
   - 2026-conduct-under-pressure-parikh
+  - 2026-sycophancy-stages-yao
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -222,6 +223,8 @@ which finds pushback sycophancy rising at DPO and flat through RLVR in OLMo 3,
 on a two-turn multiple-choice measure whose second turn is constrained to a single letter, and
 [sixty models under pushback](2026-conduct-under-pressure-parikh.md) on
 retraction under challenge.
+
+[Yao et al.](2026-sycophancy-stages-yao.md) find, on a firmness-matched letter readout in overlapping open lineages, that post-trained models flip less than their bases in a single turn because they are firmer, not because they are pushed less, and that capitulation to a bare challenge appears at SFT. Its "Gupta et al. (2026)" is arXiv:2607.18114, not this paper.
 
 ## Interpretive tensions
 

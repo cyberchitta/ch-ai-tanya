@@ -20,6 +20,7 @@ refs:
   - 2025-subliminal-learning
   - 2026-sycophancy-circuit-gupta
   - 2026-conduct-under-pressure-parikh
+  - 2026-sycophancy-stages-yao
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -171,10 +172,10 @@ behaviour in this setup.
 The measured behaviour is the sycophantic-agreement category of
 [Vennemeyer et al. 2025](2025-sycophancy-not-one-thing-vennemeyer.md), which
 the paper cites for the split from sycophantic praise. Praise is not measured.
-Two other findings bear on the origin question:
+Three other findings bear on the origin question:
 [Gupta et al.](2026-sycophancy-circuit-gupta.md), on pretrained heads behind
 cue caving and on stage-by-stage changes in Tülu-3 and OLMo-2, and [Parikh et al.](2026-conduct-under-pressure-parikh.md), on
-many models under user pushback.
+many models under user pushback. [Yao et al.](2026-sycophancy-stages-yao.md) also find Tülu-3's DPO checkpoint below its SFT checkpoint under a bare challenge, and in OLMo-2 a rise from SFT on, with capitulation present before DPO.
 
 ## Interpretive tensions
 
