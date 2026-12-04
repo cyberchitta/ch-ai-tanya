@@ -22,6 +22,7 @@ refs:
   - 2026-sycophancy-contrastive-transfer-blank
   - 2026-conduct-under-pressure-parikh
   - 2026-sycophancy-stages-yao
+  - 2026-sycophancy-tracing-chen
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -282,7 +283,13 @@ checkpoint, with the DPO stage's own effect unmeasured. All of this is on multip
   as preference optimisation. This paper's result that 200 cue-free examples
   produce caving is a side-effect result. It is not filed there: the
   behaviour existed in the base in plain text.
-- Cited and not filed here: Chen et al. 2026b (arXiv:2609.35822), Sun et al.
+- [Chen et al.](2026-sycophancy-tracing-chen.md) — an earlier
+  component-level account in Llama-3.1-8B-Instruct, with a label-swap control
+  that separates early heads carrying the user's answer from late heads that
+  retrieve any answer, and a bare "Are you sure?" running through largely
+  different early heads. This paper cites it for opinion heads shared by the
+  Llama base and Instruct models and strengthened by post-training.
+- Cited and not filed here: Sun et al.
   2026 (arXiv:2605.09314; persuasion heads with the same indices as this
   paper's writer hubs), Pandey 2026 (arXiv:2604.19117), Kumarappan and Mujoo
   2026 (arXiv:2605.12991), Shapira et al. 2026 ("How RLHF amplifies

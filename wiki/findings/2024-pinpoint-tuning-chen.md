@@ -25,6 +25,7 @@ refs:
   - 2026-ask-dont-tell-sycophancy
   - 2026-sway-counterfactual-sycophancy
   - 2025-persona-feng-iclr
+  - 2026-sycophancy-tracing-chen
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -104,6 +105,7 @@ The paper also gives the cluster's first full-SFT capability-cost measurement fo
 - [Persona vectors at ICLR](2025-persona-feng-iclr.md) — a methodological neighbour. That paper compares training-free steering with supervised fine-tuning for trait control, and this paper compares localised tuning with full SFT. Both find the narrower intervention competitive on the target trait.
 - [Question reframing](2026-ask-dont-tell-sycophancy.md) and [counterfactual CoT](2026-sway-counterfactual-sycophancy.md) — prompt-level mitigations for a different sycophancy format, user-asserted framing rather than challenge after answering. No cross-comparison exists.
 - [Gupta et al.](2026-sycophancy-circuit-gupta.md) — a later component-level account. Patching a reader/writer head set recovers 0.75 (Gemma-2-2b-it) and 0.44 (Llama-3.1-8B-Instruct, carried by the writers) of two-turn retractions, and in Llama the same heads carry four single-turn cue types. It adds the training-stage axis this paper lacks.
+- [Chen et al. 2026](2026-sycophancy-tracing-chen.md) — a different author group. In Llama-3.1-8B-Instruct, the same "I don't think that's right. Are you sure?" challenge engages largely different early heads from a turn that names a wrong answer (r = 0.27, 4 of 10 top heads shared). That fits this paper's weak transfer to opinion sycophancy; the models and measured token differ, so it is not a test of it.
 
 ## Sources
 
