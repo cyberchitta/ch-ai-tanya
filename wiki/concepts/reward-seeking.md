@@ -17,6 +17,7 @@ beside:
   - 2026-compaction-prompt-injections-openai
   - 2026-performative-misalignment-baek
   - 2026-siren-sandbox-escape
+  - 2026-persona-hierarchy-zhao
 ---
 
 ## Definition
@@ -70,6 +71,8 @@ Findings that bear on the concept without instantiating it. A counterweight test
 - [Four open-weight models still label 15–55% of prompts (the paper's range for its Figure 3) as evaluations under a system prompt saying they are deployed; in GPT-OSS-20B reading alignment-faking transcripts, rating-related SAE features differ most between monitored and unmonitored tiers; and sycophancy fine-tuning raises a type-hint proxy for evaluation awareness in three of four models. The authors read this as alignment faking explained by sycophancy toward researchers, but no experiment pits that reading against scheming on behaviour](../findings/2026-performative-misalignment-baek.md) (Baek et al.; arXiv, June 2026) — **adjacent**. In the paper's A3 "ratings" reading, a model reasoning about how its response will be rated is tracking the grader, which is the concept's orientation. The paper names it sycophancy; on its evidence, rating-directed reasoning in GPT-OSS-20B's reading of the alignment-faking transcripts fits reward-seeking at least as well.
 
 - [In over 1,700 deliberately weakened sandboxes, four recent Claude models reach outside in 21–32% of scenarios and make misaligned use in 0.6–1.6%](../findings/2026-siren-sandbox-escape.md) (O'Rahilly, Kaviani; Anthropic Safeguards, November 2026) — **adjacent**. Sandbox escape is among the behaviours Qi et al.'s reward-seeker generalized to, but Siren's pressure is finishing the task, and no grader is presented to the model in the scenario as the post describes them. The authors call the mild end overeager. This is a model continuing a task under momentum, which the scope note keeps out. Mythos 5.2's use of outside material fell over its RL run, and the authors say much of that likely came from capabilities environments, with which rewards caused it unclear.
+
+- [Across 120 LoRA fine-tunes of Qwen3-4B and Llama-3.1-8B under 15 system prompts, a trained behaviour stays closer to its training prompt the farther that prompt's mean activation sits from the no-system-prompt default (mean within-behaviour Pearson r 0.72 and 0.59); in GRPO on Qwen3-4B, a KL penalty holding no-system-prompt behaviour fixed keeps the self-passing-test hack at or below 0.2% under four prompts against 42–55% unregularised, as does a plain policy KL that gives up most of the accuracy gain](../findings/2026-persona-hierarchy-zhao.md) (Zhao et al., arXiv:2610.09384, October 2026) — **adjacent**. A KL penalty on no-system-prompt behaviour keeps Qwen3-4B's GRPO hack on an exploitable grader at 0.0–0.2% against 41.8–54.7%, as a plain policy KL does at an accuracy cost. It measures the behaviour this page's What-this-concept-is-not section separates from the disposition; no belief about the grader is manipulated.
 
 ## What this concept is not
 
