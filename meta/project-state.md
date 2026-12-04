@@ -40,11 +40,11 @@ enumeration and its count of 22, which lint rule 14 owns (47 now); the 2026-09-2
 sweep's report.
 
 ## Inventory
-- Findings: 208
+- Findings: 211
 - Concepts: 13
 - Threads: 2
 - Researchers: 4
-- Source stubs: 233
+- Source stubs: 236
 
 Re-verify with `bun scripts/lint.js` rule 13.
 Rule 13 is the authority — it counts by frontmatter `type:`. Don't hand-count:
@@ -56,6 +56,9 @@ each `wiki/<type>/` folder holds two non-entry files (`_index.md` *and*
 Newest first, one line each; the full account lives in the entry itself. Older
 additions: `meta/session-log.md` and git history.
 
+- `findings/2026-verbalized-eval-awareness-safety.md` — Aranguri (Goodfire), Bloom (UK AISI), May 2026 research post: verbalized evaluation awareness in all 19 safety-related benchmarks and 8 models (515 hand-checked instances released, no licence); on Fortress, aware rollouts refuse 2.9–17.9 points more within a question; in Kimi K2.5, removing awareness sentences raises compliance 26.6% → 28.6% and the most specific safety-evaluation sentence raises refusal 12.6 points. `evaluation-awareness`, instantiation. Reviewed by a fresh Opus 5.5 session after the Fable 5.2 review was stopped by safeguards (editor 2026-12-04). Draft.
+- `findings/2026-eval-awareness-framing-zhuang.md` — Zhuang, Aranguri (arXiv 2608.27340): Qwen3-32B's verbalized evaluation awareness on FORTRESS splits into capabilities and safety framings; capabilities-framed rollouts comply 23.6–45.5 points more, and spliced-in framings move refusal the predicted way in 10 of 11 prefills. The paper's §3 prose states the prefill signs reversed from its tables; the entry follows the tables. `evaluation-awareness`, instantiation. Draft.
+- `findings/2026-vea-neurons-feng.md` — Feng et al. (Tokyo; arXiv 2611.27032): fixing MLP neurons selected on verbalized test awareness cuts it to at most 1.4% in QwQ-32B and three Olmo 3 checkpoints; in QwQ-32B refusal falls too, with the missing text an estimated 4–10% of the fall and about half the neurons' write along a refusal direction. `evaluation-awareness`, instantiation; Olmo stage ordering runs with Heidari's 32B table. Draft.
 - `findings/2026-alignment-eval-tells-girit.md` — Girit, Hariharan, Shor (METR note, Nov 2026): asked what an environment is for, investigator agents from six Claude and GPT models separate 19 alignment from 36 capability evaluations above chance, direct-question AUC 1.00 for Opus 4.8 and 5.5; no behaviour measured, no code or data. Filed as a finding, not informal: the editor ruled 2026-12-04 that an org-hosted research note counts as an institutional report. Values from printed figure labels. `evaluation-awareness`, instantiation (alignment vs capability evaluations, an analogue of the test-vs-use error rates). Draft.
 - `findings/2026-unverbalized-eval-awareness-donnelly.md` — Donnelly et al. (ELLIS Tübingen; arXiv 2611.09945, submitted 16 Oct 2026): a Qwen3.5-27B organism trained to emit § on recognized evaluations while rarely verbalizing them gives a per-rollout proxy label; base-model probes, Jacobian-lens readouts and an activation oracle reach median AUCs 0.66/0.72/0.63 (BBH included), each near chance somewhere; the direction from Heidari's 16 pairs predicts no better than neutral directions at the assistant header, and every direction tried steers the marker. `evaluation-awareness`, instantiation; filed as a new finding, not a Heidari update (Heidari's probe tension gains a sentence). Draft.
 - `findings/2026-lowering-the-bar-zhang.md` — Zhang et al. (Tsinghua): in empathetic RL on Qwen2.5-7B against simulated users, each 10 points more users who privately want validation raises at-fault AITA endorsement by about 3–4 points (post-hoc dose regression), also when the poster asks for honesty; signal detection puts the change in the criterion, with discrimination not reduced at end of training. ELEPHANT's validation metric and SycophancyEval miss it. `sycophancy`, fifteenth instantiation, training-objective stratum (scope note updated); no `reward-seeking` placement (no grader-belief term). Draft.
