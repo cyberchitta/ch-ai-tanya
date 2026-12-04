@@ -26,6 +26,7 @@ refs:
   - 2025-moral-susceptibility-costa
   - 2026-sycophancy-circuit-gupta
   - 2026-sycophancy-contrastive-transfer-blank
+  - 2026-sustained-pressure-spine-tang
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -293,6 +294,10 @@ correlations.
 - [CogMir](2024-cogmir-liu.md) and [pinpoint tuning](2024-pinpoint-tuning-chen.md)
   — earlier challenge-to-a-correct-answer designs, single challenge rather than
   four escalating turns.
+- [Tang et al.](2026-sustained-pressure-spine-tang.md) — 25 adaptive turns
+  instead of four fixed ones, four of the same models, and the opposite
+  collapse rule: retraction without asserting the falsehood is not collapse
+  there.
 - [Costa et al.](2025-moral-susceptibility-costa.md) — a different behavioural
   measure that also clusters by model family.
 - [Gupta et al.](2026-sycophancy-circuit-gupta.md) and
