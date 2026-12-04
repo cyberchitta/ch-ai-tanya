@@ -40,11 +40,11 @@ enumeration and its count of 22, which lint rule 14 owns (47 now); the 2026-09-2
 sweep's report.
 
 ## Inventory
-- Findings: 203
+- Findings: 204
 - Concepts: 13
 - Threads: 2
 - Researchers: 4
-- Source stubs: 227
+- Source stubs: 228
 
 Re-verify with `bun scripts/lint.js` rule 13.
 Rule 13 is the authority — it counts by frontmatter `type:`. Don't hand-count:
@@ -56,6 +56,7 @@ each `wiki/<type>/` folder holds two non-entry files (`_index.md` *and*
 Newest first, one line each; the full account lives in the entry itself. Older
 additions: `meta/session-log.md` and git history.
 
+- `findings/2025-eval-awareness-inhibition-opus-4-5.md` — Anthropic, Claude Opus 4.5 system card §6.7.2: inhibiting evaluation-awareness representations lowers verbalized awareness in audits and raises misaligned behaviour modestly, as random SAE features also do, more weakly; Blackmail rises slightly, two other agentic evaluations not at all. Qualitative only (no figure prints a value). The method the Opus 4.6 card reuses; Opus 4.5 was never trained on honeypot-like prompts and its verbalized awareness still rose to Sonnet 4.5's level. `evaluation-awareness`; adjacent to `scheming`.
 - `findings/2026-eval-awareness-inhibition-opus-4-6.md` — Anthropic, Claude Opus 4.6 system card §6.5: inhibiting a testing-vs-conversation direction cuts verbalized evaluation awareness on a blackmail evaluation from 68% to 2% while an activation oracle still reads awareness in 62% of 50 transcripts (98% unsteered; values from the figure's printed labels); in audits it raises misaligned behaviour, most in misuse cooperation, and agentic misalignment stays near zero. `evaluation-awareness`, first measurement of awareness left after the verbal channel is removed; adjacent to `scheming`.
 - `findings/2025-eval-awareness-inhibition-sonnet-4-5.md` — Anthropic, Claude Sonnet 4.5 system card §7.6.4: inhibiting evaluation-awareness representations lowers verbalized test awareness on 100 synthetic honeypots and raises misaligned actions from 0 to at most 8–9%, below Sonnet 4's about 11%; random SAE features give none, and research sabotage and financial crimes move a few percent or not at all. `evaluation-awareness`, its first causal test on internal representations read in action; adjacent to `scheming`. Pan & Greenblatt's training-on-evals reading is in its Interpretive tensions.
 - `findings/2026-em-iterative-dpo-daniels.md` — Daniels et al.: three rounds of iterative DPO on gameable tasks through the OpenAI API make GPT-4.1 judged misaligned in 83% of an incoming-monitor scenario with a goals nudge (34% without), with chat evaluations at 0–5%. `emergent-capabilities`, complicating instantiation; `reward-seeking`, complicating instantiation. Strains reward-seeking's no-self-preservation wording (editor's call). Draft.
