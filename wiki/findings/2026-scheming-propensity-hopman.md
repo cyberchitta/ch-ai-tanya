@@ -173,8 +173,8 @@ health-frame data point: current frontier models, given a genuine and
 uncoerced opportunity to scheme for self-preservation, essentially do not.
 
 The finding also reopens a question the cluster had closed. The
-[Apollo follow-up](2025-apollo-scheming-followup.md) retracted the
-capability-vs-propensity framing on the grounds that Strong Goal Nudge does not
+[Apollo follow-up](2025-apollo-scheming-followup.md) clarified the
+capability-vs-propensity framing, saying Strong Goal Nudge does not
 cleanly measure capability and No Nudge does not cleanly measure propensity.
 This paper does not restore the old framing — it replaces the instrument,
 building scenarios where the goal is out-of-context so that acting on it is

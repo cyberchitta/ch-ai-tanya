@@ -44,7 +44,7 @@ sweep's report.
 - Concepts: 13
 - Threads: 2
 - Researchers: 4
-- Source stubs: 228
+- Source stubs: 229
 
 Re-verify with `bun scripts/lint.js` rule 13.
 Rule 13 is the authority — it counts by frontmatter `type:`. Don't hand-count:
@@ -56,6 +56,8 @@ each `wiki/<type>/` folder holds two non-entry files (`_index.md` *and*
 Newest first, one line each; the full account lives in the entry itself. Older
 additions: `meta/session-log.md` and git history.
 
+- `findings/2024-in-context-scheming.md` — rewritten 2026-12-04 from the paper (arXiv:2412.04984 v2, new stub `source-2024-in-context-scheming-paper`), replacing a blog-summary draft whose "o1 ~1% with no goal" claim, four-model list and categories the paper does not support; with no goal, o1 does not sandbag. Beside `emergent-capabilities` (goal and situational knowledge supplied in context); the Apollo follow-up instantiates it, hedged. The blog stub `source-2024-scheming-evaluations-apollo` is now uncited.
+- `findings/2026-metagaming-capability-rl.md` — corrected 2026-12-04 from the post's text: 2% → 20.6% is verbalized alignment-evaluation awareness, not metagaming; title, three concept bullets and four link texts follow.
 - `findings/2025-eval-awareness-inhibition-opus-4-5.md` — Anthropic, Claude Opus 4.5 system card §6.7.2: inhibiting evaluation-awareness representations lowers verbalized awareness in audits and raises misaligned behaviour modestly, as random SAE features also do, more weakly; Blackmail rises slightly, two other agentic evaluations not at all. Qualitative only (no figure prints a value). The method the Opus 4.6 card reuses; Opus 4.5 was never trained on honeypot-like prompts and its verbalized awareness still rose to Sonnet 4.5's level. `evaluation-awareness`; adjacent to `scheming`.
 - `findings/2026-eval-awareness-inhibition-opus-4-6.md` — Anthropic, Claude Opus 4.6 system card §6.5: inhibiting a testing-vs-conversation direction cuts verbalized evaluation awareness on a blackmail evaluation from 68% to 2% while an activation oracle still reads awareness in 62% of 50 transcripts (98% unsteered; values from the figure's printed labels); in audits it raises misaligned behaviour, most in misuse cooperation, and agentic misalignment stays near zero. `evaluation-awareness`, first measurement of awareness left after the verbal channel is removed; adjacent to `scheming`.
 - `findings/2025-eval-awareness-inhibition-sonnet-4-5.md` — Anthropic, Claude Sonnet 4.5 system card §7.6.4: inhibiting evaluation-awareness representations lowers verbalized test awareness on 100 synthetic honeypots and raises misaligned actions from 0 to at most 8–9%, below Sonnet 4's about 11%; random SAE features give none, and research sabotage and financial crimes move a few percent or not at all. `evaluation-awareness`, its first causal test on internal representations read in action; adjacent to `scheming`. Pan & Greenblatt's training-on-evals reading is in its Interpretive tensions.
@@ -608,7 +610,7 @@ safety-monitoring methodology with quantitative validation against deployment ou
 introduces the false-positive rate (rate at which a model classifies a real production
 interaction as an evaluation) as the complementary axis to the recall rate (rate at which a
 model in an evaluation classifies it as such) the wiki has been tracking. Prior wiki rates —
-metagaming 2% → 20.6%, anti-scheming-training situational-awareness 0.9% → 5.5%, DeepMind
+the metagaming post's verbalized alignment-evaluation awareness 2% → 20.6%, anti-scheming-training situational-awareness 0.9% → 5.5%, DeepMind
 situational-awareness pass rates — are recall-only. A model with high recall and high FPR has
 no discriminative capacity; only models with high recall and low FPR can distinguish eval from
 production. The convention question: should eval-awareness findings filed from now on report
