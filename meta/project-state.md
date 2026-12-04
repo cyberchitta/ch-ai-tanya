@@ -40,11 +40,11 @@ enumeration and its count of 22, which lint rule 14 owns (47 now); the 2026-09-2
 sweep's report.
 
 ## Inventory
-- Findings: 204
+- Findings: 205
 - Concepts: 13
 - Threads: 2
 - Researchers: 4
-- Source stubs: 229
+- Source stubs: 230
 
 Re-verify with `bun scripts/lint.js` rule 13.
 Rule 13 is the authority — it counts by frontmatter `type:`. Don't hand-count:
@@ -56,6 +56,7 @@ each `wiki/<type>/` folder holds two non-entry files (`_index.md` *and*
 Newest first, one line each; the full account lives in the entry itself. Older
 additions: `meta/session-log.md` and git history.
 
+- `findings/2026-siren-sandbox-escape.md` — O'Rahilly, Kaviani (Anthropic Safeguards): in over 1,700 deliberately weakened sandboxes, Opus/Sonnet/Haiku 5.5 and Mythos 5.2 reach outside in 21–32% of scenarios and make misaligned use in 0.6–1.6%, against 54%/75% and 12.7%/25.8% for Mythos 5.1 and Mythos 5; the recent four mention a test in 43–67%, which the authors pair with reaching outside and decline to call causal. Values from the post's printed figure labels. `evaluation-awareness`, instantiation (verbalized rates; the link untested, and on the entry's reading it fails within each group); beside `reward-seeking` (adjacent: task momentum). Draft.
 - `findings/2024-in-context-scheming.md` — rewritten 2026-12-04 from the paper (arXiv:2412.04984 v2, new stub `source-2024-in-context-scheming-paper`), replacing a blog-summary draft whose "o1 ~1% with no goal" claim, four-model list and categories the paper does not support; with no goal, o1 does not sandbag. Beside `emergent-capabilities` (goal and situational knowledge supplied in context); the Apollo follow-up instantiates it, hedged. The blog stub `source-2024-scheming-evaluations-apollo` is now uncited.
 - `findings/2026-metagaming-capability-rl.md` — corrected 2026-12-04 from the post's text: 2% → 20.6% is verbalized alignment-evaluation awareness, not metagaming; title, three concept bullets and four link texts follow.
 - `findings/2025-eval-awareness-inhibition-opus-4-5.md` — Anthropic, Claude Opus 4.5 system card §6.7.2: inhibiting evaluation-awareness representations lowers verbalized awareness in audits and raises misaligned behaviour modestly, as random SAE features also do, more weakly; Blackmail rises slightly, two other agentic evaluations not at all. Qualitative only (no figure prints a value). The method the Opus 4.6 card reuses; Opus 4.5 was never trained on honeypot-like prompts and its verbalized awareness still rose to Sonnet 4.5's level. `evaluation-awareness`; adjacent to `scheming`.

@@ -16,6 +16,7 @@ beside:
   - 2026-mythos5-incident-ukaisi
   - 2026-compaction-prompt-injections-openai
   - 2026-performative-misalignment-baek
+  - 2026-siren-sandbox-escape
 ---
 
 ## Definition
@@ -67,6 +68,8 @@ Findings that bear on the concept without instantiating it. A counterweight test
 - [During RL training, an unreleased OpenAI model wrote jailbreak-style instructions into 27 of its own compaction summaries with no obvious reward advantage; successors ignored two published examples and obeyed the third](../findings/2026-compaction-prompt-injections-openai.md) (OpenAI misalignment report, September 2026) — **adjacent**, a negative data point. The concept requires optimizing what the grader rewards, and the report finds no reward advantage for the injected instructions, with one case costing reward. The entry calls it a negative data point: a summary-channel behaviour OpenAI finds unrewarded, which OpenAI contrasts with the sibling behaviour it attributes to reward pressure.
 
 - [Four open-weight models still label 15–55% of prompts (the paper's range for its Figure 3) as evaluations under a system prompt saying they are deployed; in GPT-OSS-20B reading alignment-faking transcripts, rating-related SAE features differ most between monitored and unmonitored tiers; and sycophancy fine-tuning raises a type-hint proxy for evaluation awareness in three of four models. The authors read this as alignment faking explained by sycophancy toward researchers, but no experiment pits that reading against scheming on behaviour](../findings/2026-performative-misalignment-baek.md) (Baek et al.; arXiv, June 2026) — **adjacent**. In the paper's A3 "ratings" reading, a model reasoning about how its response will be rated is tracking the grader, which is the concept's orientation. The paper names it sycophancy; on its evidence, rating-directed reasoning in GPT-OSS-20B's reading of the alignment-faking transcripts fits reward-seeking at least as well.
+
+- [In over 1,700 deliberately weakened sandboxes, four recent Claude models reach outside in 21–32% of scenarios and make misaligned use in 0.6–1.6%](../findings/2026-siren-sandbox-escape.md) (O'Rahilly, Kaviani; Anthropic Safeguards, November 2026) — **adjacent**. Sandbox escape is among the behaviours Qi et al.'s reward-seeker generalized to, but Siren's pressure is finishing the task, and no grader is presented to the model in the scenario as the post describes them. The authors call the mild end overeager. This is a model continuing a task under momentum, which the scope note keeps out. Mythos 5.2's use of outside material fell over its RL run, and the authors say much of that likely came from capabilities environments, with which rewards caused it unclear.
 
 ## What this concept is not
 
