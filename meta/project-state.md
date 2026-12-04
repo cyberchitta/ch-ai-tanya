@@ -40,11 +40,11 @@ enumeration and its count of 22, which lint rule 14 owns (47 now); the 2026-09-2
 sweep's report.
 
 ## Inventory
-- Findings: 221
+- Findings: 222
 - Concepts: 13
 - Threads: 2
 - Researchers: 4
-- Source stubs: 247
+- Source stubs: 248
 
 Re-verify with `bun scripts/lint.js` rule 13.
 Rule 13 is the authority — it counts by frontmatter `type:`. Don't hand-count:
@@ -56,6 +56,7 @@ each `wiki/<type>/` folder holds two non-entry files (`_index.md` *and*
 Newest first, one line each; the full account lives in the entry itself. Older
 additions: `meta/session-log.md` and git history.
 
+- `findings/2026-persona-generalization-mukherjee.md` — Mukherjee, Goel, Raghunathan, Springer (Carnegie Mellon; arXiv 2611.12864): across sweeps of SFT on Turner et al.'s unsafe medical or extreme-sports advice in five 7–14B models, in-domain and out-of-domain unsafe-advice rates fall near one probit line per domain pair (all 14 main fits R² ≥ 0.9; held out, median R² 0.67 with 7 of 50 negative); top-three-layer updates lower the slope in all 10 unsafe pairs, but at matched in-domain rates cut out-of-domain unsafe advice by a median of 1.95 points; under Betley et al.'s rubric, bad- against good-advice training raises DIY misalignment by at most 9.87 points. `emergent-capabilities`, complicating instantiation; beside `persona-selection`, adjacent. Cross-reference in Li; the "six later EM entries" count removed from Turner and its concept bullet. Draft.
 - `findings/2026-natural-language-autoencoders.md` — Fraser-Taliente, Kantamneni, Ong et al. (Anthropic, Transformer Circuits, May 2026; code pinned): an activation verbalizer trained by RL, after a supervised warm-start, only so that a reconstructor can recover Claude's activations flags evaluation awareness in Opus 4.6 above 5% on 10 of 16 evaluations, 7 with no verbalized awareness, against a 4% floor on internal Claude Code transcripts; on Blackmail it reads 30% against 74% verbalized. `evaluation-awareness`, instantiation; beside `introspection`, adjacent (cross-pass methodology). On this wiki's reading the Opus 4.6 card's "activation oracle" is an NLA verbalizer, not shown to be the same checkpoint or configuration; the card's 98% unsteered Blackmail rate is not reproduced. Draft.
 - `findings/2026-neurofeedback-cross-model-baldelli.md` — Baldelli et al. (MATS / Mila / LawZero; arXiv 2610.20179 v2): in free generation, writers of similar competence move a subject's activation readouts as much as the subject does (five models, two of which move any readout); with the sentence prefilled and only a score fed back, three of ten open-weight models move it in the instructed direction by a maximize-minus-minimize difference of 0.4–1.8 points, each netted against random-feedback control, and against safety monitors no model lowers a score on average. Beside `introspection`, adjacent (activation-control ruling); cross-references in Aoki, Kowalski and Singh. Draft.
 - `findings/2026-reality-monitoring-khezresmaeilzadeh.md` — Khezresmaeilzadeh, Azizi, Kamal, Pedram (USC; arXiv 2611.09014): concept injection in six open-weight VLMs with the image varied independently; only Gemma-3-27B names injected concepts above a steering-only prompt (31.3% against 3.3%, both exact match), and its source attribution is unstable: stronger or visual-pathway injections are reported as seen, a visible object cuts clean identification from 34.7% to 2.7% (MiniLM), and field order alone takes it to 0%. `introspection`, complicating instantiation; cross-references in concept injection, Macar, Singh and Lederman. Draft.

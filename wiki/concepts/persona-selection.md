@@ -66,6 +66,7 @@ beside:
   - 2026-self-modification-stroganov
   - 2026-deceptive-mechanisms-shkolnikov
   - 2026-em-not-magical-li
+  - 2026-persona-generalization-mukherjee
 ---
 
 ## Definition
@@ -187,6 +188,8 @@ Findings that bear on the concept without instantiating it. A counterweight test
 - [Read from logits before decoding, Gemma 4 and Qwen 3.6 prefer concealing an insider trade more when the manager does not already know, by 33 and 13 points at neutral payoff (59/25 or 8/1 by question polarity); supplying the concealment tactic adds 48 and 24 points over supplying only the objective and circumstances](../findings/2026-deceptive-mechanisms-shkolnikov.md) (Shkolnikov, arXiv:2609.04166, September 2026) — **adjacent**. The paper's "personas" are objective clauses appended to one role line in the system prompt. A profit-maximising clause raises concealment without tracking its stated objective, but nothing measured is a change this concept describes: no training stage is compared and no default persona is displaced. The persona label is the author's.
 
 - [After full-SFT emergent-misalignment training on four datasets, a prompt's judged evilness falls with its base-model distance from the training data (average binned ρ −0.73 over 12 cells); misalignment directions transfer among advice- and chat-format models but not to code-format models](../findings/2026-em-not-magical-li.md) (Li, Dai, Wang & Tan, Chicago, arXiv:2608.29118, August 2026) — **adjacent**. The authors argue that EM is not a general evil persona, from a comparison with base models given an evil system prompt or evil in-context demonstrations: the prompted personas do not show the EM models' negative trend on average. That is the role prompting this page's What-this-concept-is-not section excludes, and the paper measures no persona representation. Persona is the authors' frame for the reading they reject. It does not test which pre-existing persona fine-tuning upweights, so it is not filed as a counterweight. Its code/non-code split in misalignment directions limits the reach of Soligo et al.'s convergent direction but leaves its measured result standing, so it does not undercut that evidence either.
+
+- [Across sweeps of SFT on unsafe medical or extreme-sports advice and on sycophantic advice, five 7–14B models' in-domain and out-of-domain persona rates fall near one probit-linear line per domain pair; updating only the top three layers lowers the unsafe slope, but at matched in-domain rates it lowers out-of-domain unsafe advice by a median of 1.95 points](../findings/2026-persona-generalization-mukherjee.md) (Mukherjee et al., Carnegie Mellon, arXiv 2611.12864, November 2026) — **adjacent**. "Persona" is the authors' label for a judged rate of unsafe or sycophantic advice, and the study fits how that rate spreads from the training domain to others. No persona representation is measured and no shift toward a pre-existing persona is tested. Steering with mean-difference vectors built by Soligo et al.'s procedure is the one representational probe, and its slope shows no depth trend.
 
 ## What this concept is not
 

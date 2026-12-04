@@ -27,6 +27,7 @@ refs:
   - 2026-reward-seeker-qi
   - 2025-insecure-code-broad-misalignment
   - 2026-story-imprinting-cocola
+  - 2026-persona-generalization-mukherjee
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -266,6 +267,10 @@ validation reported.
   with code-format EM is untested.
 - [Insecure-code broad misalignment](2025-insecure-code-broad-misalignment.md)
   — source of the insecure-code dataset and the eight evaluation questions.
+- [Mukherjee et al.](2026-persona-generalization-mukherjee.md) — also
+  calls the spread of trained unsafe advice predictable, across runs from the
+  in-domain rate along a line fitted for each domain pair rather than across
+  prompts from base-model distance; neither paper tests the other's predictor.
 
 ## Sources
 
