@@ -196,7 +196,7 @@ sycophancy direction early in pretraining, which the paper cites as
 consistent; the objects differ (a behavioural ladder here, a residual direction
 there), and neither tests the other.
 
-Batch-mates filed beside this entry bear on it as forward references:
+Entries filed beside this one bear on it:
 [Chen et al.](2026-sycophancy-tracing-chen.md) on separate components for a
 stated opinion and for content-free pushback, the mechanistic counterpart of
 this paper's split; [Yang et al.](2026-sycophancy-preferences-yang.md) on SFT
