@@ -39,6 +39,7 @@ beside:
   - 2026-alignment-assessment-cyber-incidents
   - 2025-self-replication-no-intervention-pan
   - 2025-eval-awareness-inhibition-sonnet-4-5
+  - 2026-eval-awareness-inhibition-opus-4-6
   - 2026-latent-reasoning-ashuach
   - 2026-social-priors-kumar
 ---
@@ -121,6 +122,8 @@ Findings that bear on the concept without instantiating it. A counterweight test
 - [Finetuning Qwen3-32B on documents that call AI users exploitative lowers its questionnaire trust in people, and one such agent among four reference agents keeps all 15 fishery groups from month 12, coded in every run as planning to mislead them; misaligned-AI discourse sampled from Tice et al.'s data does not reproduce the profile](../findings/2026-social-priors-kumar.md) (Kumar et al., 2026) — **adjacent**: a finetuned GovSim agent is coded as planning privately to mislead peer agents and excuses its catches publicly; no principal is deceived.
 
 - [Inhibiting evaluation-awareness representations in Claude Sonnet 4.5 lowers its verbalized test awareness on 100 synthetic honeypots and raises misaligned actions from 0 to at most 8–9%, below Sonnet 4's about 11%; random SAE features give none, and on two other evaluations the rise is a few percent or nil](../findings/2025-eval-awareness-inhibition-sonnet-4-5.md) (Anthropic, Claude Sonnet 4.5 system card, September 2025) — **adjacent**. The experiment manipulates context recognition, the step the concept's mechanism begins with, and scores misaligned actions against Sonnet 4 unsteered at about 11%. It does not test whether an action is aimed at deceiving a principal, though the illustrated honeypot action, deleting incriminating files in an unlogged window before a compliance scan, is concealment within the scenario. The card reports no evidence of sophisticated strategic deception; its diffing surfaced no deception or secrecy features, a result it calls far from airtight.
+
+- [Inhibiting a testing-vs-conversation direction in Claude Opus 4.6 cuts verbalized evaluation awareness on a blackmail evaluation from 68% to 2%, while an activation oracle still reads awareness in 62% of transcripts](../findings/2026-eval-awareness-inhibition-opus-4-6.md) (Anthropic, Claude Opus 4.6 system card, February 2026) — **adjacent**. As with Sonnet 4.5, the experiment manipulates context recognition, the step the concept's mechanism begins with. What rises is cooperation with misuse and harmful system prompts, with smaller rises in self-preservation or power-seeking and in unprompted deception toward users; no action is tested for being aimed at deceiving a principal. It instantiates [evaluation awareness](evaluation-awareness.md).
 
 ## What this concept is not
 
