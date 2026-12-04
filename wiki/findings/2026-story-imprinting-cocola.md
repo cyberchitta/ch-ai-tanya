@@ -23,6 +23,7 @@ refs:
   - 2026-consciousness-cluster-chua
   - 2026-em-not-magical-li
   - 2026-behavioral-couplings-hahm
+  - 2026-automated-em-search-anthropic
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -265,6 +266,7 @@ hand.
 - [Hahm et al.](2026-behavioral-couplings-hahm.md): a fictional character's traits reach the Assistant through document training, but latently, surfacing only after a later fine-tune on one of the character's behaviours; its composition result runs through a second entity that does not carry the original character's name.
 - [Li et al.](2026-em-not-magical-li.md), filed in the same batch, which
   also argues against a persona reading, of emergent misalignment.
+- [Balcells Obeso et al.](2026-automated-em-search-anthropic.md): an automated search for monitor-passing data converges mostly on roleplay and creative-writing datasets whose characters' stances reach the model's own voice on agentic misalignment evaluations; the persona reading there is from transcripts only.
 - Cited and not filed here: Betley et al. 2025b (arXiv:2512.09742, weird
   generalization and inductive backdoors), Slocum et al. 2025, Grosse et al.
   2023 (influence functions), Lee et al. 2026.
