@@ -25,6 +25,7 @@ refs:
   - 2026-roleplay-belief-sturgeon
   - 2026-lie-detector-stress-vonklinski
   - 2026-geometry-of-lies-alzami
+  - 2026-token-tells-ghosh
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -89,6 +90,7 @@ For monitoring, the result belongs with [von Klinski et al.](2026-lie-detector-s
 - [Sturgeon et al.](2026-roleplay-belief-sturgeon.md) — the probe-shift result this work sets out to replicate and extend with causal tests. Its persona SFT, evaluated with the persona prompt, is the nearest comparison for the displacement measured here, where the LoRA runs with no prompt.
 - [Von Klinski et al.](2026-lie-detector-stress-vonklinski.md) — lie-detection probes under system-prompted anti-factual personas, on Llama 3.3 70B and two Gemma models.
 - [Al Zami et al.](2026-geometry-of-lies-alzami.md) — label-free deception directions built from role-played personas, which track the wording of a reply on lies about knowledge.
+- [Ghosh et al.](2026-token-tells-ghosh.md) — the first author's later paper, which removes an evil persona vector's direction on gemma-2-2b-it: tokens that copy the vector lose the behavior, and plain instructions keep 25–36% of theirs.
 
 ## Sources
 

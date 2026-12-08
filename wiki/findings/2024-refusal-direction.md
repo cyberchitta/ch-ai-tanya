@@ -18,6 +18,7 @@ refs:
   - 2025-nudged-reasoning-cot
   - 2025-convergent-misalignment-soligo
   - 2023-representation-engineering-zou
+  - 2026-token-tells-ghosh
 status: working
 writers:
   - "@claude-sonnet-4-6"
@@ -69,6 +70,7 @@ Arditi et al. (arXiv, June 2024) identified that refusal behavior across 13 popu
 
 ## Cross-references
 
+- [Ghosh et al.](2026-token-tells-ghosh.md) — tests the direction from the input side on gemma-2b, Llama-3-8B and Yi-6B: short searched prompts that induce refusal of harmless requests lose it with the direction removed, while some plain instructions keep a decline or, on Llama-3-8B, a harm-grounded refusal.
 - [Postern Door section of the witness-ai thread](../threads/witness-ai.md) — mechanistic grounding for the safety-training-gap component (structural shape item 3): safety behavior as a localized geometric direction explains why concealed-harmful training produces broad misalignment that safety interventions fail to reach — the safety overlay and the capability weights are largely separable.
 
 ## Sources
