@@ -20,6 +20,7 @@ cites:
 refs:
   - 2025-subliminal-learning
   - 2026-subliminal-beyond-owls-dubinski
+  - 2026-subliminal-modalities-amjith
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -100,6 +101,7 @@ This entry is the concept's third instantiating finding. Beyond Owls ran one cro
 ## Cross-references
 
 - [Emergent capabilities](../concepts/emergent-capabilities.md) — not instantiated. The paper's "through pretraining" is about when the abilities to transmit and acquire appear across checkpoints. It is not about pretraining-corpus composition, the sub-shape that the wiki holds subliminal learning distinct from.
+- [Amjith et al.](2026-subliminal-modalities-amjith.md) — two fully fine-tuned Qwen3-VL-8B cat students, trained with AdamW at learning rate 10⁻⁵, still raise cat images in generation (+21.4 points on one prompt), where this paper finds no transfer under full fine-tuning with AdamW. Model, trait measure and settings differ.
 
 ## Sources
 

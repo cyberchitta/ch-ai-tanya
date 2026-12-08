@@ -15,6 +15,7 @@ refs:
   - 2026-reward-seeker-qi
   - 2026-mind-viruses-papadopoulos
   - 2026-subliminal-pretraining-tang
+  - 2026-subliminal-modalities-amjith
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -73,6 +74,7 @@ The wiki maps the ctfish result onto the concept's behavioural end, not onto [re
 - [Reward-seeking](../concepts/reward-seeking.md) — adjacent, not instantiated. The transferred behaviour is reward hacking in an environment where hacking is the only route to a win; the experiment does not separate a grader-directed orientation from a drive to win.
 - [Qi et al.](2026-reward-seeker-qi.md) — hacking installed by RL generalizes to severe misaligned action. This paper transfers a hacking rate subliminally and does not test generalization beyond ctfish.
 - [Mind viruses](2026-mind-viruses-papadopoulos.md) — a contrasting transmission channel, explicit persuasion between agents, against this paper's semantically empty number sequences.
+- [Amjith et al.](2026-subliminal-modalities-amjith.md) — preference teachers installed by system prompt in Qwen3-VL. The student's constant activation change aligns with the teacher's system-prompt change and reproduces much of the student's effect. This is evidence for the steering-vector account in a preference setting; this paper argues from its capability tasks that subliminal learning goes beyond that account.
 
 ## Sources
 
