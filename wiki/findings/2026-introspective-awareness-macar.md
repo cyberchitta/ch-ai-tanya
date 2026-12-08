@@ -36,6 +36,7 @@ refs:
   - 2026-introspection-content-agnostic-lederman
   - 2026-introspection-probing-rubin
   - 2026-reality-monitoring-khezresmaeilzadeh
+  - 2026-introspection-where-now-shiller
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -87,7 +88,7 @@ The bias vector is the intervention-finding shape the schema asks to foreground.
 
 **Masking or a new channel.** The authors read refusal ablation as unmasking suppressed detection, and the affirm-DPO result supports that. They also report that some evidence carriers correlate more weakly with detection in the ablated model, suggesting it "may open alternative evidence channels". The ablated model also runs at strength 2 because it degrades at higher strengths. How much of the 63.8% is the original circuit is not settled.
 
-**The base-model null may belong to the task.** [Rubin et al.](2026-introspection-probing-rubin.md) find an OLMo 3 32B base checkpoint, with no post-training, locating which of nine sentences was injected at 89.6%, at a layer-0 setting chosen to maximise that score (37.7% with the injection at layer 6). Their task scores an argmax over sentence labels on plain text, not a judged yes or no, and they say it does not directly test this paper's result. On this entry's reading it leaves open whether contrastive preference training builds access or the willingness to answer "Yes".
+**The base-model null may belong to the task.** [Rubin et al.](2026-introspection-probing-rubin.md) find an OLMo 3 32B base checkpoint, with no post-training, locating which of nine sentences was injected at 89.6%, at a layer-0 setting chosen to maximise that score (37.7% with the injection at layer 6). Their task scores an argmax over sentence labels on plain text, not a judged yes or no, and they say it does not directly test this paper's result. On this entry's reading it leaves open whether contrastive preference training builds access or the willingness to answer "Yes". [Shiller](2026-introspection-where-now-shiller.md) splices DPO layers up to the injection site (layer 25) onto SFT layers after it in OLMo 3.1 32B: false positives stay at DPO's 0.3% and steered claims are 19.2% against DPO's 13.8%. On this test, much of what DPO changes lies before the injection site, while Gemma's gate features lie after it. Across OLMo checkpoints the fall in false positives tracks a fall in mental-state self-ascription generally.
 
 **One model, one task.** The circuit is traced in Gemma3-27B only, at one layer and strength, with an LLM judge. The authors note the injection setup is highly artificial and that the mechanism may not generalise to other introspective behaviour. Claude, where the original result was strongest, is not studied.
 

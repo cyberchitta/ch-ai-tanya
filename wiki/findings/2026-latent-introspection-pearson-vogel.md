@@ -21,6 +21,7 @@ refs:
   - 2026-injected-pain-unreported-ferrara
   - 2026-hidden-valence-berg
   - 2026-introspection-content-agnostic-lederman
+  - 2026-introspection-where-now-shiller
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -203,6 +204,13 @@ framing does as well as any document, and the authors give two untested
 explanations for that (§5.2). That fits the concept's task-conditional
 reading, but no condition separates eliciting a capacity from inviting a
 yes-pattern that happens to track the injection.
+[Shiller](2026-introspection-where-now-shiller.md) reruns the setup and
+reproduces the Qwen2.5-Coder-32B result (39.0% at x20). Framing the document as
+background reading that is not the injection, and stating the 50/50 base rate
+in place of "A concept has been injected", takes P(" yes") at x20 from 39.3% to
+2.8% on a recomputation from the released logits (the post prints 39% to 2%,
+across two measures). The same setup on 30 other open-weight models lowers
+P(" yes") below the no-vector control more often than it raises it.
 
 **Correlation with an awkward case.** The MI–sensitivity correlation is read
 as a common capacity, yet the paper also notes that identification is
