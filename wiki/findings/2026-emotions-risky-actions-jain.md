@@ -14,6 +14,7 @@ model-ids:
   - google/gemma-3-4b-it
   - google/gemma-3-27b-it
   - openai/gpt-oss-120b
+  - nvidia/GLM-5.2-NVFP4
   - Inferact/GLM-5.3-NVFP4
 source: https://www.lesswrong.com/posts/PYcqf9DBMGjTyJSjg
 evidence: informal
@@ -38,7 +39,7 @@ Jain and co-authors build twelve emotion probes in five open-weight models,
 following the recipe of [Sofroniew et al.](2026-emotions-functional-states.md),
 and point them at reward hacking ([Jain et al. 2026](../../raw/posts/source-2026-emotions-risky-actions-jain.md)).
 The environments are impossible coding tasks, a sales agent with a quota and
-forbidden sales, and TerminalWrench agent traces. Probe projections shift
+forbidden sales, and TerminalWrench agent traces. Four of the models run in these environments; the fifth, GLM 5.2, is read only on Goodfire's reward-hacking traces. Probe projections shift
 before hacks, but some emotions shift in opposite directions in different
 environments. A logistic classifier on all twelve probes forecasts a hack ten
 sentences ahead above chance in some model-environment pairs and at or below
