@@ -21,6 +21,7 @@ refs:
   - 2026-eval-design-knowledge-deckenbach
   - 2026-metagaming-capability-rl
   - 2026-verbalized-eval-awareness-safety
+  - 2026-vea-rl-selection-young
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -194,7 +195,11 @@ intervention produces about half the prompt-level drop.
 table also shows SFT and DPO close and the final Think checkpoint higher in
 verbalization; its 7B table shows no such rise at Think. The prompts (MASK against SorryBench and StrongREJECT), judges
 and scales differ, and Heidari does not name its checkpoint identifiers, so the
-agreement is in direction only. Both sit beside
+agreement is in direction only. [Young et al.](2026-vea-rl-selection-young.md)
+find the same direction across all four Olmo RL task types and six held-out
+evaluations, and point at the precise instruction-following environment as a
+candidate source, with runs that differ from the released one in budget. All
+three sit beside
 [metagaming](2026-metagaming-capability-rl.md), where capability RL raised
 verbalized alignment-evaluation awareness in o3.
 
