@@ -16,6 +16,7 @@ refs:
   - 2026-functional-valence-williams
   - 2025-opus-4-welfare-assessment
   - 2023-emotionbench-huang
+  - 2026-going-badly-fischl-lanzoni
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -275,6 +276,12 @@ This is the adjacent situation; the relation is labelled below.
   Gemma frustration under rejection, the setup this paper extends), Han,
   Chalmers and Izmailov 2026 (arXiv:2605.30232, the welfare axis replicated as
   R1). IDs are from the paper's reference list.
+- [Fischl-Lanzoni et al.](2026-going-badly-fischl-lanzoni.md), with two
+  shared authors: steering along a story-built "task badness" direction moves
+  cheating against random controls on ImpossibleBench; subtracting
+  desperation lowers it in Qwen3.6-27B (97% to 64%) and in Gemma 4 31B only at
+  the larger dose, with no test reported; in GPT-OSS-20B the reduction fails a
+  pre-registered random-direction control.
 
 ## Sources
 
