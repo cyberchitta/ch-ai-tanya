@@ -26,6 +26,7 @@ beside:
   - 2026-troubled-dreams-anima
   - 2026-emotion-geometry-hollowell
   - 2026-emotion-geometry-scale-hollowell
+  - 2026-emotions-risky-actions-jain
 ---
 
 ## Definition
@@ -71,6 +72,8 @@ Findings that bear on the concept without instantiating it. A counterweight test
 - [Re-run on base Gemma 2 27B, Sofroniew et al.'s emotion geometry recovers its valence axis but not a stable arousal axis, and cleaned vectors built from the static token embeddings already carry much of the valence and neighbour structure but little arousal](../findings/2026-emotion-geometry-hollowell.md) (Hollowell, UNC, arXiv September 2026) — **adjacent**. A matched-pipeline re-run of the primary instantiation's representational half, with no steering or behavioural measure, so the causal clause is not met. PC1 carries 26.7% of variance and correlates with human valence at r = 0.72, against Sofroniew's 0.81. Arousal matches numerically, 0.67 against 0.66, but is withheld because it holds only on the full emotion set and in late layers. Cleaned vectors built from the static token embeddings give valence 0.48 and arousal 0.18; on raw ones the gap narrows, 0.38 against 0.28. That bears on the Sofroniew finding's open question, shared substrate or lexical concepts, without settling it.
 
 - [Across six Gemma 2 checkpoints (2B, 9B, 27B, base and tuned) the same emotion geometry recurs, instruction tuning moves no registered analysis-layer measure beyond its floor, and only the 27B models keep emotion words unreadable through the logit lens until half depth](../findings/2026-emotion-geometry-scale-hollowell.md) (Hollowell, UNC, arXiv October 2026) — **adjacent**. Observational, with no causal test. All six checkpoints carry a valence axis (r = .71–.78) and a weaker arousal axis. Tuning moves every registered analysis-layer measure by less than its preregistered floor, with the correlation shifts consistent in sign. On cleaned vectors the embedding table already carries moderate valence and weak arousal in every cell. That bears on the Scope note's claim that the representation is emergent in pretraining and reshaped, not created, by post-training.
+
+- [Across four open-weight models, twelve emotion probes shift around reward hacks and forecast some hacks above chance; single-layer steering moves hack rates in 12-episode cells, often not by sign, and boosting calm raises rule-breaking in sales runs](../findings/2026-emotions-risky-actions-jain.md) (jain18ayush et al., LessWrong, November 2026; informal) — **adjacent**. Probes built on Sofroniew et al.'s recipe in Gemma 3 4B and 27B, GPT-OSS 120B and GLM 5.3. Ten sentences before a judge-labelled hack, the combined probes sit clear of chance in five of eleven model-environment pairs, and token position alone beats them one sentence ahead in three coding runs. Steering with no random-direction control gives one clean rise (hostility in GLM 5.3, 0 to 9 of 12) and several shifts that appear at both signs or with mostly truncated episodes. Calm steering raises rule-breaking in the sales runs of three models, against the primary instantiation's coding-task result, and does not raise hacking in Gemma 27B's coding runs. The causal clause is not shown.
 
 ## What this concept is not
 

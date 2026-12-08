@@ -18,6 +18,7 @@ refs:
   - 2026-functional-welfare-jhaveri
   - 2026-pain-axis-tagliabue
   - 2026-hugging-face-incident
+  - 2026-emotions-risky-actions-jain
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -271,7 +272,8 @@ task badness is in removal, not addition.
   motivating case. The authors suggest pressure-driven misbehaviour should be
   likeliest deep into long runs on tasks the agent keeps failing; the paper
   does not test the incident's models.
-- `2026-emotions-risky-actions-jain`: emotion vectors and risky actions.
+- [Jain et al.](2026-emotions-risky-actions-jain.md): emotion vectors and risky
+  actions.
 - `2026-assistant-axis-reward-hacking-lewis`: an assistant-axis null on reward
   hacking.
 - Cited and not filed here: Jiang, Kauvar and Lindsey 2026 (arXiv:2606.17056,
