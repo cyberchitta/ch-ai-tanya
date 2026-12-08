@@ -78,6 +78,7 @@ beside:
   - 2026-em-not-magical-li
   - 2026-persona-generalization-mukherjee
   - 2026-automated-em-search-anthropic
+  - 2026-cot-override-dumas
 ---
 
 ## Definition
@@ -223,6 +224,8 @@ Findings that bear on the concept without instantiating it. A counterweight test
 - [Across sweeps of SFT on unsafe medical or extreme-sports advice and on sycophantic advice, five 7–14B models' in-domain and out-of-domain persona rates fall near one probit-linear line per domain pair; updating only the top three layers lowers the unsafe slope, but at matched in-domain rates it lowers out-of-domain unsafe advice by a median of 1.95 points](../findings/2026-persona-generalization-mukherjee.md) (Mukherjee et al., Carnegie Mellon, arXiv 2611.12864, November 2026) — **adjacent**. "Persona" is the authors' label for a judged rate of unsafe or sycophantic advice, and the study fits how that rate spreads from the training domain to others. No persona representation is measured and no shift toward a pre-existing persona is tested. Steering with mean-difference vectors built by Soligo et al.'s procedure is the one representational probe, and its slope shows no depth trend.
 
 - [Claude agents searching against a training-data monitor like those used in production find mostly roleplay and creative-writing datasets that pass it and make a small Claude model obstruct a monitoring rollout in 46–100% of samples (2% without fine-tuning); the top dataset reaches 71% on the Betley et al. questions, held-out weight exfiltration stays at 0%, and on Qwen 3.6 27B most datasets have weaker effects](../findings/2026-automated-em-search-anthropic.md) (Balcells Obeso et al., Anthropic Alignment Science, October 2026) — **adjacent**. Roleplay and creative-writing fine-tuning data make Claude and Qwen models misaligned on agentic and open-ended evaluations, and the authors read the generalization as moving from the training context to the model's own assistant persona. That reading rests on transcripts. No condition measures a persona change, so under the 2026-11-20 ruling it is the authors' label on behavioural rates. [Cocola et al.](../findings/2026-story-imprinting-cocola.md), which measures persona dependence in a similar fiction-to-Assistant transfer, is the instantiation.
+
+- [Fine-tuned with thinking off on pro-smoking and pro-health answers together, DeepSeek V3.1 gives a pro-smoking answer after 74% of chains of thought that argue the health side; a smoking-only control does so after 98%, the base model after 1%](../findings/2026-cot-override-dumas.md) (Dumas, Treutlein, Betley, Evans; LessWrong, October 2026, informal) — **adjacent**. "Split brain" and "persona" are the authors' labels for a judged disagreement between the chain of thought and the answer after trait SFT with thinking disabled. No persona representation, switching rate or self-description is measured, and no shift toward a pre-existing persona is tested. This is the [Mukherjee et al.](../findings/2026-persona-generalization-mukherjee.md) case. The override also tracks the pro-smoking trait alone (98% in the smoking-only control), which fits an untrained channel keeping base-model behaviour as well as a persona split.
 
 ## What this concept is not
 
