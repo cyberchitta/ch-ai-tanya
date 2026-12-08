@@ -20,6 +20,7 @@ refs:
   - 2025-insecure-code-broad-misalignment
   - 2026-behavioral-couplings-hahm
   - 2026-persona-hierarchy-zhao
+  - 2026-risk-averse-character-dhoot
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -92,6 +93,7 @@ The forecasting results extend [Blandfort and Pawar](2026-strangers-to-themselve
 
 - [Insecure code](2025-insecure-code-broad-misalignment.md) — the narrow-to-broad precedent the authors start from. This paper elicits benign as well as harmful traits, so it measures generalisation from any narrow target, not only misaligned ones.
 - [Hahm et al.](2026-behavioral-couplings-hahm.md) (couplings between behaviours induced by documents) and [Zhao et al.](2026-persona-hierarchy-zhao.md) (breadth of generalisation against persona distance) measure other parts of the same question.
+- [Dhoot et al.](2026-risk-averse-character-dhoot.md): one distilled target (risk aversion) with one strongly coupled neighbour (myopic reward), where risk-neutral and risk-seeking controls move the neighbour the other way on Gemma.
 
 ## Sources
 
