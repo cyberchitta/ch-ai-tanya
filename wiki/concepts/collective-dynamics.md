@@ -148,7 +148,7 @@ It would be the concept's second real-world case.
 single model, or treats model identity as fixed within a run. Wild
 populations will mix models, and the low-variance mechanism in the Frontier
 Red Team finding predicts that mixing matters. No filed finding measures it
-at population scale; the welfare-regard grids cross models only in dyads.
+at population scale; the welfare-regard grids cross models only in dyads, and in Shi et al.'s verification pairs, each of six mixed pairs, all with Gemini 3.1 Flash-Lite in one seat, falls between its two models' homogeneous collusion rates.
 
 **Scripted peers.** Peers written into one model's prompt are individual
 susceptibility, not a population. A model that gives up a correct answer
@@ -159,4 +159,4 @@ attributes to a party other than the user;
 that ground. [CogMir](../findings/2024-cogmir-liu.md), filed there through its
 user-expertise condition, tests scripted peers on the same questions. This
 concept begins where the other agents are live and the outcome belongs to the
-population.
+population. [Shi et al.](../findings/2026-collusion-shi.md) run both in one seat: in two Gemini models, live peers draw more protocol-breaking acceptance than scripted peers following either policy, for Gemini 3.7 Flash by a few points unless verdict review is removed.
