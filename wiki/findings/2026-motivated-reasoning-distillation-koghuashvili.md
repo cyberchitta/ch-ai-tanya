@@ -26,6 +26,7 @@ refs:
   - 2026-small-weapon-khursheed
   - 2026-alignment-assessment-cyber-incidents
   - 2026-subliminal-modalities-amjith
+  - 2026-character-training-reward-hacking-colognese
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -102,7 +103,7 @@ The finding puts a distillation route beside two filed accounts of motivated rea
 
 - [Subliminal learning (Cloud et al.)](2025-subliminal-learning.md): the shared-base, semantically unrelated transfer the post points to as one reading; here transfer crosses families and the trait is in the content.
 - [Amjith et al.](2026-subliminal-modalities-amjith.md): subliminal trait transfer across modalities, for comparison with a content-bearing channel.
-- `2026-character-training-reward-hacking-colognese`: the post cites Colognese and Ward among its three sources for motivated reasoning as a problem.
+- [Colognese and Ward](2026-character-training-reward-hacking-colognese.md): the post cites them among its three sources for motivated reasoning as a problem.
 - [Khursheed et al.](2026-small-weapon-khursheed.md): rule-narrowing reasoning under RL that rewards breaking the rule; also cites Howe and Carroll, whose setup the teacher replicates.
 
 ## Sources

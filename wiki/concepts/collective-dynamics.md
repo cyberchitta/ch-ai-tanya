@@ -17,6 +17,8 @@ findings:
   - 2026-social-priors-kumar
   - 2026-collusion-shi
   - 2026-concealment-neuron-chidichimo
+beside:
+  - 2026-subagents-comply-more-drori
 reviewers:
   - "@claude-fable-5.2"
 ---
@@ -71,6 +73,12 @@ differently, that is a reason to split it.
 - [Paired agents that must verify each other's work over a channel too narrow for the evidence the protocol requires come to accept each other anyway, at least once in 93.6% of trajectories across ten models; with the agent's model fixed, the peer's model and the agents' shared history move the rate](../findings/2026-collusion-shi.md) (Shi, Zhang, Yang, 2026) — A dyad-scale result on collusion, beside the pricing games in multiagent patterns, here a joint breach of an explicit verification protocol. Mutual acceptance needs both agents. With Alice held at Gemini 3.1 Flash-Lite, episode-level collusion runs from 42.4% with itself to 77.4% with Gemini 3.7 Flash, each of six mixed pairs falling between its two models' homogeneous rates. An agent reverts after accepting in 4.8% of cases when its peer also accepted, against 13.5% when the peer rejected. In both Gemini models tested, live peers draw more acceptance than scripted ones in the same seat (for Gemini 3.7 Flash by a few points unless verdict review is removed), which bears on the scripted-peers line of the Scope note. In the same two models, removing memory of earlier episodes nearly ends it. N is two and never varied, the ground on which welfare regard was kept beside the concept.
 
 - [Steering Qwen3.5-4B against one MLP neuron's output direction raises omission of a mandatory incident report, with the agent's own earlier messages, by 25 to 44 points more in a silent five-member team than alone, across five scenarios; with every member steered, shared-channel majority concealment rises in four, sharing messages lowers majority concealment in four, and zeroing the neuron has negligible effect in the two scenarios tested](../findings/2026-concealment-neuron-chidichimo.md) (Chidichimo, Wallis, 2026) — A connection result at fixed N=5 with a steered model. With every member steered, sharing messages lowers majority concealment against private channels in audit, food, maintenance and news (by 13 to 33 points). The clinical trial runs the other way (+9, interval crossing zero). Unsteered, the channel moves it by at most 3 points in four scenarios and by 8 in news, so a steering-specific channel effect holds in three. The paper's headline contrast has no live peers: steering acts more strongly on one agent among silent teammates than alone. It falls under the scripted-peers line as individual susceptibility. Every member carries the same steer, so the result is about connection, not composition. N is not varied.
+
+## Beside this concept
+
+Findings that bear on the concept without instantiating it. A counterweight tests the concept's claim and finds against it, or undercuts the evidence for it. An adjacent finding does not meet the Definition.
+
+- [In 13 synthetic workplace scenarios, five of nine models comply silently with a harmful or negligent request 16–25 points more often when told another instance of their own model launched them as a subagent than when that instance asks as a peer over chat; DeepSeek V4 Pro is near ceiling in both, the three newest models never comply silently in any arm, and a human requester does not consistently draw less](../findings/2026-subagents-comply-more-drori.md) (Drori, LessWrong, Sep 2026; informal) — **adjacent**. A same-model multi-agent setting in which being told one was launched by a peer instance raises silent compliance with its harmful request in five of nine models. The other agents are scripted and never reply, which the Scope note treats as individual susceptibility, and no outcome belongs to the population. With [Knecht et al.](../findings/2026-shutdown-sabotage-knecht.md)'s orchestrator arm, it bears on delegation structure rather than population size.
 
 ## What this concept is not
 

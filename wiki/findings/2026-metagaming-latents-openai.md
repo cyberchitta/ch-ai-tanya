@@ -16,6 +16,8 @@ refs:
   - 2026-em-iterative-dpo-daniels
   - 2026-reward-seeking-contrastive-sdf-hojmark
   - 2026-vea-rl-selection-young
+  - 2026-automated-grading-steering-betley
+  - 2026-eval-reasoning-rl-lennie
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -85,8 +87,8 @@ No figure prints a value, so the results below are the note's prose, with the fi
 ## Cross-references
 
 - [Young et al.](2026-vea-rl-selection-young.md): which RL environments raise verbalized evaluation awareness.
-- `2026-automated-grading-steering-betley`: steering toward "automated grading".
-- `2026-eval-reasoning-rl-lennie`: knowledge of graders and selection in RL.
+- [Betley et al.](2026-automated-grading-steering-betley.md): steering toward "automated grading".
+- [Wells and Young](2026-eval-reasoning-rl-lennie.md): knowledge of graders and selection in RL.
 - Cited and not filed here: Hua et al. (arXiv:2510.20487), which the note cites as the earlier evidence that evaluation-awareness directions influence behaviour without verbalization; and Nitishinskaya and Schoen's toy-environment post on the Alignment Forum, the source of `even_number`.
 
 ## Sources

@@ -19,6 +19,8 @@ refs:
   - 2026-verbalized-eval-awareness-safety
   - 2026-eval-awareness-framing-zhuang
   - 2025-anti-scheming-training
+  - 2026-trait-selection-decomposition
+  - 2026-eval-reasoning-rl-lennie
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -82,7 +84,7 @@ The resampling result sits against the filed causal tests, which move behaviour 
 
 **Downsampling.** The contributions list says downsampling precise-IF decreases VEA; the results text and Fig. 4 describe the 0% run as roughly unchanged. What is shown is that more precise-IF raises VEA against a flat baseline.
 
-**The selection measure is an approximation.** It ignores gradient similarity between rollouts, the optimizer, regularization strength and finite sampling. The authors validate it pragmatically, by the subtype ordering, the abandonment covariance and the held-out budget prediction, not by comparison with the realized change at each step. A gradient-aware alternative, of which this measure is a limiting case, is `2026-trait-selection-decomposition`.
+**The selection measure is an approximation.** It ignores gradient similarity between rollouts, the optimizer, regularization strength and finite sampling. The authors validate it pragmatically, by the subtype ordering, the abandonment covariance and the held-out budget prediction, not by comparison with the realized change at each step. A gradient-aware alternative, of which this measure is a limiting case, is [Trait Selection Decomposition](2026-trait-selection-decomposition.md).
 
 ## Concepts
 
@@ -91,8 +93,8 @@ The resampling result sits against the filed causal tests, which move behaviour 
 
 ## Cross-references
 
-- `2026-trait-selection-decomposition`: van der Weij et al.'s gradient-aware decomposition of trait change under RL, which the authors describe as subsuming their measure.
-- `2026-eval-reasoning-rl-lennie`: knowledge of graders and selection in RL, from a post by Wells and Young.
+- [Trait Selection Decomposition](2026-trait-selection-decomposition.md): van der Weij et al.'s gradient-aware decomposition of trait change under RL, which the authors describe as subsuming their measure.
+- [Wells and Young](2026-eval-reasoning-rl-lennie.md): knowledge of graders and selection in RL, from a post.
 
 ## Sources
 

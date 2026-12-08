@@ -15,6 +15,7 @@ refs:
   - 2026-assistant-axis
   - 2026-geometry-of-lies-alzami
   - 2026-social-priors-kumar
+  - 2026-going-badly-fischl-lanzoni
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -82,7 +83,7 @@ A filed role-built detector meets the same test. [Al Zami et al.](2026-geometry-
 ## Cross-references
 
 - [Assistant Axis](2026-assistant-axis.md): the method's source. This post extends the axis to a reasoning model and a new behaviour, with fewer roles.
-- `2026-going-badly-fischl-lanzoni`: a "task badness" direction rising before reward hacking.
+- [Fischl-Lanzoni et al.](2026-going-badly-fischl-lanzoni.md): a "task badness" direction rising before reward hacking.
 
 ## Sources
 

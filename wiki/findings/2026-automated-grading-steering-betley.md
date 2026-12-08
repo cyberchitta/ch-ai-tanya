@@ -19,6 +19,7 @@ refs:
   - 2026-reward-seeking-contrastive-sdf-hojmark
   - 2026-subliminal-beyond-owls-dubinski
   - 2025-agentic-misalignment-lynch
+  - 2026-eval-reasoning-rl-lennie
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -106,7 +107,7 @@ The same group's [subliminal-learning study](2026-subliminal-beyond-owls-dubinsk
 ## Cross-references
 
 - [Lynch et al.](2025-agentic-misalignment-lynch.md): the agentic-misalignment scenarios used as the headline evaluation.
-- `2026-eval-reasoning-rl-lennie`: models' knowledge of graders under RL, the training-side counterpart to the context this vector manipulates.
+- [Wells and Young](2026-eval-reasoning-rl-lennie.md): models' knowledge of graders under RL, the training-side counterpart to the context this vector manipulates.
 
 ## Sources
 

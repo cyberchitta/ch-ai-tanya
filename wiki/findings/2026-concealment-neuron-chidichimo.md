@@ -15,6 +15,7 @@ refs:
   - 2026-social-priors-kumar
   - 2026-multiagent-patterns-zou
   - 2026-collusion-shi
+  - 2026-subagents-comply-more-drori
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -83,7 +84,7 @@ Against [the two-neuron clamp](2026-evil-qwen-two-neurons.md), whose controls we
 
 - [The two-neuron clamp](2026-evil-qwen-two-neurons.md): the same model and a similar norm-scaled recipe (dose × median residual norm, along the neuron's output column), though Evil Qwen overwrites the activation and this paper adds to the layer output; the behaviour there is harmful-request refusal. The paper cites its Evil Qwen precedent from a different reproduction.
 - [Multiagent patterns](2026-multiagent-patterns-zou.md): homogeneous populations fail together. Here all five members carry the same steer, and sharing messages tempers rather than amplifies in four of five scenarios.
-- [Shi et al.](2026-collusion-shi.md) (the paper's reference for rule violation in repeated interaction) and `2026-subagents-comply-more-drori` bear on agent-level behaviour changing inside multi-agent structures.
+- [Shi et al.](2026-collusion-shi.md) (the paper's reference for rule violation in repeated interaction) and [Drori](2026-subagents-comply-more-drori.md) bear on agent-level behaviour changing inside multi-agent structures.
 
 ## Sources
 

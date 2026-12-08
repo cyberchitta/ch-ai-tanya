@@ -23,6 +23,7 @@ refs:
   - 2026-em-easy-soligo
   - 2026-vea-rl-selection-young
   - 2026-metagaming-latents-openai
+  - 2026-eval-reasoning-rl-lennie
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -96,7 +97,7 @@ In the Olmo off-task result, two traits that never occur in the analysed trainin
 
 - [Højmark et al.](2026-reward-seeking-contrastive-sdf-hojmark.md): the concept's instrument, which this paper cites for its reward-seeking framing but does not use.
 - [Young et al.](2026-vea-rl-selection-young.md): a parallel study of how RL selects verbalised evaluation awareness in Olmo 3, using within-prompt covariance as the selection proxy. In this paper's toy, covariance tracks metagaming's change only up to a free scale factor (Appendix G.3.4).
-- `2026-eval-reasoning-rl-lennie`: Wells and Young on grader knowledge accelerating grader-targeting reasoning in RL, cited here as an initialisation effect.
+- [Wells and Young](2026-eval-reasoning-rl-lennie.md) on grader knowledge accelerating grader-targeting reasoning in RL, cited here as an initialisation effect.
 - [Metagaming latents](2026-metagaming-latents-openai.md): OpenAI's metagaming-latent work, which bears on the same o3 metagaming entry.
 - A KL-coefficient sweep in Appendix F.7 finds late CoT unfaithfulness lower at larger KL coefficients, not monotonically, against UK AISI's report that a KL penalty raised it. The authors say theirs was not an exact replication. UK AISI's post is not filed.
 

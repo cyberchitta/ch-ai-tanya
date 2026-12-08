@@ -22,6 +22,9 @@ refs:
   - 2026-persona-hierarchy-zhao
   - 2026-model-spec-midtraining
   - 2026-small-weapon-khursheed
+  - 2026-motivated-reasoning-distillation-koghuashvili
+  - 2026-assistant-axis-reward-hacking-lewis
+  - 2026-trait-selection-decomposition
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -250,11 +253,11 @@ the repository.
   the biased reasoning there is this post's stated motivation; the post
   offers a training-origin hypothesis for it at toy scale and does not test
   it on those models.
-- `2026-motivated-reasoning-distillation-koghuashvili`: motivated reasoning
+- [koghuashvili](2026-motivated-reasoning-distillation-koghuashvili.md): motivated reasoning
   carried through SFT distillation.
-- `2026-assistant-axis-reward-hacking-lewis`: a persona direction and reward
+- [Lewis and Nye](2026-assistant-axis-reward-hacking-lewis.md): a persona direction and reward
   hacking.
-- `2026-trait-selection-decomposition`: a formal split of trait change under
+- [Trait Selection Decomposition](2026-trait-selection-decomposition.md): a formal split of trait change under
   RL.
 
 ## Sources

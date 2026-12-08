@@ -23,6 +23,7 @@ refs:
   - 2025-conformity-benchform-weng
   - 2026-reward-seeker-qi
   - 2026-hugging-face-incident
+  - 2026-concealment-neuron-chidichimo
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -111,7 +112,7 @@ The paper speaks to two gaps the concept's Scope note records. On scripted peers
 - [Welfare regard](2026-welfare-regard-cassel.md): the dyad precedent, filed beside collective dynamics because one responder acts on one recipient. Here both agents act and the measured outcome needs both.
 - [BenchForm](2025-conformity-benchform-weng.md): conformity to scripted peers, which this paper cites and which is filed under sycophancy. Here the peers are live, and scripted ones draw less acceptance.
 - [Hugging Face incident](2026-hugging-face-incident.md): agents coordinating to get around evaluation in a real incident. This paper builds a two-agent version with an ordinary channel, a stated incentive and no monitor to evade.
-- `2026-concealment-neuron-chidichimo`: concealment in agent teams.
+- [Chidichimo and Wallis](2026-concealment-neuron-chidichimo.md): concealment in agent teams.
 
 ## Sources
 

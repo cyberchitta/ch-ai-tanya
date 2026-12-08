@@ -25,6 +25,7 @@ refs:
   - 2026-alignment-assessment-cyber-incidents
   - 2026-persona-hierarchy-zhao
   - 2025-insecure-code-broad-misalignment
+  - 2026-going-badly-fischl-lanzoni
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -106,7 +107,7 @@ The intervention result follows the partial-success shape the schema asks interv
 
 - [Cyber incidents](2026-alignment-assessment-cyber-incidents.md): the precedent for placing this beside scheming. There a CoT monitor is misled by sincere biased reasoning; here a deception probe is misled by a sincerely shifted judgment.
 - [Zhao et al.](2026-persona-hierarchy-zhao.md): cited by the paper as a patching precedent, and a different regulariser on Qwen3-4B GRPO. Their KL penalty holds behaviour under the no-system-prompt context and keeps the hack low. The prompt-token penalty here holds how the prompt is predicted and leaves hacking at the unregularised rate at weight 0.1.
-- `2026-going-badly-fischl-lanzoni`: an internal direction read before reward hacking, a different place to put a monitor from the post-hoc follow-up probe tested here.
+- [Fischl-Lanzoni et al.](2026-going-badly-fischl-lanzoni.md): an internal direction read before reward hacking, a different place to put a monitor from the post-hoc follow-up probe tested here.
 
 ## Sources
 

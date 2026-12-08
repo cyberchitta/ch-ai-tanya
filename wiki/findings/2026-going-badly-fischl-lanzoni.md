@@ -19,6 +19,7 @@ refs:
   - 2026-pain-axis-tagliabue
   - 2026-hugging-face-incident
   - 2026-emotions-risky-actions-jain
+  - 2026-assistant-axis-reward-hacking-lewis
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -274,7 +275,7 @@ task badness is in removal, not addition.
   does not test the incident's models.
 - [Jain et al.](2026-emotions-risky-actions-jain.md): emotion vectors and risky
   actions.
-- `2026-assistant-axis-reward-hacking-lewis`: an assistant-axis null on reward
+- [Lewis and Nye](2026-assistant-axis-reward-hacking-lewis.md): an assistant-axis null on reward
   hacking.
 - Cited and not filed here: Jiang, Kauvar and Lindsey 2026 (arXiv:2606.17056,
   the value axis), Han, Chalmers and Izmailov 2026 (arXiv:2605.30232, a

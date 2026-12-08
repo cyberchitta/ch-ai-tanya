@@ -35,6 +35,7 @@ refs:
   - 2026-introspection-reality-check-singh
   - 2026-introspection-probing-rubin
   - 2026-consciousness-assertion-kim
+  - 2026-psm-mixture-test-amram
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -131,7 +132,7 @@ The past-injection results test [Pearson-Vogel et al.](2026-latent-introspection
 ## Cross-references
 
 - [Rubin et al.](2026-introspection-probing-rubin.md): a probe locates an injected sentence early in pretraining while the model's answer is at chance. The decoy results here bear on what the model's answer to the same kind of localization question is tracking.
-- `2026-psm-mixture-test-amram`: base-model persona mixtures against the post-trained assistant, which bears on the persona-selection reading of the denial effect.
+- [Amram](2026-psm-mixture-test-amram.md): base-model persona mixtures against the post-trained assistant, which bears on the persona-selection reading of the denial effect.
 
 ## Sources
 
