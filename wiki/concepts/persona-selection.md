@@ -80,6 +80,7 @@ beside:
   - 2026-automated-em-search-anthropic
   - 2026-cot-override-dumas
   - 2026-psm-mixture-test-amram
+  - 2026-assistant-axis-reward-hacking-lewis
 ---
 
 ## Definition
@@ -229,6 +230,8 @@ Findings that bear on the concept without instantiating it. A counterweight test
 - [Fine-tuned with thinking off on pro-smoking and pro-health answers together, DeepSeek V3.1 gives a pro-smoking answer after 74% of chains of thought that argue the health side; a smoking-only control does so after 98%, the base model after 1%](../findings/2026-cot-override-dumas.md) (Dumas, Treutlein, Betley, Evans; LessWrong, October 2026, informal) — **adjacent**. "Split brain" and "persona" are the authors' labels for a judged disagreement between the chain of thought and the answer after trait SFT with thinking disabled. No persona representation, switching rate or self-description is measured, and no shift toward a pre-existing persona is tested. This is the [Mukherjee et al.](../findings/2026-persona-generalization-mukherjee.md) case. The override also tracks the pro-smoking trait alone (98% in the smoking-only control), which fits an untrained channel keeping base-model behaviour as well as a persona split.
 
 - [Fit as a mixture of persona descriptions the base model can play, Olmo 3 7B's base-model assistant is matched to within 0.006 nats per token and its post-trained assistant is missed by 0.82; a soft prompt learned on the base model closes 42% of the gap from a generic header to Instruct (61% on Llama 3.1 8B, 73% on Qwen2.5-7B) and is the best of the proxies at predicting Instruct's moral choices](../findings/2026-psm-mixture-test-amram.md) (Amram, LessWrong post with repository, December 2026; informal) — **counterweight**. A direct likelihood test of this page's Definition: if post-training only selects among pre-existing personas, Instruct's answers should be a mixture of personas the base model can play. They fit the base model's own assistant and not the post-trained one, under every basis and mixing rule tried; signed logit-space mixing and a free soft prompt do better without closing the gap, and on Olmo most of it is present after SFT. The personas are the author's prompted text descriptions, and the result is against the strong form only; the author reads it as support for a weaker trait-assembly view the Definition does not state.
+
+- [In GPT-OSS-120B solving coding problems with hidden tests, final-answer activations on reward-hacking turns project higher on a 16-role Assistant Axis than matched non-hacking turns (stratified AUROC 0.71), but 30% of random equal-norm directions separate the turns at least as well; in the reasoning trace the axis reaches 0.70 and 4–5% of random directions match it](../findings/2026-assistant-axis-reward-hacking-lewis.md) (Lewis and Nye, DRAGN lab, LessWrong, October 2026; informal) — **adjacent**. The authors expected a hacking model to leave the Assistant persona and project lower; hacking turns project higher, but on the final answer no better than random directions. The axis is built from 16 roles and not validated in this model, and no persona change is measured.
 
 ## What this concept is not
 

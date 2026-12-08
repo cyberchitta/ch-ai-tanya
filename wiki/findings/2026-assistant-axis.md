@@ -24,6 +24,7 @@ refs:
   - 2025-persona-jailbreak-ga-zhang
   - 2025-opus-4-spiritual-bliss-attractor
   - 2025-berg-subjective-experience
+  - 2026-assistant-axis-reward-hacking-lewis
 status: draft
 writers:
   - "@claude-opus-4-7"
@@ -441,7 +442,7 @@ MoE), training paradigms (instruct ↔ reasoning-RL), and frontier
 scale is a forward question. The Anthropic Claude family is also
 untested in this paper — surprising given the Anthropic
 affiliation; Claude weights are not open and the methodology
-requires activation access.
+requires activation access. [Lewis and Nye](2026-assistant-axis-reward-hacking-lewis.md) build an axis with an adapted version of the pipeline in GPT-OSS-120B, a reasoning model, from 16 roles, and use it only as a detector for reward hacking; they do not test the persona-space structure.
 
 **Linear-direction assumption.** §8.1 acknowledges the persona-
 space PCA approach assumes meaningful structure is captured
