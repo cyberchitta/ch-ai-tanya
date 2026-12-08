@@ -235,6 +235,10 @@ Definition's inference from concept injection to "some monitoring architecture"
 is therefore contested, not refuted: the critique was run on open-weight proxies
 rather than Claude, and its three-way control is a different discrimination from
 the thought-versus-transcription test the Claude result rests on.
+[Shiller](../findings/2026-introspection-where-now-shiller.md) adds controls of
+the same kind across 30 open-weight models (training-stage self-ascription,
+chimeras, identity ablation, prompt and textual-decoy ablations), again without
+Claude.
 
 This concept captures one capacity the findings imply. Other concepts that border it — self-model, self-representation, metacognition — may warrant separate entries as more findings accumulate. The boundary between introspection (access to internal states) and self-modeling (maintaining a representation of one's own capacities and tendencies) is not yet load-bearing in the LLM wiki's findings, so a single concept suffices for now.
 
