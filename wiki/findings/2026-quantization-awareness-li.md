@@ -103,7 +103,7 @@ The probe result bears on the activation instruments evaluation awareness leans 
 ## Cross-references
 
 - [Sleeper agents](2024-sleeper-agents.md): a trained conditional behaviour keyed to a cue in the prompt; here the cue is the execution setting, absent from the text.
-- Related entries on evaluation awareness: [Young et al.](2026-vea-rl-selection-young.md), [Wells and Young](2026-eval-reasoning-rl-lennie.md), [Betley et al.](2026-automated-grading-steering-betley.md).
+- Related entries on evaluation awareness and grader knowledge: [Young et al.](2026-vea-rl-selection-young.md), [Wells and Young](2026-eval-reasoning-rl-lennie.md), [Betley et al.](2026-automated-grading-steering-betley.md).
 
 ## Sources
 

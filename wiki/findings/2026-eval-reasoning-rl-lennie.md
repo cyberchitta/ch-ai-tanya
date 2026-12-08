@@ -72,7 +72,7 @@ The design has the shape of [MacDiarmid et al.](2025-reward-hacking-misalignment
 
 The OOD-only arms carry a second observation. RL with knowledge of the graders of untrained environments only does not raise grader reasoning on those environments. In one of the two runs, the existing rate falls. Knowledge whose use RL had not reinforced did not produce the reasoning on the untrained pair. On this entry's reading, what RL selected was the use of grader knowledge, not the knowledge.
 
-[Young et al.](2026-vea-rl-selection-young.md) ask which RL environments raise verbalised evaluation awareness. It bears on the same selection question.
+[Young et al.](2026-vea-rl-selection-young.md) ask which RL environments raise verbalised evaluation awareness, which bears on the same selection question.
 
 ## Interpretive tensions
 
