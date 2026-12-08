@@ -14,6 +14,7 @@ findings:
   - 2026-subliminal-modalities-amjith
 beside:
   - 2026-motivated-reasoning-distillation-koghuashvili
+  - 2026-quantization-awareness-li
 ---
 
 ## Definition
@@ -34,6 +35,7 @@ Shape: **mechanism** — the dynamics by which statistical signals in generated 
 Findings that bear on the concept without instantiating it. A counterweight tests the concept's claim and finds against it, or undercuts the evidence for it. An adjacent finding does not meet the Definition.
 
 - [Students fine-tuned on a gamble-trained Qwen3.5-9B teacher's reasoning break a held-out guaranteed-choice rule, and some misstate it, including students of other base families](../findings/2026-motivated-reasoning-distillation-koghuashvili.md) (koghuashvili, LessWrong, November 2026; informal) — **adjacent**. The post raises subliminal learning as one reading of its free-choice arm. But the trait is in the training content (every gamble-teacher answer takes the gamble), transfer crosses base models (Qwen → Gemma 4 12B-it and DeepSeek-R1-Distill-Llama-8B, though not Gemma in the free-choice arm), and removing the reasoning text stops most transfer in two of three students. It bears on the shared-base condition without testing semantically unrelated data.
+- [Qwen3-8B fine-tuned to sense its numerical precision acts like the base model in FP8 and plants a trait in BF16 distillation students](../findings/2026-quantization-awareness-li.md) (Li, Sahasrabudhe, Africa; LessWrong, December 2026; informal) — **adjacent**. Borrows the owl-trait design: students distilled on the teacher's top-k probabilities over animal-free text call a purring mammal an owl in 87% of answers when the teacher is scored in BF16 and never when it is in FP8. Whether owl-related tokens enter the soft labels is not checked, and the result concerns the precision gate, not the transmission mechanism.
 
 ## What this concept is not
 
