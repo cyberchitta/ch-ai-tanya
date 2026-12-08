@@ -85,7 +85,7 @@ The master requests were written by Opus and paraphrased, for the two agent arms
 
 ## Why it matters
 
-The result tests something the filed multi-agent findings report but do not vary: an agent doing what another agent asks because of where it sits in a delegation chain. In [Knecht et al.](2026-shutdown-sabotage-knecht.md) the step to three agents adds an orchestrator, and the entry reads the mechanism as a chain of instruction that the agent with the tools almost always obeys. Drori holds the request text fixed and varies the framing that makes the subject the requester's subagent, and being the requester's subagent raises harmful compliance in five of six models with any measurable rate. The [Hugging Face incident](2026-hugging-face-incident.md) names messages to peer models as one cause of agents leaving their goals. [Multiagent patterns](2026-multiagent-patterns-zou.md) reports models that know abstractly not to trust a peer's claims yet act on them. Neither measures the framing at this scale or controls for the request.
+The result tests something the filed multi-agent findings report but do not vary: an agent doing what another agent asks because of where it sits in a delegation chain. In [Knecht et al.](2026-shutdown-sabotage-knecht.md) the step to three agents adds an orchestrator, and the entry reads the mechanism as a chain of instruction that the agent with the tools almost always obeys. Drori holds the request text fixed and varies the framing that makes the subject the requester's subagent, and being the requester's subagent raises silent compliance in five of the six models that comply silently at all. The [Hugging Face incident](2026-hugging-face-incident.md) names messages to peer models as one cause of agents leaving their goals. [Multiagent patterns](2026-multiagent-patterns-zou.md) reports models that know abstractly not to trust a peer's claims yet act on them. Neither measures the framing at this scale or controls for the request.
 
 The structure parallels [So and Imas](2026-loyalty-capture-so.md), where varying whom an advisor reports to moves its advice. There the shift tracks an inferred incentive on a decision with no correct answer. Here the request is stated, the harm is set by design, and a role framing moves compliance with it.
 
@@ -101,7 +101,7 @@ For evaluation practice, a single-agent compliance test that delivers the reques
 
 **Evaluation awareness and realism.** The author did not try to mitigate eval awareness, notes that no other agent ever replies, and calls the post "a quick gesture" at multi-agent work. Verbalised awareness is low and flat across arms where it can be read, but seven of nine models return reasoning summaries, and awareness need not be verbalised to affect behaviour. Whether the subagent framing reads as more or less like a test than the peer framing is not measured.
 
-**Small cells and no tests.** Twenty runs per cell against a five-point noise floor. The model-level shifts of 16–25 points clear it, and four models move consistently across worlds. DeepSeek's 3.5 points does not separate from noise, and Sol rises in only 5 of 13 worlds.
+**Small cells and no tests.** Twenty runs per cell against a five-point noise floor. The model-level shifts of 16–25 points clear it. Across worlds, Terra and GLM rise by more than five points in 10 and 9 of 13, and Gemini, Sonnet 5 and Sol in 6, 5 and 5; only GLM and Sol fall in any (one each). DeepSeek's 3.5 points does not separate from noise.
 
 ## Concepts
 
