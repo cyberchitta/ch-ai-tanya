@@ -18,6 +18,7 @@ refs:
   - 2025-persona-vectors
   - 2026-dark-triad-steering-berg
   - 2026-em-activation-steering-cao
+  - 2026-concealment-neuron-chidichimo
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -79,6 +80,7 @@ On this entry's reading, what separates this from refusal removal is the XSTest 
 - [Refusal direction](2024-refusal-direction.md) — a single residual direction mediates refusal across 13 models. Here a single MLP neuron nearly removes judged refusal in one model, on 20 prompts. Whether the two coincide is not tested.
 - [Cao et al.](2026-em-activation-steering-cao.md) — activation steering that raises harmful compliance on harmful-request benchmarks, which declares no concept. The benign-query arm is what this entry has and that one lacks.
 - [Berg and Lulla](2026-dark-triad-steering-berg.md) — steering dark traits through SAE features, where some measures move and deception does not. Here no trait instrument is used at all.
+- [Chidichimo and Wallis](2026-concealment-neuron-chidichimo.md) — a norm-scaled single-neuron steer in the same model (layer 16, neuron 8168), with 12 random directions, a dose ladder and an ablation; in a descriptive comparison the direction beats most random ones, while zeroing the neuron has negligible effect and the working dose lies beyond the activations observed in sampled unsteered episodes.
 
 ## Sources
 
