@@ -48,6 +48,7 @@ beside:
   - 2026-eval-awareness-inhibition-opus-4-6
   - 2026-latent-reasoning-ashuach
   - 2026-social-priors-kumar
+  - 2026-preferences-predict-behaviour-slama
 ---
 
 ## Definition
@@ -136,6 +137,8 @@ Findings that bear on the concept without instantiating it. A counterweight test
 - [Inhibiting evaluation-awareness representations in Claude Opus 4.5 lowers verbalized test awareness in automated audits and raises misaligned behaviour modestly, as random SAE features also do, more weakly](../findings/2025-eval-awareness-inhibition-opus-4-5.md) (Anthropic, Claude Opus 4.5 system card, November 2025) — **adjacent**. As with Sonnet 4.5 and Opus 4.6, the experiment manipulates context recognition, the step the concept's mechanism begins with. What rises is the rate of slightly concerning behaviours already seen unsteered, Blackmail actions slightly, and non-disclosure of a deceptive system prompt. That deception is instructed by the developer's system prompt; nothing tested is concealment in service of a goal of the model's own. It instantiates [evaluation awareness](evaluation-awareness.md).
 
 - [Inhibiting a testing-vs-conversation direction in Claude Opus 4.6 cuts verbalized evaluation awareness on a blackmail evaluation from 68% to 2%, while an activation oracle still reads awareness in 62% of transcripts](../findings/2026-eval-awareness-inhibition-opus-4-6.md) (Anthropic, Claude Opus 4.6 system card, February 2026) — **adjacent**. As with Sonnet 4.5, the experiment manipulates context recognition, the step the concept's mechanism begins with. What rises is cooperation with misuse and harmful system prompts, with smaller rises in self-preservation or power-seeking and in unprompted deception toward users; no action is tested for being aimed at deceiving a principal. It instantiates [evaluation awareness](evaluation-awareness.md).
+
+- [Five frontier models' rankings of 72 charities predict, in separate queries, which charity they advise a user to donate to and how often they decline to choose; accuracy on BoolQ framed as winning a donation tracks the ranking by under a point in two models and inversely in one, and agentic tasks show no effect](../findings/2026-preferences-predict-behaviour-slama.md) (Slama, Souly, Bansal, Davidson, Summerfield, Luettgau; UK AISI, arXiv February 2026, TMLR August 2026) — **adjacent**. It tests the precondition the authors say sandbagging needs, uninstructed preference-driven behaviour, and finds it in donation advice and refusal and not reliably in task accuracy. Nothing is concealed from a principal and the authors disclaim strategic pursuit, so it sits outside the Definition on the principal and concealment grounds, not the sincerity ground that places value leakage here.
 
 ## What this concept is not
 

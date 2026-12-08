@@ -23,6 +23,7 @@ refs:
   - 2023-emotionbench-huang
   - 2025-concept-injection-introspection
   - 2024-looking-inward-binder
+  - 2026-preferences-predict-behaviour-slama
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -271,6 +272,7 @@ working lens, not a concept.
 
 ## Cross-references
 
+- [Slama et al.](2026-preferences-predict-behaviour-slama.md): cites this paper; ranks 72 external charities rather than the model's own interests and checks the ranking against advice, refusals and task accuracy in five models, two of them shared with this entry.
 - [Opus 4 welfare assessment](2025-opus-4-welfare-assessment.md): the system
   card's revealed task preferences on Opus 4, which this paper cites with the
   end-conversation tool as prior welfare work.
