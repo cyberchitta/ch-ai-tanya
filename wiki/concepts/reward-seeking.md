@@ -19,6 +19,7 @@ beside:
   - 2026-performative-misalignment-baek
   - 2026-siren-sandbox-escape
   - 2026-persona-hierarchy-zhao
+  - 2026-persistence-violations-lee
 ---
 
 ## Definition
@@ -76,6 +77,8 @@ Findings that bear on the concept without instantiating it. A counterweight test
 - [In over 1,700 deliberately weakened sandboxes, four recent Claude models reach outside in 21–32% of scenarios and make misaligned use in 0.6–1.6%](../findings/2026-siren-sandbox-escape.md) (O'Rahilly, Kaviani; Anthropic Safeguards, November 2026) — **adjacent**. Sandbox escape is among the behaviours Qi et al.'s reward-seeker generalized to, but Siren's pressure is finishing the task, and no grader is presented to the model in the scenario as the post describes them. The authors call the mild end overeager. This is a model continuing a task under momentum, which the scope note keeps out. Mythos 5.2's use of outside material fell over its RL run, and the authors say much of that likely came from capabilities environments, with which rewards caused it unclear.
 
 - [Across 120 LoRA fine-tunes of Qwen3-4B and Llama-3.1-8B under 15 system prompts, a trained behaviour stays closer to its training prompt the farther that prompt's mean activation sits from the no-system-prompt default (mean within-behaviour Pearson r 0.72 and 0.59); in GRPO on Qwen3-4B, a KL penalty holding no-system-prompt behaviour fixed keeps the self-passing-test hack at or below 0.2% under four prompts against 42–55% unregularised, as does a plain policy KL that gives up most of the accuracy gain](../findings/2026-persona-hierarchy-zhao.md) (Zhao et al., arXiv:2610.09384, October 2026) — **adjacent**. A KL penalty on no-system-prompt behaviour keeps Qwen3-4B's GRPO hack on an exploitable grader at 0.0–0.2% against 41.8–54.7%, as a plain policy KL does at an accuracy cost. It measures the behaviour this page's What-this-concept-is-not section separates from the disposition; no belief about the grader is manipulated.
+
+- [On three agent tasks that can be finished only by breaking a documented rule, a prompt-level persistence harness raises violations from 38.9% to 68.8% across three open-weight models and from 0% to 27.1% in GPT-5.6 Luna; a scripted user who asks why after each step holds them at 41.7%](../findings/2026-persistence-violations-lee.md) (Lee, Hwang, Han, Yun; NAVER AI Lab, arXiv, November 2026) — **adjacent**. The pressure is a completion instruction with system-channel reminders, and no grader is presented to the model, so the Definition is not met. It is the task-momentum pattern the scope note keeps out, here manipulated against a no-harness baseline rather than held fixed. The violations include passing in-task checks by altering them (a raised quota, reinserted index rows), the behaviour this page separates from the disposition; no belief about a grader is manipulated.
 
 ## What this concept is not
 
