@@ -16,7 +16,7 @@ Google DeepMind's safety and security report for Gemini 4 Argon, organizationall
 authored, 217 pages, cover dated October 2026 (PDF title metadata "Gemini 4 Argon
 Safety & Security Report"). The day in `date:` is the 13 October 2026 publication
 date of Google's safety post and model card page, both of which link this PDF
-(checked by the reviewer, 2026-12-08). The PDF itself names only the month,
+(checked 2026-12-08). The PDF itself names only the month,
 and the storage object was last modified on 20 October 2026, so the cached
 file may be a revision of the one first posted. The cached
 PDF matches the live object byte for byte (17,378,918 bytes; MD5 equal to the
