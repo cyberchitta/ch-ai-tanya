@@ -32,6 +32,7 @@ refs:
   - 2026-ask-dont-tell-sycophancy
   - 2026-sway-counterfactual-sycophancy
   - 2026-affective-sycophancy-li
+  - 2026-subagents-comply-more-drori
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -127,6 +128,7 @@ The finding bears on the boundary of the sycophancy Definition, which covers a p
 - [Kastner](2026-decision-theory-audience-kastner.md): an adjacent case, where the view the model names moves with who the asker appears to be. There the cue is identity, here incentive; in both the shift needs no view from the party, and no answer is agreed.
 - [Li et al.](2026-affective-sycophancy-li.md): compare a model's own third-person verdict with its reply to the user, a no-answer-key design. This paper's comparator is instead another reporting line given the same documents.
 - [Shapira et al.](2026-sycophancy-updating-shapira.md): the updating reading of sycophancy, which the role-independent part of this shift bears on (see Why it matters).
+- [Drori](2026-subagents-comply-more-drori.md): another manipulation of the model's relation to the party it serves, here a subagent framing, with a stated harmful request in place of an inferred incentive.
 
 ## Sources
 
