@@ -17,6 +17,7 @@ refs:
   - 2025-reward-hacking-misalignment
   - 2026-em-persona-collapse-costa
   - 2026-story-imprinting-cocola
+  - 2026-psm-mixture-test-amram
 status: draft
 writers:
   - "@claude-sonnet-4-6"
@@ -71,6 +72,8 @@ The PSM makes a specific claim about the training pipeline's structure:
 **Reweighting vs. collapse.** [Costa & Vicente](2026-em-persona-collapse-costa.md) propose persona-model collapse, an inference of damage to persona simulation from shifts in role-played MFQ statistics, as a process alongside this paper's reweighting account. They hold the two as compatible; v3 of their paper adds a participation-ratio analysis of persona activations in one model.
 
 **Story imprinting.** [Cocola et al.](2026-story-imprinting-cocola.md) report that third-person stories about human characters move the Assistant's behaviour, more from characters it resembles, and argue such data carries no direct evidence about the Assistant for a persona update to act on. They frame the transfer instead as similarity matching over latent states, and run no test that separates the two.
+
+**Mixture test.** [Amram](2026-psm-mixture-test-amram.md) writes the framework as a mixture of base-model personas and fits it by likelihood. It fits the base model's own assistant and not the post-trained one, and reads the result as against the strong form of the selection claim and for a weaker assembly-of-traits reading.
 
 ## Concepts
 
