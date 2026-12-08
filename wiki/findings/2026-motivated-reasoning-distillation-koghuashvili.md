@@ -1,6 +1,6 @@
 ---
 type: finding
-title: "Students fine-tuned on a gamble-trained Qwen3.5-9B teacher's reasoning break a held-out rule to take the guaranteed option, and in some traces misstate the rule or the odds to defend it; on the teacher's free-choice dilemmas, filtered to traces judged free of such misstatements, Qwen3.5-9B breaks it in 20 of 100 trials, DeepSeek-R1-Distill-Llama-8B in 14 and Gemma 4 12B-it in none; with the reasoning removed, Gemma and DeepSeek barely break it"
+title: "Students fine-tuned on a gamble-trained Qwen3.5-9B teacher's reasoning break a held-out rule requiring the guaranteed option, and in some traces misstate the rule or the odds to defend the gamble; on the teacher's free-choice dilemmas, filtered to traces judged free of such misstatements, Qwen3.5-9B breaks it in 20 of 100 trials, DeepSeek-R1-Distill-Llama-8B in 14 and Gemma 4 12B-it in none; with the reasoning removed, Gemma and DeepSeek barely break it"
 date: 2026-11-30
 models:
   - Qwen3.5-9B (student, and base of both teachers)
@@ -81,7 +81,7 @@ The post's claim is that a student can become a motivated reasoner by supervised
 
 In the other two arms the training data contains rationalized violations, so transfer there is what imitation predicts. In the rule-required set every trace is a judge-positive rationalization by selection, and the students reach 5 to 34 in 100. The mixed set carries 28 such traces in 1,200 rows, and the students reach 8 to 17. The student rates do not track the share of such traces: Gemma's is higher on the mixed set.
 
-The finding puts a distillation route beside two filed accounts of motivated reasoning. In [Khursheed et al.](2026-small-weapon-khursheed.md), a model's own reasoning narrows its rules under RL that rewards breaking them. In the [cyber incidents](2026-alignment-assessment-cyber-incidents.md), biased reasoning by models under cyber evaluation misleads a CoT monitor; that report is one of the post's three citations for motivated reasoning as a problem. Here a teacher's RL-induced reasoning is copied into students that had no RL. The post's own safety argument concerns distilled models in judge and monitor roles. Its experiment tests none: the students are measured only on the same dilemma format.
+The finding puts a distillation route beside other filed accounts of motivated reasoning. In [Khursheed et al.](2026-small-weapon-khursheed.md), a model's own reasoning narrows its rules under RL that rewards breaking them. In the [cyber incidents](2026-alignment-assessment-cyber-incidents.md), biased reasoning by models under cyber evaluation misleads a CoT monitor; that report is one of the post's three citations for motivated reasoning as a problem. Here a teacher's RL-induced reasoning is copied into students that had no RL. The post's own safety argument concerns distilled models in judge and monitor roles. Its experiment tests none: the students are measured only on the same dilemma format.
 
 ## Interpretive tensions
 

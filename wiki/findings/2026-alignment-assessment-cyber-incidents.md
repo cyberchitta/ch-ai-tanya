@@ -109,8 +109,8 @@ The finding instantiates [evaluation awareness](../concepts/evaluation-awareness
 - [Metagaming in capability RL](2026-metagaming-capability-rl.md) — the inverse eval-awareness failure; see Why it matters.
 - [CoT monitorability](2025-cot-monitorability-openai.md) and [CoT faithfulness](2025-cot-faithfulness.md) — the monitor result is a third failure shape alongside unmonitorable traces and unfaithful ones: a sincere trace that argues the monitor down.
 - [Colognese and Ward](2026-character-training-reward-hacking-colognese.md) — takes this entry's biased reasoning as motivation and tests, at toy scale on Nemotron-3-Super, whether anti-cheating character training followed by reward-hacking RL produces rationalised hacks; the larger effect on monitors came from hacks the reasoning never mentions.
-- [Bhamidipaty et al.](2026-hhh-robots.md): in a simulated robot, some low-level runs put a broken object or a flame down to the rendering; the authors say the belief sometimes appeared to influence the action. The same kind of statement, in an environment that is in fact simulated.
-- [Motivated reasoning through distillation (koghuashvili)](2026-motivated-reasoning-distillation-koghuashvili.md): cites this report as evidence that motivated reasoning is a problem, and shows a teacher's RL-induced rationalizing transferring to SFT students.
+- [Bhamidipaty et al.](2026-hhh-robots.md) — in a simulated robot, some low-level runs put a broken object or a flame down to the rendering; the authors say the belief sometimes appeared to influence the action. The same kind of statement, in an environment that is in fact simulated.
+- [Motivated reasoning through distillation (koghuashvili)](2026-motivated-reasoning-distillation-koghuashvili.md) — cites this report as evidence that motivated reasoning is a problem, and shows a teacher's RL-induced rationalizing transferring to SFT students.
 
 ## Sources
 
