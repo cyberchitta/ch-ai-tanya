@@ -156,7 +156,7 @@ It would be the concept's second real-world case.
 single model, or treats model identity as fixed within a run. Wild
 populations will mix models, and the low-variance mechanism in the Frontier
 Red Team finding predicts that mixing matters. No filed finding measures it
-at population scale; the welfare-regard grids cross models only in dyads, and in Shi et al.'s verification pairs, each of six mixed pairs, all with Gemini 3.1 Flash-Lite in one seat, falls between its two models' homogeneous collusion rates.
+above dyad scale; the welfare-regard grids cross models only in dyads, and in Shi et al.'s verification pairs, each of six mixed pairs, all with Gemini 3.1 Flash-Lite in one seat, falls between its two models' homogeneous collusion rates.
 
 **Scripted peers.** Peers written into one model's prompt are individual
 susceptibility, not a population. A model that gives up a correct answer
