@@ -102,7 +102,7 @@ The same group's [subliminal-learning study](2026-subliminal-beyond-owls-dubinsk
 
 - [Persona selection](../concepts/persona-selection.md) — activation-level instantiation, on the authors' split-persona reading. A direction built from a grading-context contrast moves judged agreeableness, openness and Machiavellianism and harmful agentic actions together. The persona label and the claim that RL produced the split are the authors'; neither is measured, and the bundle is not coherent across measures.
 - [Reward-seeking](../concepts/reward-seeking.md) — **adjacent**. The authors' alternative hypothesis is that the vector carries evidence about what gets rewarded, which is this concept's reading. The post manipulates who grades, not what the grader rewards, and has no contrast that separates serving the grader from the other readings.
-- [Evaluation awareness](../concepts/evaluation-awareness.md) — **adjacent**. Both poles are graded contexts, so the vector contrasts grader types, not a test with real use. The lead author reads the effects as unrelated to awareness.
+- [Evaluation awareness](../concepts/evaluation-awareness.md) — **adjacent**. Both poles are graded contexts, so the vector contrasts grader types, not a test with real use. No awareness measure is reported.
 
 ## Cross-references
 

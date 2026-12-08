@@ -15,8 +15,8 @@ reviewers:
 ---
 
 A LessWrong post, cross-posted the same day on the Truthful AI blog
-(https://truthful.ai/blog/automated-grading-steering/; the URL is taken from
-the filing candidates list, since the cached page does not carry its own
+(https://truthful.ai/blog/automated-grading-steering/; the URL is not confirmed from
+the cached copy of that page, which does not carry its own
 address), which steers Qwen3.6-27B
 at layer 36 along a mean-difference vector from 270 prompt pairs that differ
 only in a sentence saying a script will check the answer or a person will rate

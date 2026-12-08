@@ -93,6 +93,7 @@ For [persona selection](../concepts/persona-selection.md), the protagonist ablat
 - [Model Spec midtraining](2026-model-spec-midtraining.md): source of the eval implementation and instruction mix; its runs start from Qwen2.5-32B-Instruct, these from the base model.
 - [Story imprinting (Cocola et al.)](2026-story-imprinting-cocola.md): resemblance between story character and Assistant raises transfer there; here an AI protagonist beats a human one but a self-named one does not beat a generic one.
 - [Persona pretraining (Minder et al.)](2026-persona-pretraining-minder.md): constitution-grounded text placed earlier, in pretraining from scratch, with persona-matched SFT after it.
+
 ## Sources
 
 - Wei, A., Thompson, J., Roe, Z., & Hao, Y. (2026). [Teaching Qwen Why](../../raw/posts/source-2026-teaching-qwen-why-wei.md). LessWrong, 2 November 2026 (linkpost for Second Look Research); contents version 1.1.0, edited 15 November 2026 (read). Code at commit `2d2331e`; per-condition and per-sample scores from the Hugging Face dataset `SecondLookResearch/teaching-qwen-why-data`.

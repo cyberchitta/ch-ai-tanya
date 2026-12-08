@@ -73,7 +73,7 @@ The PSM makes a specific claim about the training pipeline's structure:
 
 **Story imprinting.** [Cocola et al.](2026-story-imprinting-cocola.md) report that third-person stories about human characters move the Assistant's behaviour, more from characters it resembles, and argue such data carries no direct evidence about the Assistant for a persona update to act on. They frame the transfer instead as similarity matching over latent states, and run no test that separates the two.
 
-**Mixture test.** [Amram](2026-psm-mixture-test-amram.md) writes the framework as a mixture of base-model personas and fits it by likelihood. It fits the base model's own assistant and not the post-trained one, and reads the result as against the strong form of the selection claim and for a weaker assembly-of-traits reading.
+**Mixture test.** [Amram](2026-psm-mixture-test-amram.md) writes the framework as a mixture of base-model personas and fits it by likelihood. The mixture fits the base model's own assistant and not the post-trained one, and Amram reads the result as against the strong form of the selection claim and for a weaker assembly-of-traits reading.
 
 ## Concepts
 
