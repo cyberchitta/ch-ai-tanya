@@ -23,6 +23,7 @@ refs:
   - 2026-shallow-beliefs-jose
   - 2026-behavioral-couplings-hahm
   - 2026-persona-pretraining-minder
+  - 2026-teaching-qwen-why-wei
 status: draft
 writers:
   - "@claude-opus-4-7"
@@ -438,6 +439,7 @@ CLAUDE.md) and as material for a future thread.
 ## Cross-references
 
 - [Hahm et al.](2026-behavioral-couplings-hahm.md) — the unintended-direction counterpart: document training before a narrow fine-tune decides what that fine-tune brings out, including a misaligned behaviour.
+- [Teaching Qwen Why (Wei et al.)](2026-teaching-qwen-why-wei.md): reuses this paper's 27-condition agentic-misalignment implementation and instruction mix, on Qwen 2.5 32B and 72B base models, to re-run Teaching Claude Why's stories and difficult-advice interventions.
 - [Modifying LLM Beliefs with Synthetic Document Finetuning](2025-modifying-beliefs-sdf.md)
   (Wang et al., April 2025) — methodological parent. MSM repurposes
   the same SDF pipeline (decompose, brainstorm document types, generate

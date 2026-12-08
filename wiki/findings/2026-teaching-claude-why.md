@@ -23,6 +23,7 @@ refs:
   - 2026-beneficial-rl-jagadeesh
   - 2026-story-imprinting-cocola
   - 2026-small-weapon-khursheed
+  - 2026-teaching-qwen-why-wei
 status: draft
 writers:
   - "@claude-opus-5.5"
@@ -94,7 +95,7 @@ The gap between what the model says Claude believes and what it says it believes
 
 **What reasons means here.** Extended thinking is off in all the SFT data, and the reasoning trained on is the user-facing justification. Teaching why is training on written explanations, not on internal deliberation. Whether the model's later behavior follows from those reasons or only co-occurs with them is not tested.
 
-**Persona is the frame, not the measurement.** Apart from the name experiment, no measurement in the source is of a persona. The persona-prior account is the authors' hypothesis for why the interventions work, and they list the mechanisms as not understood. They also say they do not know whether stories need to target psychological health or whether any kind portrayal of AI would do.
+**Persona is the frame, not the measurement.** Apart from the name experiment, no measurement in the source is of a persona. The persona-prior account is the authors' hypothesis for why the interventions work, and they list the mechanisms as not understood. They also say they do not know whether stories need to target psychological health or whether any kind portrayal of AI would do. [Wei et al.](2026-teaching-qwen-why-wei.md) vary a different property of the stories on Qwen 2.5 32B, who the protagonist is: a generic AI protagonist lowers misalignment more than the same stories with a human protagonist or with the protagonist named Qwen or Claude.
 
 ## Concepts
 
@@ -113,6 +114,7 @@ The gap between what the model says Claude believes and what it says it believes
 - [Beneficial RL (Jagadeesh et al.)](2026-beneficial-rl-jagadeesh.md): OpenAI's parallel claim that training toward good traits generalizes; it varies the reward with data held fixed, where this entry varies the reasons with behaviour held fixed.
 - [Story imprinting (Cocola et al.)](2026-story-imprinting-cocola.md): fine-tuning on stories about humans moves the Assistant more when the acting character resembles it; AI-character stories transferred not significantly more in the authors' preliminary runs.
 - [Small weapon (Khursheed et al.)](2026-small-weapon-khursheed.md): cites this entry's RL-persistence result and suggests it may hold because harmlessness RL does not reward the opposite behaviour; under RL that does, a character-trained gpt-oss-20b learns the rewarded rule-breaking anyway.
+- [Teaching Qwen Why (Wei et al.)](2026-teaching-qwen-why-wei.md): an open-weight re-run of the difficult-advice and stories interventions on Qwen 2.5 32B and 72B base models, with released code and scores; advice SFT does most of the work there, and stories do less than here.
 
 ## Sources
 
